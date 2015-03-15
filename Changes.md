@@ -18,29 +18,29 @@ This page describes the changes between plugin releases. The change log may cont
 1.2.945 2014-11-04 (Plugin Catalog)
   * Graph
 
-> - Regions/Ranges selected in the graph is preserved when recalculating, switching trails or activities.
+    * Regions/Ranges selected in the graph is preserved when recalculating, switching trails or activities.
 
-> + If result for the same activity (another result, subtrail, trail etc) is selected, and the selection is in the result, the snippet on the trail is used.
+      * If result for the same activity (another result, subtrail, trail etc) is selected, and the selection is in the result, the snippet on the trail is used.
 
-> + In all other situations, time/distance selection as offset in the graph is used.
+      * In all other situations, time/distance selection as offset in the graph is used.
 
-> - Click outside chart lines did not clear selected regions.
+    * Click outside chart lines did not clear selected regions.
 
   * Changed logic for add and editing trails:
 
-> - Modify Trail
+    * Modify Trail
 
-> + For normal or the generated Elevation trail will open the edit dialog for the trail
+      * For normal or the generated Elevation trail will open the edit dialog for the trail
 
-> + For other generated trails, edit opens the settings page for the trail (Trails, UniqueRoutes or HighScore).
+      * For other generated trails, edit opens the settings page for the trail (Trails, UniqueRoutes or HighScore).
 
-> - Add Trail
+    * Add Trail
 
-> + No activity selected creates new empty trail
+      * No activity selected creates new empty trail
 
-> + If a generated trail or nothing is selected on the map, create a trail based on the reference trail
+      * If a generated trail or nothing is selected on the map, create a trail based on the reference trail
 
-> + If a point is selected on the activity track on the map, a popup asks where to add the selected points:
+      * If a point is selected on the activity track on the map, a popup asks where to add the selected points:
 
   * Yes to add to the current trail
 
@@ -50,23 +50,23 @@ This page describes the changes between plugin releases. The change log may cont
 
   * GradeAdjustedPace related, [Grade Adjusted Pace](Features#grade-adjusted-pace) for more details
 
-> - MervynDavies, GregMaclin and JackDaniels formula previously adjusted speed, not pace. This resulted in a little more aggressive adjustment uphill, a little less downhill.
+    * MervynDavies, GregMaclin and JackDaniels formula previously adjusted speed, not pace. This resulted in a little more aggressive adjustment uphill, a little less downhill.
 
-> - Added MervynDaviesSpeed formula, corresponds to previous MervynDavies.
+    * Added MervynDaviesSpeed formula, corresponds to previous MervynDavies.
 
-> - Steep downhill (and steep uphill for MervynDaviesSpeed) for linear algorithms MervynDavies, GregMaclin and JackDaniels uses Kay algorithm to adjust the pace to avoid unreasonable effects like infinitive speed at more than 56% downhill. The Kay formula has the fastest horizontal speed at 8% downhill, steeper than 18% is slower than flat. (This should work well on longer slopes, may not be correct for short slopes, elevation must be smoothed.)
+    * Steep downhill (and steep uphill for MervynDaviesSpeed) for linear algorithms MervynDavies, GregMaclin and JackDaniels uses Kay algorithm to adjust the pace to avoid unreasonable effects like infinitive speed at more than 56% downhill. The Kay formula has the fastest horizontal speed at 8% downhill, steeper than 18% is slower than flat. (This should work well on longer slopes, may not be correct for short slopes, elevation must be smoothed.)
 
-> - Factors for MervynDavies and JackDaniels algorithms can be changed in settings.
+    * Factors for MervynDavies and JackDaniels algorithms can be changed in settings.
 
-> - Remove time component for Kay - should not be used for adjustment, only prediction of "world class results".
+    * Remove time component for Kay - should not be used for adjustment, only prediction of "world class results".
 
-> - Corrected Kay grade adjusted pace for steep up/down
+    * Corrected Kay grade adjusted pace for steep up/down
 
-> - Corrected ACSM grade adjusted pace formula
+    * Corrected ACSM grade adjusted pace formula
 
-> - The Vdot/Energy based formulas AlbertoMinetti and ACSM, Pandolf adjusted too much, using linear conversion from energy to speed. Jack Daniels tables uses a smaller factor, not linear dependency energy`<->`speed. (At at least downhill more than 15%, the Minetti study indicates that the efficiency is not exponential either, so the formulas may be off here.)
+    * The Vdot/Energy based formulas AlbertoMinetti and ACSM, Pandolf adjusted too much, using linear conversion from energy to speed. Jack Daniels tables uses a smaller factor, not linear dependency energy`<->`speed. (At at least downhill more than 15%, the Minetti study indicates that the efficiency is not exponential either, so the formulas may be off here.)
 
-> - Full implementation of Pandolf formula. It takes the weight of the athlete and equipment into account. The formula also has a terrain factor, that can be set to handle sections of an activity. See [Grade Adjusted Pace](Features#grade-adjusted-pace).
+    * Full implementation of Pandolf formula. It takes the weight of the athlete and equipment into account. The formula also has a terrain factor, that can be set to handle sections of an activity. See [Grade Adjusted Pace](Features#grade-adjusted-pace).
 
 
 1.2.917 2014-10-10 (Plugin Catalog)
@@ -152,14 +152,14 @@ Note: Build version changed in this release. (The code repositary changed from S
   * General performance updates for charts.
   * Chart multi-select by using ctrl-click.
   * Colors for activities updated:
-> > - More colors (15, was 10) to display more activities
-> > - Slightly better contrast between the colors, slightly better visible in chart
-> > - Reordered colors to give better differences by default sort
-> > - Fill colors for multi activities in chart similar line color
+    * More colors (15, was 10) to display more activities
+    * Slightly better contrast between the colors, slightly better visible in chart
+    * Reordered colors to give better differences by default sort
+    * Fill colors for multi activities in chart similar line color
   * Changed Zoom on route handling:
-> > - Result list Keyboard shortcut 'z' to zoom to marked tracks.
-> > - If ZoomToSelection is not set (default), use EnsureVisible to ensure that tracks are visible on the map
-> > - Use EnsureVisible as the default action in most situations when marking, also when ZoomToSelection is active
+    * Result list Keyboard shortcut 'z' to zoom to marked tracks.
+    * If ZoomToSelection is not set (default), use EnsureVisible to ensure that tracks are visible on the map
+    * Use EnsureVisible as the default action in most situations when marking, also when ZoomToSelection is active
   * Always show last selected in chart or route as a range, with the summary info.
   * When start selecting in chart, show on route. Similarly, when start selecting on route, show on chart. Previously a section had to be selected.
   * Selecting in chart (or clear by click) clears selection on route (both Trail route and standard ST)
@@ -175,16 +175,16 @@ Note: Build version changed in this release. (The code repositary changed from S
   * Speedup inbound filtering with many activities (purging trails that are not inbound). This is done by caching GPS Bounds information. It is now significantly faster to switch to many activities, especially to switch back. In addition, when selecting trails, the number of activities in bounds are shown. The Trail activity page is just a little slower than the standard SportTracks Summary page.
   * Speedup trail calculation about five times by changing the trail calculation. This is mostly seen when switching to all activities. Result presentation requires more time normally.
 
-> By default, all trails are calculated only if "trails\*activities < 10000". This limit is not configurable in the GUI and set to 10000 by defualt in System.Preferences.xml (see MaxAutoCalcActivitiesSingleTrail) (this limit was previously set to 200).
+  By default, all trails are calculated only if "trails\*activities < 10000". This limit is not configurable in the GUI and set to 10000 by defualt in System.Preferences.xml (see MaxAutoCalcActivitiesSingleTrail) (this limit was previously set to 200).
   * Reference result row is always in italics, also with one result only.
   * Reworked charts to look more like standard SportTracks charts. The primary chart (first selected, with left axis) is always drawn in fill mode. With one result only displayed, the ST standard colors with fill graph for the primary chart is used. With more than one result a more discreet fill mode is selected (slightly transparent to see overlayed charts).
   * Click on chart axis to mark charts for the axis.
   * Chart marking (like [Mark Unique Routes Common Stretches](Features#mark-unique-routes-common-stretches) was not always visible.
   * Using keyboard shortcut in the chart did not always update the state in the chart menu.
   * Changes when selecting/clicking result rows. Previously, both routes and chart (as well as zoom) was done if changing selection. The primary behavior is to mark results that are clicked and still selected.
-> > - Only mark the route that is clicked and selected.
-> > - Only mark the charts for a result clicked and selected if more than one result is selected.
-> > - If Zoom-to-Selection is used (see [Chart shortcut Ctrl-Z](Features#graph), only zoom to results clicked and selected. Note: To zoom to selection, you can select and deselect a result. (See also keyboard shortcut Shift-Z for displaying only selected list rows.)
+    * Only mark the route that is clicked and selected.
+    * Only mark the charts for a result clicked and selected if more than one result is selected.
+    * If Zoom-to-Selection is used (see [Chart shortcut Ctrl-Z](Features#graph), only zoom to results clicked and selected. Note: To zoom to selection, you can select and deselect a result. (See also keyboard shortcut Shift-Z for displaying only selected list rows.)
 
 
 1.0.627 2013-01-01
@@ -203,16 +203,16 @@ Note: Build version changed in this release. (The code repositary changed from S
   * ToolTips in EditTrail menu
   * Possibility to reverse the trail points in a trail
   * New attributes for trails:
-> > - TwoWay match: Match also reverse matches. See [Two-Way Trail](Features#Two-Way_Trail.md).
-> > - Temporary Trail: Do not save the trail when exiting ST
-> > - Name match: In addition to trail point match, also match on activity name. See [Match by Name](Features#match-by-name).
+    * TwoWay match: Match also reverse matches. See [Two-Way Trail](Features#Two-Way_Trail.md).
+    * Temporary Trail: Do not save the trail when exiting ST
+    * Name match: In addition to trail point match, also match on activity name. See [Match by Name](Features#match-by-name).
   * In addition, option to not include trail in global matches. This is hidden in the GUI for now for now.
 
 1.0.604 2012-12-05 - Plugin Catalog
   * When inserting activities, keep the result selection in the list (also for subresults).
   * Some support for recording elevation from  a separate device, then use or apply it to a another result/activity. This can be used to use the barometric elevation from a device for a GPS device.
 
-> The implementation is unofficial, limited and not documented, may be changed in the future.
+  The implementation is unofficial, limited and not documented, may be changed in the future.
 Use [Keyboard shortcut Shift-'t'](Features#result-list) to insert activities with similar time as the reference result. The inserted result device elevation tracks will then be used as the device elevation tracks for the reference activity.
 Some new Result List Keyboard shortcuts (note that this is changed in 1.2.821):
     * Alt-'e': Adjusts the separate elevation track (but not the GPS elevation) for the selected result, compared to the reference result. Use to adjust barometric elevation with an offset.
@@ -240,8 +240,8 @@ Some new Result List Keyboard shortcuts (note that this is changed in 1.2.821):
 1.0.566 2012-08-05
   * Editing Trails with drag&drop did not work with Google Maps due to limitation in ST API. Workaround implemented.
   * Integration with PerformancePredictor and HighScore Plugins.
-> > - Popups calculated the Trail Results (not necessarily the complete distance). See [analyze-in-highscore) and [Features#Analyze in PerformancePredictor](Features#analyze-in-performancepredictor).
-> > - Predict Performance on one distance (default 10km) in the result list
+    * Popups calculated the Trail Results (not necessarily the complete distance). See [analyze-in-highscore) and [Features#Analyze in PerformancePredictor](Features#analyze-in-performancepredictor).
+    * Predict Performance on one distance (default 10km) in the result list
   * Stopped Time can be excluded for certain activities only. See [ExcludeStoppedCategory](Features#excludestoppedcategory).
 
 1.0.555 2012-07-20
@@ -303,9 +303,9 @@ Some new Result List Keyboard shortcuts (note that this is changed in 1.2.821):
 
 1.0.458 2011-10-04 - In Plugin Catalog
   * Edit Trails:
-> > - The Edit Trail dialog is no longer modal, you can access ST while the window is open. The route view can be used to move around points and activities.
-> > It is possible to abuse the
-> > - Enable drag&drop for TrailPoints, TrailPoints can be moved on the map.
+    * The Edit Trail dialog is no longer modal, you can access ST while the window is open. The route view can be used to move around points and activities.
+    It is possible to abuse the
+    * Enable drag&drop for TrailPoints, TrailPoints can be moved on the map.
   * When selecting part of the trail or a single point, center map but never zoom in. Only Zoom out if no match.
   * Optimized trail detection time to one third of previous. To calculate all trails on all activities in my logbook previously took over 30 seconds, now about 11 seconds. Normally, the time to format data for the list map and graph requires more time. The limits for auto calculation is increased.
   * Optimizations to find the position where trail matches. Affected certain situations only (mostly start point), for instance where there were several points prior the best match.
@@ -623,7 +623,7 @@ http://www.zonefivesoftware.com/sporttracks/forums/viewtopic.php?p=54017#p54017
     * First point: Closest in continously leaving middle
     * Middle points: Closest to center
     * Last: Closest when approaching
-> > > There is some hysteresis for first/last to handle GPS errors. The algorithm handles trails with points that overlaps better than before, for instance out and back activities and can be used to analyze splits on a 400m track.
+      There is some hysteresis for first/last to handle GPS errors. The algorithm handles trails with points that overlaps better than before, for instance out and back activities and can be used to analyze splits on a 400m track.
   * Support trails with one point
   * There is a kind of score based on errors when selecting the trail to show.
   * Avoid crashes with really big radius and close zoom
