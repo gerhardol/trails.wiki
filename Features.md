@@ -9,18 +9,18 @@ See separate page: [Getting Started](Tutorials.md)
 ![](/images/overview.png)
 
 ## List of Trails ##
-  * ![](https://github.com/gerhardol/trails/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](Features#filter-with-uniqueroutes), the number of filtered results will be listed too.)
+  * ![[https://github.com/gerhardol/trails/Resources/square-green-16-ns.png]] Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](Features#filter-with-uniqueroutes), the number of filtered results will be listed too.)
   * ![](https://github.com/gerhardol/trails/Resources/square-green-remove.png) All required points have not been hit for this trail, but there is still a result. See [Partial Trails](Features#partial-trails).
   * ![](https://github.com/gerhardol/trails/Resources/square-green-check.png) The result is for a generated Trail, no results has been calculated yet. See [Split Analysis](Features#split-analysis).
   * ![](https://github.com/gerhardol/trails/Resources/square-green-plus.png) There are activities in bounds, but no results has been calculated yet, to avoid longer calculation times when viewing many activities. The number of activities in bounds are shown. See [Multiple Activities](Features#multiple-activities).
   * ![](https://github.com/gerhardol/trails/Resources/square-red-plus.png) Red square with plus means that all trail points are included in the area for at least one activity and that at least one trail point matches (the list shows the number of partial matches and inbound activities). If you did go on this trail, try increasing the radius of the trail-points, or modify the trail-points slightly. You can list all activities inbound: [Add InBound activities as results](Features#add-inbound-activities-as-results)
-> > Note: Searches are pruned when possible, so if the first required point does not match, the icon will be a solid red square.
+    Note: Searches are pruned when possible, so if the first required point does not match, the icon will be a solid red square.
   * ![](https://github.com/gerhardol/trails/Resources/square-red-16-ns.png) Red square means that no activity matches the trail, but all trail points are included in the area for at least one activity.
   * ![](https://github.com/gerhardol/trails/Resources/square-blue-16-ns.png) Blue square means the no selected activity is included in the trail area.
   * No icon means no information, like HighScore Trail when HighScore is not installed or the Elevation trail (see [Barometric Elevation Adjustment](Features#barometric-elevation-adjustment)). This also applies to trails without any trail points or a 0 radius.
 
 
-> ![](/images/traillist.jpg)
+![[images/traillist.jpg]]
 
 Note: The plugin tries to find the "best" match by time for a trail point, even if it is between two GPS points.
 
@@ -379,7 +379,7 @@ The plugin can be used to limit activities selected, for instance to make proces
   * Select the trail you want to use.
   * Select the trail results in the result list
   * Right click, select _Limit activities to activities selected in list_
-> The activity selection is now limited.
+    The activity selection is now limited.
 
 ## Limit Activities with UniqueRoutes ##
 Limits the used activities to activities matching the reference result GPS track, applying UniqueRoutes. This can be used to limit the result from Trails further, for instance to avoid results with detours.
@@ -432,9 +432,9 @@ To have this dynamically per category, set the activity name (or part of the cat
 ## Hidden Options ##
 Some options can only be set in Preferences.System.xml directly. For the experienced user.
   * MaxAutoCalcActivitiesTrails="500"
-> > To avoid longer wait times if many trails and activities exist. The value is Trails times activities, if the value is lower, the results are calculated automatically. If the value is exceeded, only inbound information is calculated.
+    To avoid longer wait times if many trails and activities exist. The value is Trails times activities, if the value is lower, the results are calculated automatically. If the value is exceeded, only inbound information is calculated.
   * MaxAutoCalcActivitiesSingleTrail="200"
-> > Similar to above. If the activity set is changed, for instance from one activity to many, this value is the max number of activities where a result is calculated automatically for the currently selected trail.
+    Similar to above. If the activity set is changed, for instance from one activity to many, this value is the max number of activities where a result is calculated automatically for the currently selected trail.
 
 # Other plugins #
 Trails can be used from other plugins.
