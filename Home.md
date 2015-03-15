@@ -18,7 +18,7 @@ Trails plugin is all about comparing parts 'trails' in activities.
   * [Getting Started](http://github.com/gerhardol/trails/wiki/Tutorials)
   * [Features explained](http://github.com/gerhardol/trails/wiki/Features)
 
-  * [Change Log](http://github.com/gerhardol/trails/blob/master/Changes.md)
+  * [Change Log](http://github.com/gerhardol/trails/blob/master/Changes)
   * [Credits](http://github.com/gerhardol/trails/wiki/Credits)
 
 # Downloads #

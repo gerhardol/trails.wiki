@@ -126,7 +126,7 @@ headers.delete_if {|h| h[0].length > max_level}
 # Build the TOC from the headers array
 headers.each do |m|
   indent = "    " * (m[0].length - top_level)
-  title = m[1].gsub(/\s*\#*\s*/,'')
+  title = m[1].gsub(/\s*\#*\s*$/,'')
   # Generate the GitHub style ID references
   if mmd_headers
     link = title.strip.gsub(/[^a-z\-0-9]+/i,'').downcase

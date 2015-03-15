@@ -1,16 +1,16 @@
 ## Contents
 
-- [CreateTrail](#createtrail)
-    - [CreatefromSplits](#createfromsplits)
-    - [SelectonMap](#selectonmap)
-- [EditTrail](#edittrail)
-    - [Addbyselectingonmap](#addbyselectingonmap)
-    - [Editposition](#editposition)
+- [Create Trail](#create-trail)
+    - [Create from Splits](#create-from-splits)
+    - [Select on Map](#select-on-map)
+- [Edit Trail](#edit-trail)
+    - [Add by selecting on map](#add-by-selecting-on-map)
+    - [Edit position](#edit-position)
 - [Examples](#examples)
-    - [Comparetosimilaractivities](#comparetosimilaractivities)
+    - [Compare to similar activities](#compare-to-similar-activities)
     - [Hills](#hills)
-    - [Findactivitiesclosetolocation](#findactivitiesclosetolocation)
-    - [CompareDataSources](#comparedatasources)
+    - [Find activities close to location](#find-activities-close-to-location)
+    - [Compare Data Sources](#compare-data-sources)
     - [Dot-Racing](#dotracing)
 
 <!-- end toc -->

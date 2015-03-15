@@ -1,48 +1,48 @@
 ## Contents
 
-- [GettingStarted](#gettingstarted)
-- [UserInterface](#userinterface)
-    - [DailyActivityView](#dailyactivityview)
-    - [ListofTrails](#listoftrails)
-    - [MultipleResults](#multipleresults)
-    - [MultipleTrails](#multipletrails)
-    - [SummaryListResult](#summarylistresult)
-    - [ReferenceResultandReferenceActivity](#referenceresultandreferenceactivity)
-    - [SpecialTrailProperties](#specialtrailproperties)
-    - [List-Route-Chartinteraction](#listroutechartinteraction)
+- [Getting Started](#getting-started)
+- [User Interface](#user-interface)
+    - [Daily Activity View](#daily-activity-view)
+    - [List of Trails](#list-of-trails)
+    - [Multiple Results](#multiple-results)
+    - [Multiple Trails](#multiple-trails)
+    - [Summary List Result](#summary-list-result)
+    - [Reference Result and Reference Activity](#reference-result-and-reference-activity)
+    - [Special Trail Properties](#special-trail-properties)
+    - [List-Route-Chart interaction](#listroutechart-interaction)
     - [Smoothing](#smoothing)
     - [Offset](#offset)
-    - [TrailpointSynchronization](#trailpointsynchronization)
-    - [ChartExpansion](#chartexpansion)
-    - [KeyboardShortcuts](#keyboardshortcuts)
+    - [Trailpoint Synchronization](#trailpoint-synchronization)
+    - [Chart Expansion](#chart-expansion)
+    - [Keyboard Shortcuts](#keyboard-shortcuts)
 - [Comparing](#comparing)
-    - [MultipleActivities](#multipleactivities)
-    - [SubtrailsandSplits](#subtrailsandsplits)
-    - [SplitAnalysis](#splitanalysis)
+    - [Multiple Activities](#multiple-activities)
+    - [Subtrails and Splits](#subtrails-and-splits)
+    - [Split Analysis](#split-analysis)
     - [Differences](#differences)
-    - [GradeAdjustedPace](#gradeadjustedpace)
+    - [Grade Adjusted Pace](#grade-adjusted-pace)
 - [Other](#other)
-    - [ActivityImport](#activityimport)
-    - [TrailImport/Export](#trailimportexport)
+    - [Activity Import](#activity-import)
+    - [Trail Import/Export](#trail-importexport)
 - [Notes](#notes)
     - [Performance](#performance)
     - [Ascent/Descent](#ascentdescent)
 - [Advanced](#advanced)
-    - [AddInBoundactivitiesasresults](#addinboundactivitiesasresults)
-    - [Excluderesultfromlist](#excluderesultfromlist)
-    - [LimitActivities](#limitactivities)
-    - [LimitActivitieswithUniqueRoutes](#limitactivitieswithuniqueroutes)
-    - [AddsimilarwithUniqueRoutes](#addsimilarwithuniqueroutes)
-    - [MarkUniqueRoutesCommonStretches](#markuniqueroutescommonstretches)
-    - [UniqueRoutesTrail](#uniqueroutestrail)
-    - [HighScoreTrail](#highscoretrail)
-    - [AnalyzeinHighScore](#analyzeinhighscore)
-    - [AnalyzeinPerformancePredictor](#analyzeinperformancepredictor)
+    - [Add InBound activities as results](#add-inbound-activities-as-results)
+    - [Exclude result from list](#exclude-result-from-list)
+    - [Limit Activities](#limit-activities)
+    - [Limit Activities with UniqueRoutes](#limit-activities-with-uniqueroutes)
+    - [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes)
+    - [Mark UniqueRoutes Common Stretches](#mark-uniqueroutes-common-stretches)
+    - [UniqueRoutes Trail](#uniqueroutes-trail)
+    - [HighScore Trail](#highscore-trail)
+    - [Analyze in HighScore](#analyze-in-highscore)
+    - [Analyze in PerformancePredictor](#analyze-in-performancepredictor)
     - [ExcludeStoppedCategory](#excludestoppedcategory)
-    - [HiddenOptions](#hiddenoptions)
-- [Otherplugins](#otherplugins)
-    - [CalculatedFields](#calculatedfields)
-    - [FilteredStatistics](#filteredstatistics)
+    - [Hidden Options](#hidden-options)
+- [Other plugins](#other-plugins)
+    - [Calculated Fields](#calculated-fields)
+    - [Filtered Statistics](#filtered-statistics)
     - [Matrix](#matrix)
 
 <!-- end toc -->
@@ -83,7 +83,7 @@ It is possible to compare the results for several trails at the same time, by op
 The summary list has a summary row for all selected results. If only one or zero normal results is selected in addition to the summary row, all results are included in the summary.
 
 The summary are also displayed in the chart, similar to the summary row. The charts are the merged results from the included results. The chart displays the summary with black bold lines.
-This feature is similar to category average in [Overlay plugin](http://code.google.com/p/gps-running/wiki/Overlay#Category_average).
+This feature is similar to category average in [Overlay plugin](https://github.com/gerhardol/gps-running/wiki/Overlay#category-average).
 
 There is no display on the route for the summary line.
 
@@ -114,9 +114,9 @@ Selecting this check box (see ToolTip for bottom boxes), the trail matches on th
 Let the trail result match the part before the first and after the last trail point. This makes Trails report the summary like UniqueRoutes, to find the full activity for a track passing certain trail points. If a trail has several results, the results are merged to one.
 
 ### Filter with UniqueRoutes ###
-Trails finds result by comparing the trail points only. There is control in what results that are selected with flexibility in where points are placed and the radius, as well as required/optional trail points. The GPS points in between trail points are not checked. For instance UniqueRoutes checks all points but has other limitations. See [UniqueRoutes Internals](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Internals).
+Trails finds result by comparing the trail points only. There is control in what results that are selected with flexibility in where points are placed and the radius, as well as required/optional trail points. The GPS points in between trail points are not checked. For instance UniqueRoutes checks all points but has other limitations. See [UniqueRoutes Internals](https://github.com/gerhardol/gps-running/wiki/UniqueRoutes#internals).
 
-It is possible to detect trails with points, then apply [UR Route Snippets](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Selected_Route_Snippet) to filter the results using the GPSRoute for the reference result, testing if the other results are similar. This will give something similar to Strava segments.
+It is possible to detect trails with points, then apply [UR Route Snippets](https://github.com/gerhardol/gps-running/wiki/UniqueRoutes#selected-route-snippet) to filter the results using the GPSRoute for the reference result, testing if the other results are similar. This will give something similar to Strava segments.
 Note as the Reference results is used for the intermediate GPS points, the results will depend on the current reference result GPS trail. To get predictive results, you may select a [Default Reference Activity](Features#default-reference-activity).
 
 Note: The trail list lists the number of results that was filtered by UniqueRoutes.
@@ -156,7 +156,7 @@ Standard ST charts are smoothed over the complete activity only. For instance wh
 Note: It is possible to view the splits in isolation too.
 
 ## Offset ##
-Normal trails are compared from the trail points and an offset is normally not relevant (i.e. the relevant parts of the Activities match at trail points). Splits trail do not have any trail points, and the activities start from zero. To compare relevant parts, offsets may be required, for instance if the sources were not started at the same time or the time of one activity is off. This is similar to offset in [Overlay](https://code.google.com/p/gps-running/wiki/Overlay) plugin.
+Normal trails are compared from the trail points and an offset is normally not relevant (i.e. the relevant parts of the Activities match at trail points). Splits trail do not have any trail points, and the activities start from zero. To compare relevant parts, offsets may be required, for instance if the sources were not started at the same time or the time of one activity is off. This is similar to offset in [Overlay](https://github.com/gerhardol/gps-running/wiki/Overlay) plugin.
 
 Offset can be applied in several ways:
   * If the trail is Splits and a track overlap in time compared to the reference trail result, an offset is applied based on time automatically.
@@ -434,12 +434,12 @@ Limits the used activities to activities matching the reference result GPS track
 ## Add similar with UniqueRoutes ##
 Add activities with similar GPS points as the current reference result to the list of "used" activities. This can be used to find similar activities from a single daily activity, instead of going to the reports view, select all, then limit activities. In a way, this "inserts" activities the plugin may use to select activities from.
 
-See the [UniqueRoutes wiki](http://code.google.com/p/gps-running/wiki/UniqueRoutes#Selected_Route_Snippet) for details.
+See the [UniqueRoutes wiki](https://github.com/gerhardol/gps-running/wiki/UniqueRoutes#selected-route-snippet) for details.
 
 ## Mark UniqueRoutes Common Stretches ##
 For the selected results, mark the parts common with the reference result using  UniqueRoutes Common Stretches in both the route and the chart. The reference result itself is not marked. Note that the activities will not have to inserted with UniqueRoutes for this feature to work, this only shows the parts in common. Note that the marked regions in the chart can be difficult to see in the SportTracks charts if several results are displayed simultaneously. (With one result, the first chart is "filled" so this is easier to see.)
 
-See [UniqueRoutes wiki](http://code.google.com/p/gps-running/wiki/UniqueRoutes#Map_related) for details.
+See [UniqueRoutes wiki](https://github.com/gerhardol/gps-running/wiki/UniqueRoutes#map-related) for details.
 
 ## UniqueRoutes Trail ##
 If [Unique Routes plugin](http://code.google.com/p/gps-running/) is installed, Trails can use the reference activity to get activities as results, similar to Unique Routes. The complete activities are added as trail results, just not the matching part, just as Unique Routes. The same settings as in Unique Routes itself are used. Note that this applies to selection too, if more than one activity is selected (for instance filtered in Reports View), UR uses the activity selection regardless of the Unique Routes category in settings.
@@ -448,10 +448,10 @@ The _Edit_ button opens the UniqueRoutes settings, to modify the selection crite
 
 Compare to feature [add-similar-with-uniqueroutes) that adds activities to use with the current trail. The UniqueRoutes trail is the same as selecting a single activity, select the Splits trail, [Add similar with UniqueRoutes](Features#add-similar-with-uniqueroutes).
 
-It is also possible to [Filter Results with UniqueRoutes](Features#filter-with-uniqueroutes), using [UR Route Snippets](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Selected_Route_Snippet).
+It is also possible to [Filter Results with UniqueRoutes](Features#filter-with-uniqueroutes), using [UR Route Snippets](https://github.com/gerhardol/gps-running/wiki/UniqueRoutes#selected-route-snippet).
 
 ## HighScore Trail ##
-If [HighScore plugin](http://code.google.com/p/gps-running/) is installed, the plugin can use HighScore to calculate trail results from the used activities, using the settings in HighScore. The default setting is "Minimal Time per specified Distance", but many other settings are possible. See [HighScore wiki](http://code.google.com/p/gps-running/wiki/HighScore) for more information about HighScore.
+If [HighScore plugin](http://code.google.com/p/gps-running/) is installed, the plugin can use HighScore to calculate trail results from the used activities, using the settings in HighScore. The default setting is "Minimal Time per specified Distance", but many other settings are possible. See [HighScore wiki](https://github.com/gerhardol/gps-running/wiki/HighScore) for more information about HighScore.
 
 The _Edit_ button opens the HighScore settings, to modify the selection criteria.
 
@@ -459,13 +459,13 @@ Trails can show HighScore for up to 10 activities for each goal. The "primary Hi
 
 ## Analyze in HighScore ##
 Select Trail results to analyze them in HighScore plugin. Use the context menu in the list.
-See [HighScore wiki](http://code.google.com/p/gps-running/wiki/HighScore) for more information about HighScore.
+See [HighScore wiki](https://github.com/gerhardol/gps-running/wiki/HighScore) for more information about HighScore.
 
 The difference to [HighScore Trail](Features#highscore-trail) is that only the result parts are included, not the complete activities used to find trails from. So using the Splits Trail, then Analyze in HighScore should give the same result as the HighScore trail. Analyze in HighScore is also a way to change the HighScore settings.
 
 ## Analyze in PerformancePredictor ##
 Select Trail results to analyze them in PerformancePredictor plugin. Use the context menu in the list.
-PerformancePredictor can also be used to get training advice from performances as well as to extrapolate results. See [PerformancePredictor wiki](http://code.google.com/p/gps-running/wiki/PerformancePredictor) for more information about PerformancePredictor.
+PerformancePredictor can also be used to get training advice from performances as well as to extrapolate results. See [PerformancePredictor wiki](https://github.com/gerhardol/gps-running/wiki/PerformancePredictor) for more information about PerformancePredictor.
 
 It is also possible to predict the distance for one distance based on the trail result in the result list. The distance to predict for (default 10km) can be changed in the settings.
 
