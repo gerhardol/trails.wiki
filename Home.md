@@ -15,11 +15,11 @@ Trails plugin is all about comparing parts 'trails' in activities.
   * [SportTracks](http://www.zonefivesoftware.com/SportTracks/)
 
 # Documentation #
-  * [Getting Started](Tutorials)
-  * [Features explained](Features)
+  * [Getting Started](http://github.com/gerhardol/trails/wiki/Tutorials)
+  * [Features explained](http://github.com/gerhardol/trails/wiki/Features)
 
-  * [Change Log](Changes)
-  * [Credits](Credits)
+  * [Change Log](http://github.com/gerhardol/trails/blob/master/Changes.md)
+  * [Credits](http://github.com/gerhardol/trails/wiki/Credits)
 
 # Downloads #
   * Latest recommended version from [SportTracks Plugin Page](http://www.zonefivesoftware.com/sporttracks/plugins/?p=trails)
@@ -28,3 +28,5 @@ Trails plugin is all about comparing parts 'trails' in activities.
   * A beta may be available here (not necessarily newer than the latest release): [beta](http://web.comhem.se/gerhardo/st/TrailsPlugin-beta.st3plugin.zip) (remove the .zip suffix after downloading)
 
 Patches are welcome. See [Developers](Developers) wiki for hints to get started.
+
+This project was previously in Google Code: http://code.google.com/p/trails
