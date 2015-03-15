@@ -9,15 +9,15 @@ See separate page: [Getting Started](Tutorials.md)
 ![](/images/overview.png)
 
 ## List of Trails ##
-  * ![](http://trails.googlecode.com/hg/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](Features#Filter_with_UniqueRoutes.md), the number of filtered results will be listed too.)
-  * ![](http://trails.googlecode.com/hg/Resources/square-green-remove.png) All required points have not been hit for this trail, but there is still a result. See [Partial Trails](Features#Partial_Trails.md).
-  * ![](http://trails.googlecode.com/hg/Resources/square-green-check.png) The result is for a generated Trail, no results has been calculated yet. See [Split Analysis](Features#Split_Analysis.md).
-  * ![](http://trails.googlecode.com/hg/Resources/square-green-plus.png) There are activities in bounds, but no results has been calculated yet, to avoid longer calculation times when viewing many activities. The number of activities in bounds are shown. See [Multiple Activities](Features#Multiple_Activities.md).
-  * ![](http://trails.googlecode.com/hg/Resources/square-red-plus.png) Red square with plus means that all trail points are included in the area for at least one activity and that at least one trail point matches (the list shows the number of partial matches and inbound activities). If you did go on this trail, try increasing the radius of the trail-points, or modify the trail-points slightly. You can list all activities inbound: [Add InBound activities as results](Features#Add_InBound_activities_as_results.md)
+  * ![](https://github.com/gerhardol/trails/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](Features#filter-with-uniqueroutes), the number of filtered results will be listed too.)
+  * ![](https://github.com/gerhardol/trails/Resources/square-green-remove.png) All required points have not been hit for this trail, but there is still a result. See [Partial Trails](Features#partial-trails).
+  * ![](https://github.com/gerhardol/trails/Resources/square-green-check.png) The result is for a generated Trail, no results has been calculated yet. See [Split Analysis](Features#split-analysis).
+  * ![](https://github.com/gerhardol/trails/Resources/square-green-plus.png) There are activities in bounds, but no results has been calculated yet, to avoid longer calculation times when viewing many activities. The number of activities in bounds are shown. See [Multiple Activities](Features#multiple-activities).
+  * ![](https://github.com/gerhardol/trails/Resources/square-red-plus.png) Red square with plus means that all trail points are included in the area for at least one activity and that at least one trail point matches (the list shows the number of partial matches and inbound activities). If you did go on this trail, try increasing the radius of the trail-points, or modify the trail-points slightly. You can list all activities inbound: [Add InBound activities as results](Features#add-inbound-activities-as-results)
 > > Note: Searches are pruned when possible, so if the first required point does not match, the icon will be a solid red square.
-  * ![](http://trails.googlecode.com/hg/Resources/square-red-16-ns.png) Red square means that no activity matches the trail, but all trail points are included in the area for at least one activity.
-  * ![](http://trails.googlecode.com/hg/Resources/square-blue-16-ns.png) Blue square means the no selected activity is included in the trail area.
-  * No icon means no information, like HighScore Trail when HighScore is not installed or the Elevation trail (see [Barometric Elevation Adjustment](Features#Barometric_Elevation_Adjustment.md)). This also applies to trails without any trail points or a 0 radius.
+  * ![](https://github.com/gerhardol/trails/Resources/square-red-16-ns.png) Red square means that no activity matches the trail, but all trail points are included in the area for at least one activity.
+  * ![](https://github.com/gerhardol/trails/Resources/square-blue-16-ns.png) Blue square means the no selected activity is included in the trail area.
+  * No icon means no information, like HighScore Trail when HighScore is not installed or the Elevation trail (see [Barometric Elevation Adjustment](Features#barometric-elevation-adjustment)). This also applies to trails without any trail points or a 0 radius.
 
 
 > ![](/images/traillist.jpg)
@@ -25,7 +25,7 @@ See separate page: [Getting Started](Tutorials.md)
 Note: The plugin tries to find the "best" match by time for a trail point, even if it is between two GPS points.
 
 ## Multiple Results ##
-If the same trail matches several times several laps on the same activity or several activities (see [Multiple Activities](Features#Multiple_Activities.md)), there can be several result rows. To see more than one result in the chart, select in the result list with Ctrl-click or Shift-click. The results are visible in the graph, using the color listed in the result list.
+If the same trail matches several times several laps on the same activity or several activities (see [Multiple Activities](Features#multiple-activities)), there can be several result rows. To see more than one result in the chart, select in the result list with Ctrl-click or Shift-click. The results are visible in the graph, using the color listed in the result list.
 
 ![](/images/trails_activities_pace.jpg)
 
@@ -41,7 +41,7 @@ This feature is similar to category average in [Overlay plugin](http://code.goog
 There is no display on the route for the summary line.
 
 ## Reference Result and Reference Activity ##
-The plugin selects one of the results as the _reference result_, the activity for the result is the _reference activity_. The reference result is used when [comparing results](Features#Reference_Diff.md) or [Features#Filter\_with\_UniqueRoutes](Features#Filter_with_UniqueRoutes.md).
+The plugin selects one of the results as the _reference result_, the activity for the result is the _reference activity_. The reference result is used when [reference-diff) or [Features#Filter with UniqueRoutes](Features#filter-with-uniqueroutes).
 
 The plugin also uses the reference result and activity, trying to keep selected the activity when switching trail or set of activities.
 
@@ -49,7 +49,7 @@ The plugin also uses the reference result and activity, trying to keep selected 
 Set the properties in Edit Trail Dialog, checkboxes at the bottom (see tooltip).
 
 ### Default Reference Activity ###
-The [reference trail](Features#Reference_Result_and_Reference_Activity.md) result is by default automatically selected from the results. If you want to have a fixed reference result you can set a default reference activity that is always included when calculating the trail. (The activity is added to the selected activities, so it may match other Trails too.) It is still possible to select another reference, the default is selected when the trail is selected.
+The [reference trail](Features#reference-result-and-reference-activity) result is by default automatically selected from the results. If you want to have a fixed reference result you can set a default reference activity that is always included when calculating the trail. (The activity is added to the selected activities, so it may match other Trails too.) It is still possible to select another reference, the default is selected when the trail is selected.
 
 The reference result is selected from the activity. Note that by modifying the trail or the activity or the trail, the activity may no longer match the trail. The plugin then uses another result as the reference.
 
@@ -70,7 +70,7 @@ Let the trail result match the part before the first and after the last trail po
 Trails finds result by comparing the trail points only. There is control in what results that are selected with flexibility in where points are placed and the radius, as well as required/optional trail points. The GPS points in between trail points are not checked. For instance UniqueRoutes checks all points but has other limitations. See [UniqueRoutes Internals](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Internals).
 
 It is possible to detect trails with points, then apply [UR Route Snippets](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Selected_Route_Snippet) to filter the results using the GPSRoute for the reference result, testing if the other results are similar. This will give something similar to Strava segments.
-Note as the Reference results is used for the intermediate GPS points, the results will depend on the current reference result GPS trail. To get predictive results, you may select a [Default Reference Activity](Features#Default_Reference_Activity.md).
+Note as the Reference results is used for the intermediate GPS points, the results will depend on the current reference result GPS trail. To get predictive results, you may select a [Default Reference Activity](Features#default-reference-activity).
 
 Note: The trail list lists the number of results that was filtered by UniqueRoutes.
 
@@ -98,7 +98,7 @@ The plugin allows multi selection in the charts, using Ctrl-click.
 ## Smoothing ##
 The charts can be smoothed directly without going to ST settings. The smoothing is done in the same way as in ST, see [ST FAQ](http://www.zonefivesoftware.com/SportTracks/Forums/viewtopic.php?p=30602) for more information.
 
-Click the chart axis to smooth, then use PageUp to increase smoothing with 10 s or PageDown to decrease smoothing with 10 s. Use Home to set to default value and End to set to 0. See [Keyboard shortcuts](Features#Keyboard_shortcuts.md) for more shortcuts.
+Click the chart axis to smooth, then use PageUp to increase smoothing with 10 s or PageDown to decrease smoothing with 10 s. Use Home to set to default value and End to set to 0. See [Keyboard shortcuts](Features#keyboard-shortcuts) for more shortcuts.
 
 The current value is shown with a tooltip, the axis is marked too.
 
@@ -114,11 +114,11 @@ Normal trails are compared from the trail points and an offset is normally not r
 Offset can be applied in several ways:
   * If the trail is Splits and a track overlap in time compared to the reference trail result, an offset is applied based on time automatically.
   * Chart keyboard shortcut Alt-'o': select any graph for a result and drag it in the direction you want to offset the result.
-  * Chart keyboard shortcuts similar to [Features#Smoothing](Features#Smoothing.md) ('o', PageUp), except that offset is changed instead of smoothing. (PageUp etc changes offset if a diff graph is selected first.)
+  * Chart keyboard shortcuts similar to [Smoothing](Features#smoothing) ('o', PageUp), except that offset is changed instead of smoothing. (PageUp etc changes offset if a diff graph is selected first.)
 
-The offset is displayed as a tooltip for diff graphs (if it exists), similar to [Features#Smoothing](Features#Smoothing.md).
+The offset is displayed as a tooltip for diff graphs (if it exists), similar to [Smoothing](Features#smoothing).
 
-It is possible to apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect start time. See [Keyboard shortcuts](Features#Keyboard_shortcuts.md) Ctrl-'o'.
+It is possible to apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect start time. See [Keyboard shortcuts](Features#keyboard-shortcuts) Ctrl-'o'.
 
 ## Trailpoint Synchronization ##
 Even when taking the same route several times, there are factors that affect the tracks: Distance measurement deviations, detours etc. Therefore comparing activities will deteriorate over the distance, so the parts compared at a certain distance is from separate parts of the activity.
@@ -127,11 +127,11 @@ This could be overcome by comparing the subtrails individually, but this will no
 The trailpoint synchronisation adjusts the charts, so the displayed chart match in each trailpoint. If you have sufficient number of trailpoints, the charts will show the same sections. The match is of course better just after the trailpoints. With sparse trailpoints, the charts before the trailpoints may be cut (if the result is longer than the reference) or has no points (if the reference is longer).
 
 The feature is activated in the graph banner menu or by selecting the graph and press 't'.
-See [Keyboard shortcuts](Features#Keyboard_shortcuts.md) for more shortcuts.
+See [Keyboard shortcuts](Features#keyboard-shortcuts) for more shortcuts.
 
 Note: When activating this feature, the X-axis (distance or time) for all results except for the reference result could be incorrect, as all other results effectively are adjusted to the reference results. The chart-map interaction could therefore work unexpected around trailpoints. Another caveeat is that the result can look strange if the results have pauses and non-required trail points.
 
-This feature is related to [Resync Diff at Trail Points](Features#Resync_Diff_at_Trail_Points.md), that resyncs the sections used in differences, if you want the diff calculation to be synced in trailpoints.
+This feature is related to [Resync Diff at Trail Points](Features#resync-diff-at-trail-points), that resyncs the sections used in differences, if you want the diff calculation to be synced in trailpoints.
 
 An example of the effects of the feature. Note that this example uses "Passive Laps are Rest". For instance one of the red track starts with a rest lap and is therefore offset from the others. The sync handles this too, adding the offset in the beginning at the trail point. Similarly, the activity has a rest lap at the top, where the distance differs a lot among activities. The sync aligns the tracks after the rest lap, as can be seen by the elevation jump.
 
@@ -145,21 +145,21 @@ You can view more than graph with the expansion button on the chart banner. The 
 
 ## Keyboard Shortcuts ##
 ### Result List ###
-  * SPACE: Toggle SelectSimilarSplits, see [Subtrails and Splits](Features#Subtrails_and_Splits.md)
-  * DEL: Delete selected results from list [Exclude result from list](Features#Exclude_result_from_list.md)
+  * SPACE: Toggle SelectSimilarSplits, see [Subtrails and Splits](Features#subtrails-and-splits)
+  * DEL: Delete selected results from list [Exclude result from list](Features#exclude-result-from-list)
   * Shift-DEL: Delete all but selected results from list. Only parent results are affected, subtrails/splits are ignored.
   * 'F5': See 'r'
   * 'a': Handle activity rest laps as activity pauses. (Compare to 'n'.)
   * Shift-'a': Include rest laps in result (default).
   * Ctrl-'a': Select all results
-  * 'c': [Mark Common Stretches with UniqueRoutes](Features#Mark_UniqueRoutes_Common_Stretches.md)
+  * 'c': [Mark Common Stretches with UniqueRoutes](Features#mark-uniqueroutes-common-stretches)
   * Shift-'c': Diff charts based on UniqueRoutes - Common Stretches calculations. The diff is only for the common parts, syncing at start of common stretches.
   * Ctrl-'c': Copy list to clipboard.
-  * 'e': Toggle setting to get [diff](Features#Reference_Diff.md) to itself instead of to the reference result.
+  * 'e': Toggle setting to get [diff](Features#reference-diff) to itself instead of to the reference result.
   * Shift-'e': Toggle setting to use normal elevation track (normally GPS elevation) or the device elevation track (normally barometric) for Grade Adjusted Pace and elevation change. If the device elevation track do not exist, normal (GPS) elevation is still used.
-  * Alt-'e': Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](Features#Graph.md), the device shortcut is offset too.
+  * Alt-'e': Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](Features#graph), the device shortcut is offset too.
   * Ctrl-'e': Select all results with a separate elevation track.
-  * Shift-Ctrl-'e': Adjust the Device Elevation tracks to [Elevation Points](Features#Elevation_Points.md).
+  * Shift-Ctrl-'e': Adjust the Device Elevation tracks to [Elevation Points](Features#elevation-points).
   * Alt-'f': Apply the device elevation track (that may be from another device and possibly be adjusted) to the activity GPS track (this is the elevation used in ST).
   * 'i':
     * ST Default filter is My Activities and My Friend's Activities: Insert activities in the current category (Instead of selecting all activities in reports view, this can be done from Daily Activity).
@@ -171,20 +171,20 @@ You can view more than graph with the expansion button on the chart banner. The 
   * 'o': Toggle contents of Start Distance. Start Distance list field normally shows the distance the activity starts. Using this will instead put the distance from the first matching trail point to the first point in the GPS track. Shift-'o' sets back to normal. The setting is not stored when restarting. The rationale of this setting is to find activities with pauses at a trail point, for instance if the start button was pressed late (or the first match occurred at a pause/rest lap, see keyboard shortcut 'a').
   * Ctrl-'o': Toggle show Standard Deviation for Duration, Distance and Average Pace/Speed. (For Distance, the deviation is shown with Elevation units.) The standard deviation is a measure of how much the result differs. About 2/3 of the results is within +/- the standard deviation (the activity data is likely not distributed to conform with this, this is still a measure of the exactness).
   * Alt-'k': If the result has no cadence, try inserting a graph from an activity that overlaps and have cadence information. Compare to Alt-'e'.
-  * 'q': Toggle algorithm for [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md).
-  * Shift-'q': Reset [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md).
-  * Alt-'q': Set [diff adjust split times](Features#Reference_Diff.md).
-  * Ctrl-Alt-q (or AltGr-'q'): Set [Pandolf Terrain factor](Features#Grade_Adjusted_Pace.md).
+  * 'q': Toggle algorithm for [Grade Adjusted Pace](Features#grade-adjusted-pace).
+  * Shift-'q': Reset [Grade Adjusted Pace](Features#grade-adjusted-pace).
+  * Alt-'q': Set [diff adjust split times](Features#reference-diff).
+  * Ctrl-Alt-q (or AltGr-'q'): Set [Pandolf Terrain factor](Features#grade-adjusted-pace).
   * 'r': Refresh display calculations for current trail
   * Shift-'r': Clear all data and calculate all trails
   * 's': Increase result list size
   * Shift-'s': Decrease result list size
   * Ctrl-'s': Show device reading for time, dist etc instead of track/trail based (to compare device calculations)
   * 't': Toggle show total instead of average in the summary line.
-  * Shift-'t': Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#Multiple_Data_Sources.md) for an example to use this and for other effects of the shortcut.
-  * Ctrl-Alt-'t': Toggle setting to use the pauses for the reference result for results that overlaps the reference result. See [Multiple Data Sources](Tutorials#Multiple_Data_Sources.md) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
-  * Shift-Ctrl-Alt-'t': Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. See [Multiple Data Sources](Tutorials#Multiple_Data_Sources.md) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
-  * 'u': [Add similar with UniqueRoutes](Features#Add_similar_with_UniqueRoutes.md)
+  * Shift-'t': Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this and for other effects of the shortcut.
+  * Ctrl-Alt-'t': Toggle setting to use the pauses for the reference result for results that overlaps the reference result. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
+  * Shift-Ctrl-Alt-'t': Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
+  * 'u': [Add similar with UniqueRoutes](Features#add-similar-with-uniqueroutes)
   * Ctrl-'z': Toggle Zoom to selection, normal is to set location only. Also, when selecting in chart, mark all results in the chart.
   * Shift-'z': Toggle show only marked results on the map (to avoid cluttering).
 
@@ -195,7 +195,7 @@ For graphs, after selecting a chart axis by clicking it:
   * Home: Reset to default value used in ST
   * End: Set to zero
 Clicking an axis also marks the charts for the result.
-This also applies to [Offset](Features#Offset.md) for the Diff graphs.
+This also applies to [Offset](Features#offset) for the Diff graphs.
 
 General:
   * Smooth data with keyboard shortcuts in chart. Decrease by combining with Shift.
@@ -210,17 +210,17 @@ General:
   * 'l': hide Trail Points, Shift-'l' to show them again (not saved in settings)
   * Ctrl-'r': toggle only reference result with right hand axis graphs (if there is more than one result). Use for instance Time difference to the left and use this to get less cluttered charts. The "ST standard" color is used for graphs, instead of the reference result color.
   * Shift-'r': For time and distance differences, the normal is to use the reference for the difference. This will toggle use of self for difference instead.
-  * 't': activate [Trailpoint Synchronization](Features#Trailpoint_Synchronization.md).
+  * 't': activate [Trailpoint Synchronization](Features#trailpoint-synchronization).
   * Shift-'t': deactivate Trailpoint Synchronization.
   * 'a' to sync the graphs to the reference graphs, to for instance align elevation from one activity to another. The settings cycle through the sequence: None (Default), Start, End, Average, Min, Max. The setting (other than None) is displayed as a tooltip when refreshing.
-  * Graph Keyboard Shortcut: Ctrl-'a' to toggle smoothing over sub result borders. See [Smoothing](Features#Smoothing.md).
+  * Graph Keyboard Shortcut: Ctrl-'a' to toggle smoothing over sub result borders. See [Smoothing](Features#smoothing).
 
 # Comparing #
 
 ## Multiple Activities ##
-To compare multiple activities, select week or month in Daily Activity view or a group in Reports view or just Ctrl-click the activities. (Before ST 3.0.4068 a "group" had to be selected to see distances.) It is also possible to use [Add similar with UniqueRoutes](Features#Add_similar_with_UniqueRoutes.md) to insert activities to use or [insert activities in the current category](Features#Result_List.md).
+To compare multiple activities, select week or month in Daily Activity view or a group in Reports view or just Ctrl-click the activities. (Before ST 3.0.4068 a "group" had to be selected to see distances.) It is also possible to use [add-similar-with-uniqueroutes) to insert activities to use or [insert activities in the current category](Features#result-list).
 
-Each trail result can be displayed as described in [Multiple Results](Features#Multiple_Results.md)
+Each trail result can be displayed as described in [Multiple Results](Features#multiple-results)
 
 Note: The plugin will only automatically calculate if a trail has "inbound" activities for potential matches (no trail result calculation) if there are many activities to wait times. When selecting the trail, the actual calculation is done, and the result may go from inbound to no results.
 
@@ -240,9 +240,9 @@ Time and distance differences are related to a reference result, in _italics_ in
 
 ### Reference Diff ###
 The chart for the reference result itself would just be a straight line. Instead, this chart shows the difference to the average, how much before/after a constant speed effort the reference result actually was.
-Other results can also be compared to itself instead of to the reference with the [Result List keyboard shortcut 'e'](Features#Result_List.md).
+Other results can also be compared to itself instead of to the reference with the [Result List keyboard shortcut 'e'](Features#result-list).
 
-Instead of the average pace, the difference to itself can be compared to the [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md), to get a diff compared to running "virtually flat".
+Instead of the average pace, the difference to itself can be compared to the [Grade Adjusted Pace](Features#grade-adjusted-pace), to get a diff compared to running "virtually flat".
 
 It is also possible to compare to "split" time, for instance if you want to run the first part of a race faster than the second part. The GUI is a little crude:
   * Press Alt-'q' to get a popup with a textbox.
@@ -260,7 +260,7 @@ If you 'resync' the difference at trailpoints, the same section is compared in t
 
 For _Distance over Time_ differences, the chart normally looks like a "sawtooth", as it is adjusted at each point. The chart is mostly usable in the trailpoints only, it shows a better representation of the difference at each point than the difference lost per time. (Resync for _Distance over Time_ differences is useful when one activity is recorded with several devices and the results are compared.)
 
-Compare this feature to [Trailpoint Synchronization](Features#Trailpoint_Synchronization.md), where the presented charts are synced (chart display changed), but not how the difference is calculated.
+Compare this feature to [Trailpoint Synchronization](Features#trailpoint-synchronization), where the presented charts are synced (chart display changed), but not how the difference is calculated.
 
 ![](/images/trails_singletrailpoint.jpg)
 
@@ -276,9 +276,9 @@ Note that the separate distance track is not updated if you modify the activity 
 The plugin can show the information as a SpeedPace track too.
 If the device has a separate Elevation track (normally barometric) imported to ST, the plugin can display that chart too. This can be used if the device has a partial elevation information, like GPS info for a part of the activity.
 
-The distance track has to be imported separately. A short tutorial: [GPS point to device distance difference](Tutorial#GPS_point_to_device_distance_difference.md)
+The distance track has to be imported separately. A short tutorial: [GPS point to device distance difference](Tutorial#gps-point-to-device-distance-difference)
 
-SportTracks normally handle elevation with GPS latitude/longitude, but it is possible to store a completely separate elevation track too, intended for activities without GPS information, for instance barometric devices. Devices with barometric elevation can record elevation without GPS information also for a part of a track and may record both tracks. This elevation track is normally not visible in SportTracks, ST prefers the GPS information. An usage example: [Separate Elevation Tracks](Tutorials#Separate_Elevation_Tracks.md).
+SportTracks normally handle elevation with GPS latitude/longitude, but it is possible to store a completely separate elevation track too, intended for activities without GPS information, for instance barometric devices. Devices with barometric elevation can record elevation without GPS information also for a part of a track and may record both tracks. This elevation track is normally not visible in SportTracks, ST prefers the GPS information. An usage example: [Separate Elevation Tracks](Tutorials#separate-elevation-tracks).
 
 The device information can also be used if the core activity did not have GPS information and a separate GPS track (with incorrect time) was imported, to show the SpeedPace and Elevation from the device and the GPS route on the map.
 
@@ -289,7 +289,7 @@ Trail Points do not have elevation by default, matching is only done using latit
 
 Barometric devices give a much better representation of the elevation than GPS elevation. However, the barometric elevation must be calibrated when starting and the elevation may drift if the pressure changes over time.
 
-The plugin can adjust the elevation on elevation tracks using trail points that has elevation set. This is meaningful for barometric elevation. The function is enabled for activities with a separate elevation track ([Device Elevation](Features#Device.md)) and for devices where the device name matches the a configured name in the plugin settings. See [Barometric Elevation Adjustment](Tutorials#Barometric_Elevation_Adjustment.md) for more information.
+The plugin can adjust the elevation on elevation tracks using trail points that has elevation set. This is meaningful for barometric elevation. The function is enabled for activities with a separate elevation track ([device)) and for devices where the device name matches the a configured name in the plugin settings. See [Barometric Elevation Adjustment](Tutorials#barometric-elevation-adjustment) for more information.
 
 All trail points with elevation set can be viewed with the _Elevation_ trail.
 
@@ -297,7 +297,7 @@ All trail points with elevation set can be viewed with the _Elevation_ trail.
 Graphs can be aligned to the reference graphs, to for instance align elevation from one activity to another. The settings cycle through the sequence: None (Default), Start, End, Average, Min, Max. The setting (other than None) is displayed as a tooltip when refreshing.
 The alignment is done for the left chart axis.
 The setting is toggled by graph keyboard shortcut Ctrl-'a'. If the setting is other than 'None', the current setting and offset is shown as a tooltip when the graph is refreshed.
-See also [Keyboard shortcuts](Features#Keyboard_shortcuts.md) for more shortcuts.
+See also [Keyboard shortcuts](Features#keyboard-shortcuts) for more shortcuts.
 
 ## Grade Adjusted Pace ##
 The plugin can estimate the time and pace as it would be if running on flat ground.
@@ -311,20 +311,20 @@ The plugin implements several algorithms:
   * [JackDaniels](http://www.letsrun.com/forum/flat_read.php?thread=197366&page=0#ixzz23qCNy3uo) (jtupper) 1 % up hill slows you about 15 sec per mile and 1% down gives you about 8 seconds per mile benefit. The up/down factors can be tuned on the Trails settings page.
   * [AlbertoMinetti](http://jap.physiology.org/content/93/3/1039.full) Energy based
   * [ACSM](http://www.edulife.com.br/dados%5CArtigos%5CEducacao%20Fisica%5CFisiologia%20do%20Exercicio%5CEnergy%20expenditure%20of%20walking%20and%20running%20comparison%20with%20prrediction%20equations.pdf) Energy based on VO2Max
-  * [Pandolf](http://ftp.rta.nato.int/public/PubFullText/RTO/TR/RTO-TR-HFM-080/TR-HFM-080-03.pdf) A study on soldiers marching and running. Includes the weight and the carried equipment in the calculations. The terrain is also included. It is possible to change the Pandolf terrain factor with [Result List keyboard shortcut Ctrl-Alt-'q'](Features#Result_List.md). Set distance and factor pairs (separate both values and pairs with semicolon) to have a variable terrain factor. For instance"2;1.2;4;1" has factor 1 up to 2km, then factor 1.2 to 4km, then 1 for the remaining part of the result. The terrain factors are defined as follows: 1.0 = black topping road; 1.1 = dirt road; 1.2 = light brush; 1.5 = heavy brush; 1.8 = swampy bog; 2.1 = loose sand; 2.5 = soft snow 15 cm; 3.3 = soft snow 25 cm; 4.1 = soft snow 35 cm. The terrain factor is saved until ST restarts.
+  * [Pandolf](http://ftp.rta.nato.int/public/PubFullText/RTO/TR/RTO-TR-HFM-080/TR-HFM-080-03.pdf) A study on soldiers marching and running. Includes the weight and the carried equipment in the calculations. The terrain is also included. It is possible to change the Pandolf terrain factor with [Result List keyboard shortcut Ctrl-Alt-'q'](Features#result-list). Set distance and factor pairs (separate both values and pairs with semicolon) to have a variable terrain factor. For instance"2;1.2;4;1" has factor 1 up to 2km, then factor 1.2 to 4km, then 1 for the remaining part of the result. The terrain factors are defined as follows: 1.0 = black topping road; 1.1 = dirt road; 1.2 = light brush; 1.5 = heavy brush; 1.8 = swampy bog; 2.1 = loose sand; 2.5 = soft snow 15 cm; 3.3 = soft snow 25 cm; 4.1 = soft snow 35 cm. The terrain factor is saved until ST restarts.
 
 Some algorithms work better than other. The energy based algorithms often seem to underestimate the total time lost on a hilly course. Obviously, the algorithms work best for running. They are not expected to be usable for other activities.
 
-To get a good estimation, elevation data is important. Barometric devices gives better information than elevation correction, that is better than GPS elevation. It is also important have proper elevation [Smoothing](Features#Smoothing.md).
+To get a good estimation, elevation data is important. Barometric devices gives better information than elevation correction, that is better than GPS elevation. It is also important have proper elevation [Smoothing](Features#smoothing).
 
-Activate the functionality in the result list context menu (right click the list, Advanced, Grade option) or by [Keyboard Shortcuts](Features#Keyboard_Shortcuts.md). When changing the algorithm, the name is shown as a tooltip.
+Activate the functionality in the result list context menu (right click the list, Advanced, Grade option) or by [Keyboard Shortcuts](Features#keyboard-shortcuts). When changing the algorithm, the name is shown as a tooltip.
 
 If the feature is active, it shows the following:
   * Result list columns for estimations for "time if flat" and "pace if flat". The columns are only visible if the functionality is activated.
-  * The pace graph shows the "grade adjusted pace". Tips: you can often see the original pace for many devices by selecting the device pace. See [Device](Features#Device.md).
-  * [Difference](Features#Difference.md) for the reference result is to the average "flat" pace. So if you run with the same effort, elevation data is good and the algorithm works perfectly you would see a flat line.
+  * The pace graph shows the "grade adjusted pace". Tips: you can often see the original pace for many devices by selecting the device pace. See [Device](Features#device).
+  * [Difference](Features#difference) for the reference result is to the average "flat" pace. So if you run with the same effort, elevation data is good and the algorithm works perfectly you would see a flat line.
 
-If you [export a trail to an activity](Features#Trail_Import_Export.md) with the functionality activated, the time on the GPS points is from the grade adjusted pace. See also [Grade Adjusted Pace Course](Tutorials#Grade_Adjusted_Pace_Course.md).
+If you [trail-import-export) with the functionality activated, the time on the GPS points is from the grade adjusted pace. See also [Grade Adjusted Pace Course](Tutorials#grade-adjusted-pace-course).
 
 # Other #
 
@@ -336,9 +336,9 @@ There is no direct way to import/export trails. If you want to use the same trai
 
 There are some way to share Trails though. Trails can be exported to activities from the Edit Trail dialog. See the Export button in the lower left corner. The export creates an activity in My Activities that can be exported with normal ST export actions.
 
-Normally, the activity information uses GPS points with time from the current reference activity. However, the time is adjusted if [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md) or [Reference Diff](Features#Reference_Diff.md) is activated.
+Normally, the activity information uses GPS points with time from the current reference activity. However, the time is adjusted if [grade-adjusted-pace) or [Reference Diff](Features#reference-diff) is activated.
 
-Similarly, any activity with GPS can be used to create a trail. See [Create from Splits](Tutorials#Create_from_Splits.md).
+Similarly, any activity with GPS can be used to create a trail. See [Create from Splits](Tutorials#create-from-splits).
 
 # Notes #
 
@@ -399,9 +399,9 @@ If [Unique Routes plugin](http://code.google.com/p/gps-running/) is installed, T
 
 The _Edit_ button opens the UniqueRoutes settings, to modify the selection criteria.
 
-Compare to feature [Add similar with UniqueRoutes](Features#Add_similar_with_UniqueRoutes.md) that adds activities to use with the current trail. The UniqueRoutes trail is the same as selecting a single activity, select the Splits trail, [Add similar with UniqueRoutes](Features#Add_similar_with_UniqueRoutes.md).
+Compare to feature [add-similar-with-uniqueroutes) that adds activities to use with the current trail. The UniqueRoutes trail is the same as selecting a single activity, select the Splits trail, [Add similar with UniqueRoutes](Features#add-similar-with-uniqueroutes).
 
-It is also possible to [Filter Results with UniqueRoutes](Features#Filter_with_UniqueRoutes.md), using [UR Route Snippets](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Selected_Route_Snippet).
+It is also possible to [Filter Results with UniqueRoutes](Features#filter-with-uniqueroutes), using [UR Route Snippets](https://code.google.com/p/gps-running/wiki/UniqueRoutes#Selected_Route_Snippet).
 
 ## HighScore Trail ##
 If [HighScore plugin](http://code.google.com/p/gps-running/) is installed, the plugin can use HighScore to calculate trail results from the used activities, using the settings in HighScore. The default setting is "Minimal Time per specified Distance", but many other settings are possible. See [HighScore wiki](http://code.google.com/p/gps-running/wiki/HighScore) for more information about HighScore.
@@ -414,7 +414,7 @@ Trails can show HighScore for up to 10 activities for each goal. The "primary Hi
 Select Trail results to analyze them in HighScore plugin. Use the context menu in the list.
 See [HighScore wiki](http://code.google.com/p/gps-running/wiki/HighScore) for more information about HighScore.
 
-The difference to [HighScore Trail](Features#HighScore_Trail.md) is that only the result parts are included, not the complete activities used to find trails from. So using the Splits Trail, then Analyze in HighScore should give the same result as the HighScore trail. Analyze in HighScore is also a way to change the HighScore settings.
+The difference to [HighScore Trail](Features#highscore-trail) is that only the result parts are included, not the complete activities used to find trails from. So using the Splits Trail, then Analyze in HighScore should give the same result as the HighScore trail. Analyze in HighScore is also a way to change the HighScore settings.
 
 ## Analyze in PerformancePredictor ##
 Select Trail results to analyze them in PerformancePredictor plugin. Use the context menu in the list.

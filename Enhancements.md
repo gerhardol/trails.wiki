@@ -5,7 +5,7 @@
 
 ## Maybe ##
   * Use Trail activity category to store activities used as Trails. This would also be a simple way to get Trail Categories
-  * Use "Unique Routes - Common Stretches" when resyncing differences ([Features#Resync\_Diff\_at\_Trail\_Points](Features#Resync_Diff_at_Trail_Points.md)) time/distance differences.
+  * Use "Unique Routes - Common Stretches" when resyncing differences ([Resync Diff at Trail Points](Features#resync-diff-at-trail-points)) time/distance differences.
 
 ## Less likely ##
   * Summary line: subtrails

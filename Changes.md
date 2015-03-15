@@ -8,9 +8,9 @@ This page describes the changes between plugin releases. The change log may cont
 
 
 1.2.964 2014-11-29 (Plugin Catalog)
-  * Possibility to [Filter Results with UniqueRoutes](Features#Filter_with_UniqueRoutes.md). The trails will then behave a little more like Strava segments.
-  * Possibility to set a [Default Reference Activity](Features#Default_Reference_Activity.md). The default reference activity can be used to get a fixed activity to compare to or more predictive filter results with UniqueRoutes.
-  * Improvements to comparing [Multiple Data Sources](Tutorials#Multiple_Data_Sources.md), especially when the sources has different sets of pauses. See documentation for details.
+  * Possibility to [Filter Results with UniqueRoutes](Features#filter-with-uniqueroutes). The trails will then behave a little more like Strava segments.
+  * Possibility to set a [Default Reference Activity](Features#default-reference-activity). The default reference activity can be used to get a fixed activity to compare to or more predictive filter results with UniqueRoutes.
+  * Improvements to comparing [Multiple Data Sources](Tutorials#multiple-data-sources), especially when the sources has different sets of pauses. See documentation for details.
   * Graphs over Distance shorter than the total distance and the graph had an offset (not starting at 0 x), the graph was cut.
   * Trails painted the graphs the same as standard ST, i.e. left to right. This means that the fill graph is painted on top of the other graphs. The order is now changed to draw the graphs right to left so the fill graph is in the lowest layer, not hiding other graphs.
 
@@ -48,7 +48,7 @@ This page describes the changes between plugin releases. The change log may cont
 
   * Edit Trail: Deleting a trail point selects the previous point instead of the first
 
-  * GradeAdjustedPace related, [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md) for more details
+  * GradeAdjustedPace related, [Grade Adjusted Pace](Features#grade-adjusted-pace) for more details
 
 > - MervynDavies, GregMaclin and JackDaniels formula previously adjusted speed, not pace. This resulted in a little more aggressive adjustment uphill, a little less downhill.
 
@@ -66,12 +66,12 @@ This page describes the changes between plugin releases. The change log may cont
 
 > - The Vdot/Energy based formulas AlbertoMinetti and ACSM, Pandolf adjusted too much, using linear conversion from energy to speed. Jack Daniels tables uses a smaller factor, not linear dependency energy`<->`speed. (At at least downhill more than 15%, the Minetti study indicates that the efficiency is not exponential either, so the formulas may be off here.)
 
-> - Full implementation of Pandolf formula. It takes the weight of the athlete and equipment into account. The formula also has a terrain factor, that can be set to handle sections of an activity. See [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md).
+> - Full implementation of Pandolf formula. It takes the weight of the athlete and equipment into account. The formula also has a terrain factor, that can be set to handle sections of an activity. See [Grade Adjusted Pace](Features#grade-adjusted-pace).
 
 
 1.2.917 2014-10-10 (Plugin Catalog)
   * Grade Adjusted Pace: Add Kay calculations to the existing methods. Background [Pace and Critical Gradient for Hill Runners: An Analysis of Race Records](http://www.lboro.ac.uk/microsites/maths/research/preprints/papers11/11-38.pdf), hint from a [ST forum post](http://www.zonefivesoftware.com/sporttracks/forums/viewtopic.php?p=85774&sid=cac957fef0d213becd6b06f6140cda0d#p85774). The algoritm study compared hilly races to flat races, with a time based component too.
-  * [UniqueRoutes Trail](Features#UniqueRoutes_Trail.md) - use Trails as a viewer for Unique Routes. This adds the activities matched by UR as results. The previous integration, to insert activities in the selection is not changed.
+  * [UniqueRoutes Trail](Features#uniqueroutes-trail) - use Trails as a viewer for Unique Routes. This adds the activities matched by UR as results. The previous integration, to insert activities in the selection is not changed.
   * The "Modify" button for the built-in trails Splits, Reference Activity, High Score and Unique Routes will now go to the related plugin settings. As the generated trails cannot be modified directly, the Modify button previously had the same functionality as the add button, adding a copy of the activity as a new trail.
 
 
@@ -79,12 +79,12 @@ This page describes the changes between plugin releases. The change log may cont
   * Updated to SportTracks 3.1.5314, that has memory optimizations. This decreases memory consumption when comparing hundreds of results.
   * Two-way trails did not show the result for the "back part" for away and back activities.
   * Tweaking for trail point detection for the start/end point. Previously the closest point was always selected, now points closer than about 5m are preferred (that gives the shortest trail).
-  * Smoothing in the graph is changed with 10 s with PageUp/PageDown. See [Smoothing](Features#Smoothing.md) for details.
+  * Smoothing in the graph is changed with 10 s with PageUp/PageDown. See [Smoothing](Features#smoothing) for details.
   * When changing smoothing in the chart, the zooming level is unchanged.
   * Result List keyboard shortcut Alt-K to get Cadence from other activities (compare to Alt-E for elevation).
-  * [Offset](Features#Offset.md) for results. Normal trails are compared based on the trail points. Splits trail do not have any trail points and an offset can be used to adjust comparison start. This is similar to offset in Overlay plugin. Offset is normally not relevant for normal trails, but can be applied to all trails. Offset can be applied in several ways:
+  * [Offset](Features#offset) for results. Normal trails are compared based on the trail points. Splits trail do not have any trail points and an offset can be used to adjust comparison start. This is similar to offset in Overlay plugin. Offset is normally not relevant for normal trails, but can be applied to all trails. Offset can be applied in several ways:
     * If the trail is Splits and a track overlap in time compared to the reference trail result, an offset is applied based on time automatically.
-    * Chart keyboard shortcuts similar to [Smoothing](Features#Smoothing.md) ('o', PageUp), except that offset is changed instead of smoothing.
+    * Chart keyboard shortcuts similar to [Smoothing](Features#smoothing) ('o', PageUp), except that offset is changed instead of smoothing.
     * Chart keyboard shortcut Alt-'o': select any graph for a result and drag it in the direction you want to offset the result.
     * Chart keyboard shortcut Shift-Ctrl-'o': Apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect time.
   * Selecting in the chart for results with pauses were slightly incorrect. Similarly for the speed tooltip for selected result.
@@ -101,7 +101,7 @@ This page describes the changes between plugin releases. The change log may cont
 
 1.2.844 2013-05-03 (Plugin Catalog)
   * With only one result and one selected, show summary for child results
-  * ['t' shortcut](Features#Result_List.md): Toggle show total instead of average in the summary line.
+  * ['t' shortcut](Features#result-list): Toggle show total instead of average in the summary line.
   * Result List Summary: Ignore Not-a-Number for averages.
   * Better precision for start/end positions on the route. Previously only second resolution was used, even if the start was determined with sub-second precision.
 
@@ -110,16 +110,16 @@ This page describes the changes between plugin releases. The change log may cont
 
 1.2.821 2013-04-07
 
-  * Support for recording elevation from a separate device (for instance with a good barometric elevation device), then use or apply it to a another result/activity (for instance from a device with a good GPS). See [Tutorial](Tutorials#Separate_Elevation_Tracks.md) for a short explanation. (The previous experimental implementation in 1.0.604 is replaced.) Result List Keyboard shortcuts are added:
-    * Use device elevation track for some calculations [Shift-'e' shortcut](Features#Result_List.md).
-    * Use other activities with the same time for the device elevation track [Alt-'e' shortcut](Features#Result_List.md).
-    * Select all results with a separate elevation track [Ctrl-'e' shortcut](Features#Result_List.md).
-  * Support to view "adjusted" elevation, primarily for barometric devices. See [Elevation Points](Features#Elevation_Points.md) and  [Barometric Elevation Adjustment](Tutorials#Barometric_Elevation_Adjustment.md) for more information.
-  * Device elevation (possibly adjusted) can be applied to activities [Alt-'f' shortcut](Features#Result_List.md) or be applied at import. See [Apply Device Elevation to Activity](Tutorials#Apply_Device_Elevation_to_Activity.md).
+  * Support for recording elevation from a separate device (for instance with a good barometric elevation device), then use or apply it to a another result/activity (for instance from a device with a good GPS). See [Tutorial](Tutorials#separate-elevation-tracks) for a short explanation. (The previous experimental implementation in 1.0.604 is replaced.) Result List Keyboard shortcuts are added:
+    * Use device elevation track for some calculations [Shift-'e' shortcut](Features#result-list).
+    * Use other activities with the same time for the device elevation track [Alt-'e' shortcut](Features#result-list).
+    * Select all results with a separate elevation track [Ctrl-'e' shortcut](Features#result-list).
+  * Support to view "adjusted" elevation, primarily for barometric devices. See [elevation-points) and  [Barometric Elevation Adjustment](Tutorials#barometric-elevation-adjustment) for more information.
+  * Device elevation (possibly adjusted) can be applied to activities [result-list) or be applied at import. See [Apply Device Elevation to Activity](Tutorials#apply-device-elevation-to-activity).
 
   * Ascending Speed (VAM), the average vertical speed using the start/end elevation difference. Primarily of interest for cycling.
-  * Result List keyboard shortcut Ctrl-'i': Insert activities in the current category below topmost level. For instance if you use "My Activities:Running:Trail", insert activities in "My Activities:Running". See [Ctrl-'i' shortcut](Features#Result_List.md).
-  * [Trail Sort Priority](Features#Trail_Sort_Priority.md)
+  * Result List keyboard shortcut Ctrl-'i': Insert activities in the current category below topmost level. For instance if you use "My Activities:Running:Trail", insert activities in "My Activities:Running". See [Ctrl-'i' shortcut](Features#result-list).
+  * [Trail Sort Priority](Features#trail-sort-priority)
 
   * Summary was not updated immediately when selecting a trail.
   * Avoid Sync at Trailpoints if only one result.
@@ -131,9 +131,9 @@ This page describes the changes between plugin releases. The change log may cont
   * Better time precision for Splits trail.
 
 1.2.721 2013-02-24 (Plugin Catalog)
-  * Trail attribute [Match Complete Activity](Features#Match_Complete_Activity.md). Let the trail result match the part before the first and after the last trail point.
+  * Trail attribute [Match Complete Activity](Features#match-complete-activity). Let the trail result match the part before the first and after the last trail point.
   * Diff columns for ResultList and EditTrail. Shows the accuracy for the trailpoint, how close the track is to the center of the trail point.
-  * Standard Deviation statistics for the summary result: [Ctrl-'o' shortcut](Features#Result_List.md).
+  * Standard Deviation statistics for the summary result: [Ctrl-'o' shortcut](Features#result-list).
   * Pace/Duration format drop hours if zero. (so 00:40:12 is now displayed as 40:12).
   * Some tweaks to editing trails, for selection and zooming
   * Allow 0 radius, to disable a trail
@@ -179,16 +179,16 @@ Note: Build version changed in this release. (The code repositary changed from S
   * Reference result row is always in italics, also with one result only.
   * Reworked charts to look more like standard SportTracks charts. The primary chart (first selected, with left axis) is always drawn in fill mode. With one result only displayed, the ST standard colors with fill graph for the primary chart is used. With more than one result a more discreet fill mode is selected (slightly transparent to see overlayed charts).
   * Click on chart axis to mark charts for the axis.
-  * Chart marking (like [Mark Unique Routes Common Stretches](Features#Mark_Unique_Routes_Common_Stretches.md) was not always visible.
+  * Chart marking (like [Mark Unique Routes Common Stretches](Features#mark-unique-routes-common-stretches) was not always visible.
   * Using keyboard shortcut in the chart did not always update the state in the chart menu.
   * Changes when selecting/clicking result rows. Previously, both routes and chart (as well as zoom) was done if changing selection. The primary behavior is to mark results that are clicked and still selected.
 > > - Only mark the route that is clicked and selected.
 > > - Only mark the charts for a result clicked and selected if more than one result is selected.
-> > - If Zoom-to-Selection is used (see [Chart shortcut Ctrl-Z](Features#Graph.md), only zoom to results clicked and selected. Note: To zoom to selection, you can select and deselect a result. (See also keyboard shortcut Shift-Z for displaying only selected list rows.)
+> > - If Zoom-to-Selection is used (see [Chart shortcut Ctrl-Z](Features#graph), only zoom to results clicked and selected. Note: To zoom to selection, you can select and deselect a result. (See also keyboard shortcut Shift-Z for displaying only selected list rows.)
 
 
 1.0.627 2013-01-01
-  * Possibility to select and compare more than one trail at the same time [Multiple Trails](Features#Multiple_Trails.md).
+  * Possibility to select and compare more than one trail at the same time [Multiple Trails](Features#multiple-trails).
   * Revised handling when changing selected activities, to select explicitly selected trails.
   * Calculate one trail also when switching to all activities. The plugin previously calculated if any activities covered the area for a trail only (but no trail calculation) when selecting more than 200 activities.
   * Do not select trails with more than 250 results automatically. This is to void the slow handling in ST charts when displaying charts. Previously for instance using Splits trail, use "Mark other sub Trails or splits in list" and selecting all activities could cause ST to work for a longer time. It is still possible to explicitly select a trail to get all results (the number of results are visible in the trail list).
@@ -205,7 +205,7 @@ Note: Build version changed in this release. (The code repositary changed from S
   * New attributes for trails:
 > > - TwoWay match: Match also reverse matches. See [Two-Way Trail](Features#Two-Way_Trail.md).
 > > - Temporary Trail: Do not save the trail when exiting ST
-> > - Name match: In addition to trail point match, also match on activity name. See [Match by Name](Features#Match_by_Name.md).
+> > - Name match: In addition to trail point match, also match on activity name. See [Match by Name](Features#match-by-name).
   * In addition, option to not include trail in global matches. This is hidden in the GUI for now for now.
 
 1.0.604 2012-12-05 - Plugin Catalog
@@ -213,40 +213,40 @@ Note: Build version changed in this release. (The code repositary changed from S
   * Some support for recording elevation from  a separate device, then use or apply it to a another result/activity. This can be used to use the barometric elevation from a device for a GPS device.
 
 > The implementation is unofficial, limited and not documented, may be changed in the future.
-Use [Keyboard shortcut Shift-'t'](Features#Result_List.md) to insert activities with similar time as the reference result. The inserted result device elevation tracks will then be used as the device elevation tracks for the reference activity.
+Use [Keyboard shortcut Shift-'t'](Features#result-list) to insert activities with similar time as the reference result. The inserted result device elevation tracks will then be used as the device elevation tracks for the reference activity.
 Some new Result List Keyboard shortcuts (note that this is changed in 1.2.821):
     * Alt-'e': Adjusts the separate elevation track (but not the GPS elevation) for the selected result, compared to the reference result. Use to adjust barometric elevation with an offset.
-    * Ctrl-'e': Apply the elevation from the inserted activity to the reference activity. The elevation is then aligned in the same as [Chart 'a'](Features#Graph.md).
+    * Ctrl-'e': Apply the elevation from the inserted activity to the reference activity. The elevation is then aligned in the same as [Chart 'a'](Features#graph).
     * Shift-'e': Toggle Use normal elevation and device elevation for Grade Adjusted Pace.
 
 1.0.597 2012-10-28
-  * [Features#HighScore\_Trail](Features#HighScore_Trail.md) can show HighScore for more than one activity
+  * [HighScore Trail](Features#highscore-trail) can show HighScore for more than one activity
   * Mark Reference result with italics
   * Set order column in result list (instead of order following an activity)
 
 1.0.593 2012-09-24
-  * Simple GUI to adjust split adjust times. See [Reference Diff](Features#Reference_Diff.md).
-  * Split time diff can also be set if [Grade Adjusted Pace](Features#Grade_Adjusted_Pace.md) is not set.
+  * Simple GUI to adjust split adjust times. See [Reference Diff](Features#reference-diff).
+  * Split time diff can also be set if [Grade Adjusted Pace](Features#grade-adjusted-pace) is not set.
 
 1.0.588 2012-09-22
   * Grade Adjusted Pace settings are saved in preferences.
-  * Possibility to somehow adjust "racesplit" times when viewing differences. See [Grade Adjusted Pace Course](Tutorials#Grade_Adjusted_Pace_Course.md).
+  * Possibility to somehow adjust "racesplit" times when viewing differences. See [Grade Adjusted Pace Course](Tutorials#grade-adjusted-pace-course).
 
 1.0.583 2012-09-21
-  * Grade Adjusted Pace: Possibility to estimate time/pace as it would be running on "flat" surface. This includes diff and pace graphs too. See [Features#Grade\_Adjusted\_Pace](Features#Grade_Adjusted_Pace.md).
+  * Grade Adjusted Pace: Possibility to estimate time/pace as it would be running on "flat" surface. This includes diff and pace graphs too. See [Grade Adjusted Pace](Features#grade-adjusted-pace).
   * Make device charts slightly more red/purple to easier distinguish them from normal chart lines.
   * Smoothing over unchanged borders were off with one trail point.
 
 1.0.566 2012-08-05
   * Editing Trails with drag&drop did not work with Google Maps due to limitation in ST API. Workaround implemented.
   * Integration with PerformancePredictor and HighScore Plugins.
-> > - Popups calculated the Trail Results (not necessarily the complete distance). See [Features#Analyze\_in\_HighScore](Features#Analyze_in_HighScore.md) and [Features#Analyze\_in\_PerformancePredictor](Features#Analyze_in_PerformancePredictor.md).
+> > - Popups calculated the Trail Results (not necessarily the complete distance). See [analyze-in-highscore) and [Features#Analyze in PerformancePredictor](Features#analyze-in-performancepredictor).
 > > - Predict Performance on one distance (default 10km) in the result list
-  * Stopped Time can be excluded for certain activities only. See [Features#ExcludeStoppedCategory](Features#ExcludeStoppedCategory.md).
+  * Stopped Time can be excluded for certain activities only. See [ExcludeStoppedCategory](Features#excludestoppedcategory).
 
 1.0.555 2012-07-20
-  * Possibility to control smoothing over sub result borders. For instance when running intervals and start/stopping sharply, the normal smoothing does not work well. The setting can be controlled from the Graph menu or by the keyboard shortcut Ctrl-'a'. See [Features#Smoothing](Features#Smoothing.md) for further information.
-  * The graphs for the left axis can be aligned to the reference graphs, to for instance align elevation from one activity to another. There are several ways to align the graphs: None (Default), Start, End, Average, Min, Max. The setting can be controlled with the keyboard shortcut 'a'. See [Features#Chart\_Alignment](Features#Chart_Alignment.md) for further information.
+  * Possibility to control smoothing over sub result borders. For instance when running intervals and start/stopping sharply, the normal smoothing does not work well. The setting can be controlled from the Graph menu or by the keyboard shortcut Ctrl-'a'. See [Smoothing](Features#smoothing) for further information.
+  * The graphs for the left axis can be aligned to the reference graphs, to for instance align elevation from one activity to another. There are several ways to align the graphs: None (Default), Start, End, Average, Min, Max. The setting can be controlled with the keyboard shortcut 'a'. See [Chart Alignment](Features#chart-alignment) for further information.
   * Device information: SpeedPace, Elevation, DeviceDist (diff was previously Device only)
   * Device distance diff scale was flipped, i.e. device was behind did show positive numbers
   * If only one normal result is selected in the list, show summary result for all
@@ -296,10 +296,10 @@ Some new Result List Keyboard shortcuts (note that this is changed in 1.2.821):
   * Removed AvgGrade from the list. It showed the avg from the chart\*100. A proper value would have been sum of ascent/descent divided with distance, but ascent/descent is not currently available.
 
 1.0.473 2011-11-19
-  * Result List keyboard shortcut: Ctrl-'z' to toggle "Zoom to selection", normal is to center on location only. Also, when selecting in chart, mark all routes. [Ctrl-'z' shortcut](Features#Result_List.md)
-  * Result List keyboard shortcut Ctrl-'t': Diff over time: to see diff over time based on absolute time. If the results do not have overlapping times, the diff over time is based on elapsed time. See [Multiple Data Sources](Tutorials#Multiple_Data_Sources.md) for an example to use this.
-  * Result List keyboard shortcut: Shift-'t' to insert activities with overlapping times. See [Multiple Data Sources](Tutorials#Multiple_Data_Sources.md) for an example to use this.
-  * Chart for GPS distance compared to device distance (if distance track has been imported). See See [Compare Data Sources](Tutorials#Compare_Data_Sources.md) for an example to use this.
+  * Result List keyboard shortcut: Ctrl-'z' to toggle "Zoom to selection", normal is to center on location only. Also, when selecting in chart, mark all routes. [Ctrl-'z' shortcut](Features#result-list)
+  * Result List keyboard shortcut Ctrl-'t': Diff over time: to see diff over time based on absolute time. If the results do not have overlapping times, the diff over time is based on elapsed time. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
+  * Result List keyboard shortcut: Shift-'t' to insert activities with overlapping times. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
+  * Chart for GPS distance compared to device distance (if distance track has been imported). See See [Compare Data Sources](Tutorials#compare-data-sources) for an example to use this.
 
 1.0.458 2011-10-04 - In Plugin Catalog
   * Edit Trails:
@@ -325,7 +325,7 @@ Some new Result List Keyboard shortcuts (note that this is changed in 1.2.821):
   * Diff Distance over Time always show difference to itself, not diff to reference
 
 1.0.430 2011-08-21
-  * Split handling of rest laps and non-required points: 'a' handles active laps only, new keyboard shortcut 'n' handles non-required only. See [Features#Result\_List](Features#Result_List.md).
+  * Split handling of rest laps and non-required points: 'a' handles active laps only, new keyboard shortcut 'n' handles non-required only. See [Result List](Features#result-list).
   * When creating diff charts for subsplits, use the corresponding subsplit for
 the reference (previously the complete ref was used, so subsplits were compared to the beginning of the reference).
 
@@ -361,12 +361,12 @@ the reference (previously the complete ref was used, so subsplits were compared 
   * German translation by omb
   * French translation by meven (existed previously, but was not built correctly).
   * Some Spanish translation updates
-  * Possibility to see distance from trail point to first GPS point. See [Features#Result\_List](Features#Result_List.md), keyboard shortcut 'i'.
-  * ResultList shortcut Shift-'c': Use CommonStretches for Diff Time over Distance. See [Features#Result\_List](Features#Result_List.md).
+  * Possibility to see distance from trail point to first GPS point. See [Result List](Features#result-list), keyboard shortcut 'i'.
+  * ResultList shortcut Shift-'c': Use CommonStretches for Diff Time over Distance. See [Result List](Features#result-list).
 
 1.0.389 2011-07-23 - In Plugin Catalog
   * Diff time and distance checks could be incorrect if the activities differed a lot (i.e. if the non ref activities had a long detour).
-  * Possibility to override "Include Stopped" for certain categories. See [Features#Hidden\_Options](Features#Hidden_Options.md).
+  * Possibility to override "Include Stopped" for certain categories. See [Hidden Options](Features#hidden-options).
   * For Splits trail: If an activity has no laps, create a trail point every kilometer, to have something to start with.
   * When selecting a large activity set, the trail was not calculated (as intended), but the GUI did show a selected trail anyway.
 
@@ -374,10 +374,10 @@ the reference (previously the complete ref was used, so subsplits were compared 
   * Edit Trail: Always show activity time/distance (instead of result time/distance).
   * Edit Trail: Double click on Distance/Time will set TrailPoint.
   * Edit Trail: Show Distance/Time also for added point (before there is a result including the point).
-  * Possible to show only Reference Result for graphs for right side axis. See [Features#Result\_List](Features#Result_List.md).
-  * Add setting for Add Current Activity. Runs if single activities are selected. Previously only keyboard shortcut [Features#Result\_List](Features#Result_List.md), 'i'.
+  * Possible to show only Reference Result for graphs for right side axis. See [Result List](Features#result-list).
+  * Add setting for Add Current Activity. Runs if single activities are selected. Previously only keyboard shortcut [Result List](Features#result-list), 'i'.
   * Do not draw track on route if there is a pause. (ST paints the track but marks where it start, but pause markers could be hiding info if there are many tracks).
-  * Handle non-required points as start of pause laps, optionally handle them as pauses. See [Features#Result\_List](Features#Result_List.md).
+  * Handle non-required points as start of pause laps, optionally handle them as pauses. See [Result List](Features#result-list).
   * Delta Time over Distance had incorrect offsets at pauses.
   * Selecting on map (for single activity) also selects for subsplits.
   * Graphs over time with pauses were incorrect
