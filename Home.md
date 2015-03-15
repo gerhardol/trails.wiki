@@ -1,6 +1,6 @@
 Trails Plugin is a [SportTracks](http://www.zonefivesoftware.com/SportTracks/) plugin allows analysis of data in SportTracks by **trail** without modifying activity data.
 
-![](/gerhardol/trails.wiki/raw/master/images/overview.png)
+![](/gerhardol/trails/wiki/master/images/overview.png)
 
 Trails plugin is all about comparing parts 'trails' in activities.
 
