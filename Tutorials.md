@@ -18,7 +18,7 @@ You can create a trail from the splits in the current activity (edit the Referen
 
 ![](images/add_trail_1.jpg)
 
-  * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#List-Route-Chart_interaction.md) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](/images/add_trail_3.jpg).)
+  * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#List-Route-Chart_interaction.md) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](images/add_trail_3.jpg).)
 
 ![](images/add_trail_2.jpg)
 
@@ -58,7 +58,7 @@ Similar to [Select on Map](Tutorials#select-on-map).
 # Examples #
 ## Compare to similar activities ##
 ### Background ###
-I run similar tracks regularly. These are especially interesting to compare for me. The tracks are standardized, with minor variations, so comparing makes sense. As the tracks are quite short and run with colleaugues at maximum speed, the performance is an indication of the current fitness.
+I run similar tracks regularly. These are especially interesting to compare for me. The tracks are standardized, with minor variations, so comparing makes sense. As the tracks are quite short and run with colleagues at maximum speed, the performance is an indication of the current fitness.
 All these tracks start with a warmup, stretching then the fast part. There is a slower lap in the middle for one of the tracks (on the top of a hill), occasionally there is a cooldown too.
 
 Before Trails, I used Active/Rest laps to mark the interesting (fast) parts as active. The lap classification is mostly automatic, by using [MiscPlugin](/MiscPlugin#Detect_rest_laps). However, there are still differences in the taken path.
@@ -112,7 +112,7 @@ Some background: [Device](Features#device).
   * Select the Device->Diff Distance Graph
   * Select the "interesting" parts of the difference in the chart.
 
-> - An [example](/images/images/device_slow_diff.png) from a Garmin ForeRunner 305 for a slow section where the device seem to make a better job than post-processing the points, like ST does.
+  * An [example](images/images/device_slow_diff.png) from a Garmin ForeRunner 305 for a slow section where the device seem to make a better job than post-processing the points, like ST does.
 
 In addition, see [Ctrl-'s' shortcut](Features#result-list) to see the device readings (like Manual Calculations) for the result.
 
@@ -124,20 +124,20 @@ Note: When comparing activities based on time, it is often better to base offset
 
   * Select one of the activities.
   * Insert other activities [Shift-'t' shortcut](Features#result-list)
-> > - Set X-axis in chart to Time, as same datasources are best compared per time.
-> > - Set the results that overlaps the reference results to use the reference result pauses [result-list). This makes it possible to compare results also when pauses differ. One example is to compare interval trainings, where one of the activities are using _Rest is Pause_ ['a' shortcut](Features#result-list).
-> > - Set the results that overlaps the reference results to distance diff based on time-of-day [Shift-Ctrl-Alt-'t' shortcut](Features#result-list). Together with using the same pauses, the distance-diff-over-time is more accurate.
+    * Set X-axis in chart to Time, as same datasources are best compared per time.
+    * Set the results that overlaps the reference results to use the reference result pauses [result-list). This makes it possible to compare results also when pauses differ. One example is to compare interval trainings, where one of the activities are using _Rest is Pause_ ['a' shortcut](Features#result-list).
+    * Set the results that overlaps the reference results to distance diff based on time-of-day [Shift-Ctrl-Alt-'t' shortcut](Features#result-list). Together with using the same pauses, the distance-diff-over-time is more accurate.
 
   * Add Diff-Distance graph [Differences](Features#differences) to show differences between the source.
   * Add other sources to see the tracks (but no difference implemented), for instance heart rate.
-> > Note: If you have hidden other than reference results, [Ctrl-'r' shortcut](Features#graph), activate them again.
+    Note: If you have hidden other than reference results, [Ctrl-'r' shortcut](Features#graph), activate them again.
 
 
-> - An [example](/images/images/hr_diff.png) for HR diff where one of the devices seem to have too high readings in the end of the activity. Note that neither of the HR tracks can be trusted before 6 minutes (the warmup is not included in the displayed trail, so it is first about after 12 minutes that the devices start recording relative reliable data).
+  * An [example](images/images/hr_diff.png) for HR diff where one of the devices seem to have too high readings in the end of the activity. Note that neither of the HR tracks can be trusted before 6 minutes (the warmup is not included in the displayed trail, so it is first about after 12 minutes that the devices start recording relative reliable data).
 
-> - An [example](/images/images/devices_diff.png) for the distance differences for two devices. The yellow device seem to have a overshot at the zoomed part. Note also that the yellow device distance increases slightly more than the green device in the end (but 30m is not a lot accumulated distance diff).
+  * An [example](images/images/devices_diff.png) for the distance differences for two devices. The yellow device seem to have a overshot at the zoomed part. Note also that the yellow device distance increases slightly more than the green device in the end (but 30m is not a lot accumulated distance diff).
 
-> - An [example](/images/images/activity_summary.png) for 51 activities, differing from 4176m to 4276m (average 4208m). The activities with slightly different path has been removed from the results. The longest result were a combination of small detours aroung ice patches and bad GPS reception, giving a total of 1.5% over the average result. Most "long" results are slow, the distance is shorter for faster results (the wiggling GPS track has less effect). See also standard deviation [Ctrl-'o' shortcut](Features#result-list), to see the quality of the data.
+  * An [example](images/images/activity_summary.png) for 51 activities, differing from 4176m to 4276m (average 4208m). The activities with slightly different path has been removed from the results. The longest result were a combination of small detours aroung ice patches and bad GPS reception, giving a total of 1.5% over the average result. Most "long" results are slow, the distance is shorter for faster results (the wiggling GPS track has less effect). See also standard deviation [Ctrl-'o' shortcut](Features#result-list), to see the quality of the data.
 
 ### Separate Elevation Tracks ###
 GPS elevation is normally inferior to barometric elevation. However, a barometric device like a bicycle computer may not have a GPS or a GPS that is not suitable for activities like running. The plugin can combine the information and present the results without changing the activities.
@@ -154,8 +154,8 @@ GPS elevation is normally inferior to barometric elevation. However, a barometri
 The plugin can adjust barometric elevation tracks to compensate for elevation offset and drift. See also [Elevation Points](Features#elevation-points). The changes is for display only.
 
   * Set elevation for at least one trail point matching an activity.
-> > - The best result is normally achieved if the first and last activity part only matches. An exception is if the pressure suddenly changes during the activity, then multiple elevation points may help.
-> > - The trail point elevation can be set for any trail point that matches the activity, not necessarily for a trail matching the activity. However, if a trail matches the activity, these points only are used. So if you have several activities starting at for instance "Home", it is enough to set elevation for one point in one trail.
+    * The best result is normally achieved if the first and last activity part only matches. An exception is if the pressure suddenly changes during the activity, then multiple elevation points may help.
+    * The trail point elevation can be set for any trail point that matches the activity, not necessarily for a trail matching the activity. However, if a trail matches the activity, these points only are used. So if you have several activities starting at for instance "Home", it is enough to set elevation for one point in one trail.
   * Set elevation for a trail point by editing a trail, click the elevation field for the trail point to set, set the elevation (possibly specify unit), press TAB, save trail.
   * If the activity do not have a separate elevation track (not added by all ST importers), you must configure the device name in the plugin settings.
   * Configure the elevation adjustment with the [Shift-Ctrl-'e' shortcut](Features#).
@@ -179,8 +179,8 @@ The plugin can create a track with the pace adjusted to the grade. See [Grade Ad
 
   * Get a track for the activity, preferably one with a barometric elevation.
   * Set the time on the track.
-> > - If the activity has no Distance track, go to Summary page, set manual calculation, set the activity time.
-> > - If the activity has a Distance track, select Edit->Data Tracks, Data track "Distance". Export the Distance track. Remove all but the first, second and last line. Change Seconds column on the last line to the desired time.
+    * If the activity has no Distance track, go to Summary page, set manual calculation, set the activity time.
+    * If the activity has a Distance track, select Edit->Data Tracks, Data track "Distance". Export the Distance track. Remove all but the first, second and last line. Change Seconds column on the last line to the desired time.
   * Set time on GPS points, use [MiscPlugin](/MiscPlugin#SetTimeGPS).
   * [Optional](Optional.md) It is possible to set a split time, if you for instance want to have a negative split (first half faster than second), see [Reference Diff](Features#reference-diff).
   * Select Trails Activity Page, Splits or Reference Activity trail, _Edit_ button. See [export a trail to an activity](Features#trail-import-export).
