@@ -9,14 +9,14 @@ See separate page: [Getting Started](Tutorials)
 ![](images/overview.png)
 
 ## List of Trails ##
-  * ![](/trails/raw/master/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](Features#filter-with-uniqueroutes), the number of filtered results will be listed too.)
-  * ![](https://github.com/gerhardol/trails/raw/master/Resources/square-green-remove.png) All required points have not been hit for this trail, but there is still a result. See [Partial Trails](Features#partial-trails).
+  * ![](/gerhardol/trails/raw/master/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](Features#filter-with-uniqueroutes), the number of filtered results will be listed too.)
+  * ![](/gerhardol/trails/raw/master/Resources/square-green-remove.png) All required points have not been hit for this trail, but there is still a result. See [Partial Trails](Features#partial-trails).
   * ![](/gerhardol/trails/raw/master/Resources/square-green-check.png) The result is for a generated Trail, no results has been calculated yet. See [Split Analysis](Features#split-analysis).
-  * ![](https://github.com/gerhardol/trails/raw/master/Resources/square-green-plus.png) There are activities in bounds, but no results has been calculated yet, to avoid longer calculation times when viewing many activities. The number of activities in bounds are shown. See [Multiple Activities](Features#multiple-activities).
-  * ![](https://github.com/gerhardol/trails/raw/master/Resources/square-red-plus.png) Red square with plus means that all trail points are included in the area for at least one activity and that at least one trail point matches (the list shows the number of partial matches and inbound activities). If you did go on this trail, try increasing the radius of the trail-points, or modify the trail-points slightly. You can list all activities inbound: [Add InBound activities as results](Features#add-inbound-activities-as-results)
+  * ![](/gerhardol/trails/raw/master/Resources/square-green-plus.png) There are activities in bounds, but no results has been calculated yet, to avoid longer calculation times when viewing many activities. The number of activities in bounds are shown. See [Multiple Activities](Features#multiple-activities).
+  * ![](/gerhardol/trails/raw/master/Resources/square-red-plus.png) Red square with plus means that all trail points are included in the area for at least one activity and that at least one trail point matches (the list shows the number of partial matches and inbound activities). If you did go on this trail, try increasing the radius of the trail-points, or modify the trail-points slightly. You can list all activities inbound: [Add InBound activities as results](Features#add-inbound-activities-as-results)
     Note: Searches are pruned when possible, so if the first required point does not match, the icon will be a solid red square.
-  * ![](https://github.com/gerhardol/trails/raw/master/Resources/square-red-16-ns.png) Red square means that no activity matches the trail, but all trail points are included in the area for at least one activity.
-  * ![](https://github.com/gerhardol/trails/raw/master/Resources/square-blue-16-ns.png) Blue square means the no selected activity is included in the trail area.
+  * ![](/gerhardol/trails/raw/master/Resources/square-red-16-ns.png) Red square means that no activity matches the trail, but all trail points are included in the area for at least one activity.
+  * ![](/gerhardol/trails/raw/master/Resources/square-blue-16-ns.png) Blue square means the no selected activity is included in the trail area.
   * No icon means no information, like HighScore Trail when HighScore is not installed or the Elevation trail (see [Barometric Elevation Adjustment](Features#barometric-elevation-adjustment)). This also applies to trails without any trail points or a 0 radius.
 
 

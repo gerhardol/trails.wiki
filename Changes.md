@@ -382,7 +382,7 @@ Use [Keyboard shortcut Shift-'t'](Features#result-list) to insert activities wit
   * Selecting on map (for single activity) also selects for subsplits.
   * Graphs over time with pauses were incorrect
   * Internal restructuring to minimize memory usage and speed up handling. However, the pause handling for Delta and time graphs offsets this some.
-  * Exception occurred if ST was started without logbook ([issue 23](https://github.com/gerhardol/trails/issues/23)).
+  * Exception occurred if ST was started without logbook ([issue 23](/gerhardol/trails/issues/23)).
 
 1.0.364 2011-06-24 - In Plugin Catalog
   * Edit Trail: Reference Time/Distance shown
