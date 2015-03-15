@@ -76,7 +76,7 @@ Similar to [Select on Map](Tutorials#select-on-map).
 I run similar tracks regularly. These are especially interesting to compare for me. The tracks are standardized, with minor variations, so comparing makes sense. As the tracks are quite short and run with colleagues at maximum speed, the performance is an indication of the current fitness.
 All these tracks start with a warmup, stretching then the fast part. There is a slower lap in the middle for one of the tracks (on the top of a hill), occasionally there is a cooldown too.
 
-Before Trails, I used Active/Rest laps to mark the interesting (fast) parts as active. The lap classification is mostly automatic, by using [MiscPlugin](/gerhardol/sporttracks-miscplugin/wiki/MiscPlugin#Detect_rest_laps). However, there are still differences in the taken path.
+Before Trails, I used Active/Rest laps to mark the interesting (fast) parts as active. The lap classification is mostly automatic, by using [MiscPlugin](/gerhardol/sporttracks-miscplugin/wiki/MiscPlugin#detect-rest-laps). However, there are still differences in the taken path.
 This shows the time/distance/average pace. However, there are no graphs (other than split times) and not possible to simply compare details between activities.
 
 ### Create Trail ###
@@ -196,7 +196,7 @@ The plugin can create a track with the pace adjusted to the grade. See [Grade Ad
   * Set the time on the track.
     * If the activity has no Distance track, go to Summary page, set manual calculation, set the activity time.
     * If the activity has a Distance track, select Edit->Data Tracks, Data track "Distance". Export the Distance track. Remove all but the first, second and last line. Change Seconds column on the last line to the desired time.
-  * Set time on GPS points, use [MiscPlugin](/gerhardol/sporttracks-miscplugin/wiki/MiscPlugin#SetTimeGPS).
+  * Set time on GPS points, use [MiscPlugin](/gerhardol/sporttracks-miscplugin/wiki/MiscPlugin#settimegps).
   * [Optional](Optional) It is possible to set a split time, if you for instance want to have a negative split (first half faster than second), see [Reference Diff](Features#reference-diff).
   * Select Trails Activity Page, Splits or Reference Activity trail, _Edit_ button. See [export a trail to an activity](Features#trail-import-export).
 

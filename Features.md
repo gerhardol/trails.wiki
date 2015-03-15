@@ -88,7 +88,7 @@ This feature is similar to category average in [Overlay plugin](https://github.c
 There is no display on the route for the summary line.
 
 ## Reference Result and Reference Activity ##
-The plugin selects one of the results as the _reference result_, the activity for the result is the _reference activity_. The reference result is used when [reference-diff) or [Features#Filter with UniqueRoutes](Features#filter-with-uniqueroutes).
+The plugin selects one of the results as the _reference result_, the activity for the result is the _reference activity_. The reference result is used when [reference-diff) or [Filter with UniqueRoutes](Features#filter-with-uniqueroutes).
 
 The plugin also uses the reference result and activity, trying to keep selected the activity when switching trail or set of activities.
 
@@ -472,7 +472,7 @@ It is also possible to predict the distance for one distance based on the trail 
 Similar, Trails can show the ideal time for a distance, similar to Ideal Time in Performance Predictor. However, Trails also includes the estimated impact from hills.
 
 ## ExcludeStoppedCategory ##
-In ST, "include time below stooped speed" is global for all activities, not per category. This makes it difficult to exclude stopped time for cycling, but not for running, as GPS is unreliable at lower speeds. (The stopped speed could be set to 0 for running, but then you will not have a notion of stopped time at all.)
+In ST, "include time below stopped speed" is global for all activities, not per category. This makes it difficult to exclude stopped time for cycling, but not for running, as GPS is unreliable at lower speeds. (The stopped speed could be set to 0 for running, but then you will not have a notion of stopped time at all.)
 
 To have this dynamically per category, set the activity name (or part of the category name path) in Settings. The list is a semicolon separated list with Category names (or parent category names) that should not include stopped time. Example: "Cycling;Cykling"
 

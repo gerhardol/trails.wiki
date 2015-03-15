@@ -3,6 +3,6 @@ This is not a general SportTracks plugin description. See for instance [here](ht
 Most of trails development setup is the same as for GPS-running plugins, see here:
 https://github.com/gerhardol/gps-running/wiki/Developers
 
-For translations, see this link [translations](https://github.com/gerhardol/gps-running/wiki/Developers#Translations).
+For translations, see this link [translations](https://github.com/gerhardol/gps-running/wiki/Developers#translations).
 
 Patches are accepted.
