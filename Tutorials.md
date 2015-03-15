@@ -1,4 +1,19 @@
+## Contents
 
+- [CreateTrail](#createtrail)
+    - [CreatefromSplits](#createfromsplits)
+    - [SelectonMap](#selectonmap)
+- [EditTrail](#edittrail)
+    - [Addbyselectingonmap](#addbyselectingonmap)
+    - [Editposition](#editposition)
+- [Examples](#examples)
+    - [Comparetosimilaractivities](#comparetosimilaractivities)
+    - [Hills](#hills)
+    - [Findactivitiesclosetolocation](#findactivitiesclosetolocation)
+    - [CompareDataSources](#comparedatasources)
+    - [Dot-Racing](#dotracing)
+
+<!-- end toc -->
 
 You can create a trail from the splits in the current activity (edit the Reference Activity) or by selecting points on the route view.
 
