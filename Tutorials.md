@@ -18,7 +18,7 @@ You can create a trail from the splits in the current activity (edit the Referen
 
 ![](images/add_trail_1.jpg)
 
-  * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#List-Route-Chart_interaction.md) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](images/add_trail_3.jpg).)
+  * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#list-route-chart-interaction) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](images/add_trail_3.jpg).)
 
 ![](images/add_trail_2.jpg)
 
@@ -182,7 +182,7 @@ The plugin can create a track with the pace adjusted to the grade. See [Grade Ad
     * If the activity has no Distance track, go to Summary page, set manual calculation, set the activity time.
     * If the activity has a Distance track, select Edit->Data Tracks, Data track "Distance". Export the Distance track. Remove all but the first, second and last line. Change Seconds column on the last line to the desired time.
   * Set time on GPS points, use [MiscPlugin](/MiscPlugin#SetTimeGPS).
-  * [Optional](Optional.md) It is possible to set a split time, if you for instance want to have a negative split (first half faster than second), see [Reference Diff](Features#reference-diff).
+  * [Optional](Optional) It is possible to set a split time, if you for instance want to have a negative split (first half faster than second), see [Reference Diff](Features#reference-diff).
   * Select Trails Activity Page, Splits or Reference Activity trail, _Edit_ button. See [export a trail to an activity](Features#trail-import-export).
 
 ## Dot-Racing ##

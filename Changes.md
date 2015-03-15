@@ -203,7 +203,7 @@ Note: Build version changed in this release. (The code repositary changed from S
   * ToolTips in EditTrail menu
   * Possibility to reverse the trail points in a trail
   * New attributes for trails:
-    * TwoWay match: Match also reverse matches. See [Two-Way Trail](Features#Two-Way_Trail.md).
+    * TwoWay match: Match also reverse matches. See [Two-Way Trail](Features#two-way-trail).
     * Temporary Trail: Do not save the trail when exiting ST
     * Name match: In addition to trail point match, also match on activity name. See [Match by Name](Features#match-by-name).
   * In addition, option to not include trail in global matches. This is hidden in the GUI for now for now.
@@ -267,7 +267,7 @@ Use [Keyboard shortcut Shift-'t'](Features#result-list) to insert activities wit
   * For pace graphs, smooth speed before converting to pace, as slow points close to fast points gives weird results.
 
 1.0.519 2012-04-22 - Plugin Catalog
-  * Multi select on map possible: Click twice on a "trail route" to select. Multi selection possible by continue clicking. See [List-Route-Chart interaction](Features#List-Route-Chart_interaction.md) for more details.
+  * Multi select on map possible: Click twice on a "trail route" to select. Multi selection possible by continue clicking. See [List-Route-Chart interaction](Features#list-route-chart-interaction) for more details.
   * When editing an activity, update list without manual recalculation. Chart results requires update of charts and trail detection requires recalculation still, for performance reasons.
   * Algorithms to detect short trails improved. Previously, the start to match for next point was done with some margin to current match.
   * When marking sections of a trail, interpolate positions between GPS points, to show position more accurately.

@@ -1,7 +1,7 @@
 
 
 # Getting Started #
-See separate page: [Getting Started](Tutorials.md)
+See separate page: [Getting Started](Tutorials)
 
 # User Interface #
 
