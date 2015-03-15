@@ -16,25 +16,25 @@ You can create a trail from the splits in the current activity (edit the Referen
 
   * Ensure that the trails currently has selected points.
 
-![](/images/add_trail_1.jpg)
+![](images/add_trail_1.jpg)
 
   * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#List-Route-Chart_interaction.md) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](/images/add_trail_3.jpg).)
 
-![](/images/add_trail_2.jpg)
+![](images/add_trail_2.jpg)
 
-  * Press the _Add_ button. ![](/images/add_button.jpg)
+  * Press the _Add_ button. ![](images/add_button.jpg)
 
   * Press No in the popup to add a new trail (Yes to create a copy if the trail is generated, add to current if the trail is user defined).
 
   * Give the trail a name, and specify a radius to be used for each point of the trail. Optionally unselect Required option (see [Partial Trails](Features#partial-trails)) and set a name for points.
 
-![](/images/add_trail_4.jpg)
+![](images/add_trail_4.jpg)
 
-  * Press _Add_ ![](/images/add_button.jpg), position the point on the map with drag&drop
+  * Press _Add_ ![](images/add_button.jpg), position the point on the map with drag&drop
 
   * You have now added a trail. To add more points after creation, see [Edit Trail](Tutorials#edit-trail).
 
-![](/images/add_trail_5.jpg)
+![](images/add_trail_5.jpg)
 
 # Edit Trail #
 Note: When editing a trail, the trail matching is more forgiving and for instance shows matches also if they are not in order, to support editing the trail.
@@ -45,7 +45,7 @@ Similar to [Select on Map](Tutorials#select-on-map).
   * Select a single activity (in Daily Activity or Reports view).
   * Select the trail to edit.
   * Select a point on the map (more than one can be selected, see [Select on Map](Tutorials#select-on-map)).
-  * Press _Add_ button ![](/images/add_button.jpg).
+  * Press _Add_ button ![](images/add_button.jpg).
   * Press Yes to add to current trail.
   * By default, the point is added after the current point in the trail. Use Arrow buttons to move the point to correct position.
   * Use refresh to check the trail points for the current activity. Note that the position calculation also displays points out-of-order compared to normal trail calculations, so what matches in Edit trail may not match normal trails.
