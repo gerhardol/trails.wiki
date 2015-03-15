@@ -16,25 +16,25 @@ You can create a trail from the splits in the current activity (edit the Referen
 
   * Ensure that the trails currently has selected points.
 
-![http://wiki.trails.googlecode.com/hg/images/add_trail_1.jpg](http://wiki.trails.googlecode.com/hg/images/add_trail_1.jpg)
+![](/images/add_trail_1.jpg)
 
-  * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#List-Route-Chart_interaction.md) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](http://wiki.trails.googlecode.com/hg/images/add_trail_3.jpg).)
+  * In Route Explore mode, click the GPS point that marks the beginning of the trail. A "small" selection will select one point, a longer will select both the beginning and the end as points. It is possible to multi select on the route too [Multi Select](Features#List-Route-Chart_interaction.md) or Ctrl-click in the graph. (In ST2 you can select subsequent GPS points on the route by holding down Ctrl, see [here](/images/add_trail_3.jpg).)
 
-![http://wiki.trails.googlecode.com/hg/images/add_trail_2.jpg](http://wiki.trails.googlecode.com/hg/images/add_trail_2.jpg)
+![](/images/add_trail_2.jpg)
 
-  * Press the _Add_ button. ![http://wiki.trails.googlecode.com/hg/images/add_button.jpg](http://wiki.trails.googlecode.com/hg/images/add_button.jpg)
+  * Press the _Add_ button. ![](/images/add_button.jpg)
 
   * Press No in the popup to add a new trail (Yes to create a copy if the trail is generated, add to current if the trail is user defined).
 
   * Give the trail a name, and specify a radius to be used for each point of the trail. Optionally unselect Required option (see [Partial Trails](Features#Partial_Trails.md)) and set a name for points.
 
-![http://wiki.trails.googlecode.com/hg/images/add_trail_4.jpg](http://wiki.trails.googlecode.com/hg/images/add_trail_4.jpg)
+![](/images/add_trail_4.jpg)
 
-  * Press _Add_ ![http://wiki.trails.googlecode.com/hg/images/add_button.jpg](http://wiki.trails.googlecode.com/hg/images/add_button.jpg), position the point on the map with drag&drop
+  * Press _Add_ ![](/images/add_button.jpg), position the point on the map with drag&drop
 
   * You have now added a trail. To add more points after creation, see [Edit Trail](Tutorials#Edit_Trail.md).
 
-![http://wiki.trails.googlecode.com/hg/images/add_trail_5.jpg](http://wiki.trails.googlecode.com/hg/images/add_trail_5.jpg)
+![](/images/add_trail_5.jpg)
 
 # Edit Trail #
 Note: When editing a trail, the trail matching is more forgiving and for instance shows matches also if they are not in order, to support editing the trail.
@@ -45,7 +45,7 @@ Similar to [Tutorials#Select\_on\_Map](Tutorials#Select_on_Map.md).
   * Select a single activity (in Daily Activity or Reports view).
   * Select the trail to edit.
   * Select a point on the map (more than one can be selected, see [Tutorials#Select\_on\_Map](Tutorials#Select_on_Map.md)).
-  * Press _Add_ button ![http://wiki.trails.googlecode.com/hg/images/add_button.jpg](http://wiki.trails.googlecode.com/hg/images/add_button.jpg).
+  * Press _Add_ button ![](/images/add_button.jpg).
   * Press Yes to add to current trail.
   * By default, the point is added after the current point in the trail. Use Arrow buttons to move the point to correct position.
   * Use refresh to check the trail points for the current activity. Note that the position calculation also displays points out-of-order compared to normal trail calculations, so what matches in Edit trail may not match normal trails.
@@ -61,7 +61,7 @@ Similar to [Tutorials#Select\_on\_Map](Tutorials#Select_on_Map.md).
 I run similar tracks regularly. These are especially interesting to compare for me. The tracks are standardized, with minor variations, so comparing makes sense. As the tracks are quite short and run with colleaugues at maximum speed, the performance is an indication of the current fitness.
 All these tracks start with a warmup, stretching then the fast part. There is a slower lap in the middle for one of the tracks (on the top of a hill), occasionally there is a cooldown too.
 
-Before Trails, I used Active/Rest laps to mark the interesting (fast) parts as active. The lap classification is mostly automatic, by using [MiscPlugin](http://code.google.com/p/sporttracks-miscplugin/wiki/MiscPlugin#Detect_rest_laps). However, there are still differences in the taken path.
+Before Trails, I used Active/Rest laps to mark the interesting (fast) parts as active. The lap classification is mostly automatic, by using [MiscPlugin](/MiscPlugin#Detect_rest_laps). However, there are still differences in the taken path.
 This shows the time/distance/average pace. However, there are no graphs (other than split times) and not possible to simply compare details between activities.
 
 ### Create Trail ###
@@ -112,7 +112,7 @@ Some background: [Device](Features#Device.md).
   * Select the Device->Diff Distance Graph
   * Select the "interesting" parts of the difference in the chart.
 
-> - An [example](http://wiki.trails.googlecode.com/hg/images/images/device_slow_diff.png) from a Garmin ForeRunner 305 for a slow section where the device seem to make a better job than post-processing the points, like ST does.
+> - An [example](/images/images/device_slow_diff.png) from a Garmin ForeRunner 305 for a slow section where the device seem to make a better job than post-processing the points, like ST does.
 
 In addition, see [Ctrl-'s' shortcut](Features#Result_List.md) to see the device readings (like Manual Calculations) for the result.
 
@@ -133,11 +133,11 @@ Note: When comparing activities based on time, it is often better to base offset
 > > Note: If you have hidden other than reference results, [Ctrl-'r' shortcut](Features#Graph.md), activate them again.
 
 
-> - An [example](http://wiki.trails.googlecode.com/hg/images/images/hr_diff.png) for HR diff where one of the devices seem to have too high readings in the end of the activity. Note that neither of the HR tracks can be trusted before 6 minutes (the warmup is not included in the displayed trail, so it is first about after 12 minutes that the devices start recording relative reliable data).
+> - An [example](/images/images/hr_diff.png) for HR diff where one of the devices seem to have too high readings in the end of the activity. Note that neither of the HR tracks can be trusted before 6 minutes (the warmup is not included in the displayed trail, so it is first about after 12 minutes that the devices start recording relative reliable data).
 
-> - An [example](http://wiki.trails.googlecode.com/hg/images/images/devices_diff.png) for the distance differences for two devices. The yellow device seem to have a overshot at the zoomed part. Note also that the yellow device distance increases slightly more than the green device in the end (but 30m is not a lot accumulated distance diff).
+> - An [example](/images/images/devices_diff.png) for the distance differences for two devices. The yellow device seem to have a overshot at the zoomed part. Note also that the yellow device distance increases slightly more than the green device in the end (but 30m is not a lot accumulated distance diff).
 
-> - An [example](http://wiki.trails.googlecode.com/hg/images/images/activity_summary.png) for 51 activities, differing from 4176m to 4276m (average 4208m). The activities with slightly different path has been removed from the results. The longest result were a combination of small detours aroung ice patches and bad GPS reception, giving a total of 1.5% over the average result. Most "long" results are slow, the distance is shorter for faster results (the wiggling GPS track has less effect). See also standard deviation [Ctrl-'o' shortcut](Features#Result_List.md), to see the quality of the data.
+> - An [example](/images/images/activity_summary.png) for 51 activities, differing from 4176m to 4276m (average 4208m). The activities with slightly different path has been removed from the results. The longest result were a combination of small detours aroung ice patches and bad GPS reception, giving a total of 1.5% over the average result. Most "long" results are slow, the distance is shorter for faster results (the wiggling GPS track has less effect). See also standard deviation [Ctrl-'o' shortcut](Features#Result_List.md), to see the quality of the data.
 
 ### Separate Elevation Tracks ###
 GPS elevation is normally inferior to barometric elevation. However, a barometric device like a bicycle computer may not have a GPS or a GPS that is not suitable for activities like running. The plugin can combine the information and present the results without changing the activities.
@@ -181,7 +181,7 @@ The plugin can create a track with the pace adjusted to the grade. See [Grade Ad
   * Set the time on the track.
 > > - If the activity has no Distance track, go to Summary page, set manual calculation, set the activity time.
 > > - If the activity has a Distance track, select Edit->Data Tracks, Data track "Distance". Export the Distance track. Remove all but the first, second and last line. Change Seconds column on the last line to the desired time.
-  * Set time on GPS points, use [MiscPlugin](http://code.google.com/p/sporttracks-miscplugin/wiki/MiscPlugin#SetTimeGPS).
+  * Set time on GPS points, use [MiscPlugin](/MiscPlugin#SetTimeGPS).
   * [Optional](Optional.md) It is possible to set a split time, if you for instance want to have a negative split (first half faster than second), see [Reference Diff](Features#Reference_Diff.md).
   * Select Trails Activity Page, Splits or Reference Activity trail, _Edit_ button. See [export a trail to an activity](Features#Trail_Import_Export.md).
 

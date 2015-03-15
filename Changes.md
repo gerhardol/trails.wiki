@@ -382,7 +382,7 @@ the reference (previously the complete ref was used, so subsplits were compared 
   * Selecting on map (for single activity) also selects for subsplits.
   * Graphs over time with pauses were incorrect
   * Internal restructuring to minimize memory usage and speed up handling. However, the pause handling for Delta and time graphs offsets this some.
-  * Exception occurred if ST was started without logbook ([issue 23](https://code.google.com/p/trails/issues/detail?id=23)).
+  * Exception occurred if ST was started without logbook ([issue 23](https://github.com/gerhardol/trails/issues/23)).
 
 1.0.364 2011-06-24 - In Plugin Catalog
   * Edit Trail: Reference Time/Distance shown
@@ -431,7 +431,7 @@ the reference (previously the complete ref was used, so subsplits were compared 
   * Tweaked colors slightly for charts used for single activities, to better match ST default.
 
 0.8.331 2011-04-15
-  * resync chart at trail points. Use chart keyboard shortcut 't'. See the documentation: http://code.google.com/p/trails/wiki/Features#Trailpoint_Synchronization
+  * resync chart at trail points. Use chart keyboard shortcut 't'. See the documentation: /Features#Trailpoint_Synchronization
 
 0.8.328 2011-04-14
   * Non-GPS activities support
