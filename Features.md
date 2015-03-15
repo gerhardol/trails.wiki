@@ -444,3 +444,6 @@ Trails can be used to calculate data in Calculated Fields. See the [Calculated F
 
 ## Filtered Statistics ##
 Trails can be applied as a filter to view parts of activities. See [Filtered Statistics wiki](http://code.google.com/p/st-filteredstatistics/wiki/Welcome?tm=6) for more information. You can use Filtered Statistics to apply other "filters" to view parts of an activity, as well as displaying other types of charts.
+
+## Matrix ##
+Use trails to set up Matrix groups. http://matrix.codeplex.com

@@ -12,7 +12,7 @@ Trails plugin is all about comparing parts 'trails' in activities.
   * Compare Splits.
 
 # Requirements #
-  * [SportTracks](http://www.zonefivesoftware.com/SportTracks/) 3.1
+  * [SportTracks](http://www.zonefivesoftware.com/SportTracks/)
 
 # Documentation #
   * [Getting Started](Tutorials)
