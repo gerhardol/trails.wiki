@@ -1,4 +1,4 @@
-Trails Plugin is a [SportTracks](http://www.zonefivesoftware.com/SportTracks/) plugin allows analysis of data in SportTracks by **trail** without modifying activity data.
+Trails Plugin is a [SportTracks](http://www.zonefivesoftware.com/SportTracks) plugin allows analysis of data in SportTracks by **trail** without modifying activity data.
 
 ![](/gerhardol/trails/wiki/images/overview.png)
 
@@ -12,7 +12,7 @@ Trails plugin is all about comparing parts 'trails' in activities.
   * Compare Splits.
 
 # Requirements #
-  * [SportTracks](http://www.zonefivesoftware.com/SportTracks/)
+  * [SportTracks](http://www.zonefivesoftware.com/SportTracks)
 
 # Documentation #
   * [Getting Started](/gerhardol/trails/wiki/Tutorials)
@@ -27,6 +27,6 @@ Trails plugin is all about comparing parts 'trails' in activities.
   * Older releases: [Google Code](https://code.google.com/p/trails/downloads/list) Contains versions for older SportTracks versions, but functionality is limited.
   * A beta may be available here (not necessarily newer than the latest release): [beta](http://web.comhem.se/gerhardo/st/TrailsPlugin-beta.st3plugin.zip) (remove the .zip suffix after downloading)
 
-Patches are welcome. See [Developers](Developers) wiki for hints to get started.
+Patches are welcome. See [Developers](/gerhardol/trails/wiki/Developers) wiki for hints to get started.
 
 This project was previously hosted at Google Code: http://code.google.com/p/trails
