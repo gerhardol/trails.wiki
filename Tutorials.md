@@ -146,6 +146,7 @@ Note: When comparing activities based on time, it is often better to base offset
   * Add Diff-Distance graph [Differences](Features#differences) to show differences between the source.
   * Add other sources to see the tracks (but no difference implemented), for instance heart rate.
     Note: If you have hidden other than reference results, [Ctrl-'r' shortcut](Features#graph), activate them again.
+  * If the tracks are out of sync, you can align them by dragging in the graph and using keyboard shortcut (Alt-'o' and Shift-Ctrl-'o'](Features#graph).
 
 
   * An [example](images/images/hr_diff.png) for HR diff where one of the devices seem to have too high readings in the end of the activity. Note that neither of the HR tracks can be trusted before 6 minutes (the warmup is not included in the displayed trail, so it is first about after 12 minutes that the devices start recording relative reliable data).
