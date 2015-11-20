@@ -116,14 +116,16 @@ See [Comparing](Features#comparing), except that the Trail often have to be sele
 ## Compare Data Sources ##
 Compare the data from several data sources.
 Some general hints:
-  * For tracks recorded at the same time, normally differences based on Time is preferred with [Trailpoint Synchronization](Features#trailpoint-synchronization) deactivated. For tracks not recorded at the same time, Distance X-axis is normally more interesting.
+  * For tracks recorded at the same time, normally differences based on Time is preferred with [Trailpoint Synchronization](Features#trailpoint-synchronization) deactivated. The special trail [_Splits - ReferenceActivity](Features#splits-analysis) can be of use.
+  * For tracks not recorded at the same time, Distance X-axis is normally more interesting.
+  
   * Using trail [Splits](Features#split-analysis) is better for complete activities, to avoid subtle trail detection differences.
   * In general, it is interesting to "Zoom map to selection" when comparing data sources. [Ctrl-'a' shortcut](Features#result-list)
 
 ### GPS point to device distance difference ###
 Some background: [Device](Features#device).
 
-  * Import the Distance track. Requires that the activity is imported twice, the second time updating the speed/distance. Tips: ST stores a copy of the imported activity, including the distance track: [User Specific Settings and Data](http://www.zonefivesoftware.com/sporttracks/forums/viewtopic.php?p=35922#p35922)
+  * Import the Distance track if not done. Previously, this required that the activity is imported twice, the second time updating the speed/distance. Tips: ST stores a copy of the imported activity, including the distance track: [User Specific Settings and Data](http://www.zonefivesoftware.com/sporttracks/forums/viewtopic.php?p=35922#p35922)
   * Select the Device->Diff Distance Graph
   * Select the "interesting" parts of the difference in the chart.
 
@@ -140,7 +142,7 @@ Note: When comparing activities based on time, it is often better to base offset
   * Select one of the activities.
   * Insert other activities [Shift-'t' shortcut](Features#result-list)
     * Set X-axis in chart to Time, as same datasources are best compared per time.
-    * Set the results that overlaps the reference results to use the reference result pauses [result-list). This makes it possible to compare results also when pauses differ. One example is to compare interval trainings, where one of the activities are using _Rest is Pause_ ['a' shortcut](Features#result-list).
+    * Set the results that overlaps the reference results to use the reference result pauses [result-list). This makes it possible to compare results also when pauses differ. One example is to compare interval trainings, where one of the activities are using _Rest is Pause_ ['a' shortcut](Features#result-list) or list menu.
     * Set the results that overlaps the reference results to distance diff based on time-of-day [Shift-Ctrl-Alt-'t' shortcut](Features#result-list). Together with using the same pauses, the distance-diff-over-time is more accurate.
 
   * Add Diff-Distance graph [Differences](Features#differences) to show differences between the source.

@@ -38,7 +38,7 @@
     - [HighScore Trail](#highscore-trail)
     - [Analyze in HighScore](#analyze-in-highscore)
     - [Analyze in PerformancePredictor](#analyze-in-performancepredictor)
-    - [ExcludeStoppedCategory](#excludestoppedcategory)
+    - [Exclude Stopped Category](#exclude-stopped-category)
     - [Hidden Options](#hidden-options)
 - [Other plugins](#other-plugins)
     - [Calculated Fields](#calculated-fields)
@@ -80,12 +80,17 @@ If the same trail matches several times several laps on the same activity or sev
 It is possible to compare the results for several trails at the same time, by opening the trail name list by right-click on the list. The name of the first added trail is suffixed with "(`*`)". If opening the the list, all selected trails can be seen and deselected.
 
 ## Summary List Result ##
-The summary list has a summary row for all selected results. If only one or zero normal results is selected in addition to the summary row, all results are included in the summary.
+The summary list has a two summary rows (can be hidden from the list menu):
+  * Total (bold)
+  * Average (italic)
+The summary is for all selected results. If only one or zero normal results is selected (excluding the summary rows), all results are included in the summary.
 
 The summary are also displayed in the chart, similar to the summary row. The charts are the merged results from the included results. The chart displays the summary with black bold lines.
 This feature is similar to category average in [Overlay plugin](/gerhardol/gps-running/wiki/Overlay#category-average).
 
 There is no display on the route for the summary line.
+
+The average summary row can also show the standard deviation for the results.
 
 ## Reference Result and Reference Activity ##
 The plugin selects one of the results as the _reference result_, the activity for the result is the _reference activity_. The reference result is used when [Reference Diff](#reference-diff) or [Filter with UniqueRoutes](#filter-with-uniqueroutes).
@@ -202,6 +207,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * 'c': [Mark Common Stretches with UniqueRoutes](#mark-uniqueroutes-common-stretches)
   * Shift-'c': Diff charts based on UniqueRoutes - Common Stretches calculations. The diff is only for the common parts, syncing at start of common stretches.
   * Ctrl-'c': Copy list to clipboard.
+  * Ctrl-'d': Use device distance calculations for distance and pace/speed if existing, see [Use Device Distance](#use-device-distance).
   * 'e': Toggle setting to get [diff](#reference-diff) to itself instead of to the reference result.
   * Shift-'e': Toggle setting to use normal elevation track (normally GPS elevation) or the device elevation track (normally barometric) for Grade Adjusted Pace and elevation change. If the device elevation track do not exist, normal (GPS) elevation is still used.
   * Alt-'e': Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](#graph), the device shortcut is offset too.
@@ -216,7 +222,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * 'n': Non-required trail point starts a pause for the result. (Compare to 'a'.)
   * Shift-'n': Non-required is not pause, included as result (default).
   * 'o': Toggle contents of Start Distance. Start Distance list field normally shows the distance the activity starts. Using this will instead put the distance from the first matching trail point to the first point in the GPS track. Shift-'o' sets back to normal. The setting is not stored when restarting. The rationale of this setting is to find activities with pauses at a trail point, for instance if the start button was pressed late (or the first match occurred at a pause/rest lap, see keyboard shortcut 'a').
-  * Ctrl-'o': Toggle show Standard Deviation for Duration, Distance and Average Pace/Speed. (For Distance, the deviation is shown with Elevation units.) The standard deviation is a measure of how much the result differs. About 2/3 of the results is within +/- the standard deviation (the activity data is likely not distributed to conform with this, this is still a measure of the exactness).
+  * Ctrl-'o': Toggle show Standard Deviation for Duration, Distance and Average Pace/Speed. (For Distance, the deviation is shown with Elevation units.) The standard deviation is a measure of how much the result varies. About 2/3 of the results is within +/- the standard deviation (the activity data is likely not distributed to conform with this, this is still a measure of the exactness).
   * Alt-'k': If the result has no cadence, try inserting a graph from an activity that overlaps and have cadence information. Compare to Alt-'e'.
   * 'q': Toggle algorithm for [Grade Adjusted Pace](#grade-adjusted-pace).
   * Shift-'q': Reset [Grade Adjusted Pace](#grade-adjusted-pace).
@@ -227,7 +233,6 @@ You can view more than graph with the expansion button on the chart banner. The 
   * 's': Increase result list size
   * Shift-'s': Decrease result list size
   * Ctrl-'s': Show device reading for time, dist etc instead of track/trail based (to compare device calculations)
-  * 't': Toggle show total instead of average in the summary line.
   * Shift-'t': Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this and for other effects of the shortcut.
   * Ctrl-Alt-'t': Toggle setting to use the pauses for the reference result for results that overlaps the reference result. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
   * Shift-Ctrl-Alt-'t': Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
@@ -265,11 +270,14 @@ General:
 # Comparing #
 
 ## Multiple Activities ##
-To compare multiple activities, select week or month in Daily Activity view or a group in Reports view or just Ctrl-click the activities. (Before ST 3.0.4068 a "group" had to be selected to see distances.) It is also possible to use [add-similar-with-uniqueroutes) to insert activities to use or [insert activities in the current category](#result-list).
+To compare multiple activities, select week or month in Daily Activity view or a group in Reports view or just Ctrl-click the activities.
+
+It is also possible to "insert" activities used for selection. These activities are evaluated for results just if they had been ctrl-click selected.
+Add activities from the list context menu from category or UniqueRoutes(#add-similar-with-uniqueroutes). It is also possible to insert with keybord shortcuts, adding some alternatives. See ['i' and 't' shortcuts](#result-list).
 
 Each trail result can be displayed as described in [Multiple Results](#multiple-results)
 
-Note: The plugin will only automatically calculate if a trail has "inbound" activities for potential matches (no trail result calculation) if there are many activities to wait times. When selecting the trail, the actual calculation is done, and the result may go from inbound to no results.
+Note: If there are many activities, the plugin will only calculate "inbound" activities (that the activity covers the trail area), no trail result calculation to reduce wait times. When selecting the trail, the actual calculation is done, and the result may go from inbound to no results.
 
 ## Subtrails and Splits ##
 The subtrails or splits can be expanded by clicking the + sign in the result list.
@@ -278,10 +286,12 @@ You can compare similar subtrails or splits with the same index number by right 
 ![](images/trails_subtrails.jpg)
 
 ## Split Analysis ##
-The plugin is primarily designed to work with predefined Trails, but can be used to compare Activity Splits too, for activities with GPS data.
-  * Select the generated trail _Reference Activity_ to compare Trails matching the reference activity. The trail points are placed at each split for active laps for the activity. Select reference activity by right clicking in the list for a result for the activity. (If the list have no result for the activity, use the generated trail _Splits_, or make the activity the single selection before switching to many activities.)
-  * Select the generated trail _Splits_ for the splits of each included activity. There are no Trail points for this trail, all activities match. The split points for the reference result are marked in the graph.
-
+The plugin is primarily designed to work with position Trails, but can be used to compare Activity Splits too. The following generated trails relates to splits:
+  * _Reference Activity_ to compare Trails matching the reference activity. The trail points are placed at each split for active laps for the activity. Select reference activity by right clicking in the list for a result for the activity. (If the list have no result for the activity, use the generated trail _Splits_, or make the activity the single selection before switching to many activities.)
+  * _Splits_ for the splits of each included activity. There are no Trail points for this trail, all activities match. The split points for the results are marked in the graph with a rhombus.
+  * _Swim - Pool_ for analysis of pool length swimming. Each set is presented as a trail result with each pool length as a trail the splits of each included activity. Otherwise similar to Splits.
+  * _Splits - ReferenceResult_ is a variant of the _Splits_ trail. It is intended to compare different data sources for the same activity (covering the same time). The date time split times for the reference activity is used also for the other activities.
+  
 ## Differences ##
 Time and distance differences are related to a reference result, in _italics_ in the result list. The plugin selects a default reference result (normally keeping the previous result), but you can set a _Reference Result_ by right clicking in the result list. Select Time or Distance diff charts in the banner menu.
 
@@ -315,6 +325,7 @@ Note: If _Mark other subtrails or splits in list_ is selected, marking of tracks
 
 ### Device ###
 Some devices have a separate distance calculation. Instead of cumulating the distance from point to point, the device also use other factors like GPS accuracy to determine the distance. For instance Garmin devices can assume it has done mistakes and decrease distances when standing still. There has been discussions in the ST forums about the possibility to estimate the distance track in other ways than just point to point.
+It is possible to activate this calculation by default with the list menu option _Use Device Distance_.
 
 Some devices like Polar and GlobalSat do not have separate distance tracks but speed tracks. The speed tracks can be used to estimate a distance track, but the result may differ from the device readings.
 
@@ -323,7 +334,7 @@ Note that the separate distance track is not updated if you modify the activity 
 The plugin can show the information as a SpeedPace track too.
 If the device has a separate Elevation track (normally barometric) imported to ST, the plugin can display that chart too. This can be used if the device has a partial elevation information, like GPS info for a part of the activity.
 
-The distance track has to be imported separately. A short tutorial: [GPS point to device distance difference](Tutorial#gps-point-to-device-distance-difference)
+The distance track may have to be imported separately. A short tutorial: [GPS point to device distance difference](Tutorial#gps-point-to-device-distance-difference)
 
 SportTracks normally handle elevation with GPS latitude/longitude, but it is possible to store a completely separate elevation track too, intended for activities without GPS information, for instance barometric devices. Devices with barometric elevation can record elevation without GPS information also for a part of a track and may record both tracks. This elevation track is normally not visible in SportTracks, ST prefers the GPS information. An usage example: [Separate Elevation Tracks](Tutorials#separate-elevation-tracks).
 
@@ -471,12 +482,14 @@ It is also possible to predict the distance for one distance based on the trail 
 
 Similar, Trails can show the ideal time for a distance, similar to Ideal Time in Performance Predictor. However, Trails also includes the estimated impact from hills.
 
-## ExcludeStoppedCategory ##
+## Exclude Stopped Category ##
 In ST, "include time below stopped speed" is global for all activities, not per category. This makes it difficult to exclude stopped time for cycling, but not for running, as GPS is unreliable at lower speeds. (The stopped speed could be set to 0 for running, but then you will not have a notion of stopped time at all.)
 
 To have this dynamically per category, set the activity name (or part of the category name path) in Settings. The list is a semicolon separated list with Category names (or parent category names) that should not include stopped time. Example: "Cycling;Cykling"
 
 ## Hidden Options ##
+Some features can activated with [keyboard shortcuts](#result-list) only.
+
 Some options can only be set in Preferences.System.xml directly. For the experienced user.
   * MaxAutoCalcActivitiesTrails="500"
     To avoid longer wait times if many trails and activities exist. The value is Trails times activities, if the value is lower, the results are calculated automatically. If the value is exceeded, only inbound information is calculated.
