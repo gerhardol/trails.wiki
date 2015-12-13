@@ -79,6 +79,8 @@ If the same trail matches several times several laps on the same activity or sev
 ## Multiple Trails ##
 It is possible to compare the results for several trails at the same time, by opening the trail name list by right-click on the list. The name of the first added trail is suffixed with "(`*`)". If opening the the list, all selected trails can be seen and deselected.
 
+It is possible to select multiple trails with naming too. If the trail name (for instance _BaseName_) followed by a ":" is a prefix for other trail names (for instance _BaseName : Spcific_), selecting the "parent" selects all "child" trails too.
+
 ## Summary List Result ##
 The summary list has a two summary rows (can be hidden from the list menu):
   * Total (bold)
@@ -200,7 +202,9 @@ You can view more than graph with the expansion button on the chart banner. The 
   * SPACE: Toggle SelectSimilarSplits, see [Subtrails and Splits](#subtrails-and-splits)
   * DEL: Delete selected results from list [Exclude result from list](#exclude-result-from-list)
   * Shift-DEL: Delete all but selected results from list. Only parent results are affected, subtrails/splits are ignored.
+  * ESCAPE: Collapse expanded result list view, see F11.
   * 'F5': See 'r'
+  * 'F11': Expand Result List, maximizing view of the result list by hiding chart and route. Return to normal with Escape.
   * 'a': Handle activity rest laps as activity pauses. (Compare to 'n'.)
   * Shift-'a': Include rest laps in result (default).
   * Ctrl-'a': Select all results
@@ -217,8 +221,15 @@ You can view more than graph with the expansion button on the chart banner. The 
   * 'i':
     * ST Default filter is My Activities and My Friend's Activities: Insert activities in the current category (Instead of selecting all activities in reports view, this can be done from Daily Activity).
     * ST Default filter is other than My Activities or My Friend's Activities: Insert activities in the selected category.
+  * Ctrl-'g': Select all results with the same "Import Source" field(s) as the current selection. This field is set in most device imports and can be used when comparing datasources. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
+  * Shift-Ctrl-'g': Update the import source for the selected activities from the current reference result. It is possible to set a single field by double clicking on the import source. 
+  * Shift-Alt-'g': Set a persistent selection from current selection. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
+  * Alt-'g': Reselect the persistent selection from the results.
+  * Shift-Alt-Ctrl-'g': Readd the persistent selection, also if no longer in the result list.
   * Ctrl-'i': Insert activities in the category below current topmost level. For instance if you use "My Activities:Running:Trail", insert activities in "My Activities:Running".
   * Shift-'i': Insert all activities, including both My Activities and My Friend's Activities.
+  * Ctrl-'l': Merge child results for selected results. Can be used to summarize results. For instance if you want to compare specific stretches that are included in several subresults, select the end result for each you want to merge. then use the shortcut.
+  * Shift-Ctrl-'l': Merge child results for all results.
   * 'n': Non-required trail point starts a pause for the result. (Compare to 'a'.)
   * Shift-'n': Non-required is not pause, included as result (default).
   * 'o': Toggle contents of Start Distance. Start Distance list field normally shows the distance the activity starts. Using this will instead put the distance from the first matching trail point to the first point in the GPS track. Shift-'o' sets back to normal. The setting is not stored when restarting. The rationale of this setting is to find activities with pauses at a trail point, for instance if the start button was pressed late (or the first match occurred at a pause/rest lap, see keyboard shortcut 'a').
@@ -233,9 +244,10 @@ You can view more than graph with the expansion button on the chart banner. The 
   * 's': Increase result list size
   * Shift-'s': Decrease result list size
   * Ctrl-'s': Show device reading for time, dist etc instead of track/trail based (to compare device calculations)
-  * Shift-'t': Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this and for other effects of the shortcut.
-  * Ctrl-Alt-'t': Toggle setting to use the pauses for the reference result for results that overlaps the reference result. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
-  * Shift-Ctrl-Alt-'t': Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. This settings is active until SportTracks is restarted, it is not stored in settings.
+  * Shift-'t': Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. The shortcut also activates the following options:
+    * Ctrl-Alt-'t': Toggle setting to use the pauses for the reference result for results that overlaps the reference result. This settings is active until SportTracks is restarted, it is not stored in settings.
+    * Shift-Ctrl-Alt-'t': Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. This settings is active until SportTracks is restarted, it is not stored in settings.
+    * Shift-Alt-'t': For overlapping results, use the same split times as the reference result.
   * 'u': [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes)
   * Ctrl-'z': Toggle Zoom to selection, normal is to set location only. Also, when selecting in chart, mark all results in the chart.
   * Shift-'z': Toggle show only marked results on the map (to avoid cluttering).
@@ -289,9 +301,8 @@ You can compare similar subtrails or splits with the same index number by right 
 The plugin is primarily designed to work with position Trails, but can be used to compare Activity Splits too. The following generated trails relates to splits:
   * _Reference Activity_ to compare Trails matching the reference activity. The trail points are placed at each split for active laps for the activity. Select reference activity by right clicking in the list for a result for the activity. (If the list have no result for the activity, use the generated trail _Splits_, or make the activity the single selection before switching to many activities.)
   * _Splits_ for the splits of each included activity. There are no Trail points for this trail, all activities match. The split points for the results are marked in the graph with a rhombus.
-  * _Swim - Pool_ for analysis of pool length swimming. Each set is presented as a trail result with each pool length as a trail the splits of each included activity. Otherwise similar to Splits.
-  * _Splits - ReferenceResult_ is a variant of the _Splits_ trail. It is intended to compare different data sources for the same activity (covering the same time). The date time split times for the reference activity is used also for the other activities.
-  
+  If the result has pool length swimming information (as provided by Garmin devices in for instance Garmin 920XT and fenix3), it will be displayed too.
+ 
 ## Differences ##
 Time and distance differences are related to a reference result, in _italics_ in the result list. The plugin selects a default reference result (normally keeping the previous result), but you can set a _Reference Result_ by right clicking in the result list. Select Time or Distance diff charts in the banner menu.
 
