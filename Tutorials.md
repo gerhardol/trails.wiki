@@ -210,3 +210,94 @@ Trails has no real dot-racing feature, but can show the position when comparing 
   * View activities over time.
   * Set options, for instance [trailpoint-synchronization) and [Zoom to Selection with Ctrl-'z'](Features#result-list)
   * select on the Summary line to see the position on the map.
+  
+## Detailed example ##
+
+### Background ###
+I got a Garmin ForeRunner 920XT and was not too impressed by the distance calculations. The device functionality is good, but the position seem hard filtered to give distance calculations close to ideal in good conditions. On trails and in worse weather conditions. The distance calculation always seem to be short compared to the Garmin 305, but that is not necessarily an error. What seem worse is that variation was relative big.
+
+### Setup ###
+So I set out to test the accuracy with 4 devices:
+  * Garmin 920XT. Firmware both 5.20 and 6.10, Glonass on, 4 activities with Smart recording and 3 with per second recording on (should only affect GPS distance, not Garmin calculations.)
+  * Garmin ForeRunner 305. Failing battery, could not record all laps, not at all for last two activities.
+  * GlobalSat 625XT. SirfStar iV based with high position accuracy, but less good filtering.
+  * Sony Xperia Z3 with IpBike. Per second recording without enough filtering ( a basic GPS filter improves the accuracy, not attempted here).
+  
+I have done some tests on various trails, but there are too many factors to take in to account comparing. The reported tests was done on a trail "Femman" in Skatås, Göteborg, Sweden. The trail has been controlled measured by a federation official with a measurement wheel to 4763m. I have also seen 4820m. The exact length is not really the point here, it is the variation.
+
+Recording was done in 5 times 4763m sessions on 7 occasions. The GPS was locked for a couple of minutes on the 920XT so other devices was able to be stable too. The (running) transportation to/from the start were recorded as separate activities. The exception is the 305, that got a lock, then was turned off before starting recording atthe trail again (so less time to stabilze, this can be seen in the activities).
+
+In each recording the lap times were marked with a lap on the 920XT, pauses were set on the 920XT. The other devices mostly had a free running timer, some including the transportation and pauses. (I did an attempt to put laps on the kilometer postings a few times too, but the lap markingss were not exact enough.)
+The 920XT activities were imported as My Activities, the other as My Friend's Activities.
+
+The trail is mostly sidelined with a mix of spruce and birches. No leaves, no dense cover. Weather mostly cloudy but no rain, relative similar.
+
+### Hints ###
+Some hints when working with the list:
+  * A trail was created to identify the trail in question. The detection must not be perfect.
+  * Possibly delete unwanted results by selecting and pressing Delete (or from context menu)
+  * After setting up the trail, set map to None or some other service that is not caching using a browser (so no Google sevice). Google maps slows down performance considerably.
+  * ST requires considerable time to process chart results. To avoid the chart completely use expanded mode by pressing F11 (for only the list) or Shift-F11 (for list and route). Use Escape to return to normal mode.
+  * Select the remaining activities as results in trails, for instance by using the _Splits_ trail and Shift select them. Shift-Ctrl-g to get a popup to set the import source for the selected results.
+  * Select all actities with the mouse or Ctrl-a.
+  * You can save selected results with Shift-Alt-g, select the results again with Alt-g or if selection has changed, use Shift-Ctrl-Alt-g to reinsert the activities and results again.
+  * Set _Standard deviation for Summary_ in the Trail menu (the triangle right of the trail selector) to show how much the results differs.
+
+After import, the import sources were corrected, to simplify selecting later. (SportTracks does not set the import source when importing from files.) This canbe done in the plugin.
+  * Add the _Activity - Import Source_ column in the result list
+  * Double click the Import Source column to set the source for one activity, set it as Reference Result (Right click context menu)
+
+Some manipulation after import to simplify comparing Splits. This is not necessary for comparing normal position based trails, just to use Splits to get a little more precise results.
+A few split times that were incorrectly set were adjusted, some pauses and presentation were set as rest laps in the SportTracks Splits activity page and Trails Split Trail to find outliers. The number of laps were set to exactly 5 for each lap, also to simplify split-time based analysis.
+
+### Analysis ###
+Position based analysis
+  * Select one of the activities to compare
+  * Select the trail (may be automatically selected)
+  * Insert similar activities with keyboard shortcut Ctrl-i or Context menu (right-click list) _Insert Activities - Category: My Activities: Running_.
+  * Select activities with same time as the selected activities with Alt-t. This will also set the inserted results to use same pauses as the refererence results, see 't' related shortcuts. (As the 920XT GPS has its limits, let the inserted results use the time of position rather than the 920XT time that Shift-Alt-t would set).
+  * Set _Use device distances_ in the Trail menu (the triangle right of the trail selector).
+  * Select one of the 920XT results (see Import Source column to see which), press Ctrl-g to select all similar results. Ctrl-c (or context menu) to copy results). In this case, it is Distance and standard deviation that is interesting.
+  * Repeat previous for all devices
+  * Set _Use device distances_ to false and get results again.
+
+Since the start/stop was marked with a manual lap, it is possible to make a time based analysis too
+  * Select the activities to compare.
+    * This can be done by selecting the limiting trail, inserting activities and limiting the selected activities to the results (context menu).
+    * Another alternative is to select the activities in Reports view.
+  * Select _Splits_ trail
+  * Insert related activities with Alt-t
+  * Since I am only interested in the complete lap, merge subresults by select last lap (5) for one of the results, then Shift-Ctrl-l.
+  * To get the summary for all laps instead of activities, use Alt-s.
+  * Get the summaries similar to above.
+  
+### Results ###
+
+Distances in km, deviation in meters. Distances are calculated from device or from GPS track.
+
+Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position, GPS
+---|---|---|---|---|---|
+920XT | 35 | 4,65 s53,3 | 4,66 s52,6 | 4,63 s55,2 | 4,66 s46,6
+920XT, smart | 20 | 4,66 s52,2 | 4,66 s52,9 | 4,65 s48,8 | 4,66 s43,2
+920XT, 1s | 15 | 4,65 s54,4 | 4,66 s51,9 | 4,60 s48,6 | 4,65 s50,5
+GlobalSat 625XT, 2s | 35 | - | 4,88 s30,9 | - | 4,88 s30,9
+Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
+GF 305, smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
+
+The difference between smart and per-second recording is as expected low. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
+
+Individual 920XT results, just _Splits_ with device calculations
+
+Date | GPS Points | Results
+---|---|---
+2015-10-25 | 1680 | 4,63 s44,6
+2015-11-01 | 8099 | 4,60 s38,4
+2015-11-07 | 1647 | 4,67 s80,3
+2015-11-08 | 8298 | 4,70 s30,7
+2015-11-15 | 8084 | 4,64 s42,0
+2015-11-22 | 1642 | 4,68 s7,4
+2015-11-28 | 1597 | 4,65 s29,8
+
+On the route, the 920XT track has some other inaccuracy indications:
+  * The track points are in a quite wide "band", normally about 30 m. The 
+Some route 

@@ -156,7 +156,7 @@ Click the chart axis to smooth, then use PageUp to increase smoothing with 10 s 
 
 The current value is shown with a tooltip, the axis is marked too.
 
-Standard ST charts are smoothed over the complete activity only. For instance when running intervals and start/stopping sharply, the normal smoothing does not work well. The speed in the last part of a rest split affects the chart for the first part of the active fast part. This setting controls how sections are smoothed. The setting is toggled from the graph menu or by the graph keyboard shortcut Ctrl-'a'.
+Standard ST charts are smoothed over the complete activity only. For instance when running intervals and start/stopping sharply, the normal smoothing does not work well. The speed in the last part of a rest split affects the chart for the first part of the active fast part. This setting controls how sections are smoothed. The setting is toggled from the graph menu or by the graph keyboard shortcut Ctrl-a.
   * All: Standard ST behavior
   * Unchanged: All sections not changed are smoothed. This means that "blocks" of Active/Rest sections are smoothed together. (So for instance if autolap is used with activities with warmup/cooldown, the active part is smoothed separately.) This is the default in Trails.
   * All: Individual smoothing in each section.
@@ -167,12 +167,12 @@ Normal trails are compared from the trail points and an offset is normally not r
 
 Offset can be applied in several ways:
   * If the trail is Splits and a track overlap in time compared to the reference trail result, an offset is applied based on time automatically.
-  * Chart keyboard shortcut Alt-'o': select any graph for a result and drag it in the direction you want to offset the result.
+  * Chart keyboard shortcut Alt-o: select any graph for a result and drag it in the direction you want to offset the result.
   * Chart keyboard shortcuts similar to [Smoothing](#smoothing) ('o', PageUp), except that offset is changed instead of smoothing. (PageUp etc changes offset if a diff graph is selected first.)
 
 The offset is displayed as a tooltip for diff graphs (if it exists), similar to [Smoothing](#smoothing).
 
-It is possible to apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect start time. See [Keyboard shortcuts](#keyboard-shortcuts) Ctrl-'o'.
+It is possible to apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect start time. See [Keyboard shortcuts](#keyboard-shortcuts) Ctrl-o.
 
 ## Trailpoint Synchronization ##
 Even when taking the same route several times, there are factors that affect the tracks: Distance measurement deviations, detours etc. Therefore comparing activities will deteriorate over the distance, so the parts compared at a certain distance is from separate parts of the activity.
@@ -203,54 +203,55 @@ You can view more than graph with the expansion button on the chart banner. The 
   * DEL: Delete selected results from list [Exclude result from list](#exclude-result-from-list)
   * Shift-DEL: Delete all but selected results from list. Only parent results are affected, subtrails/splits are ignored.
   * ESCAPE: Collapse expanded result list view, see F11.
-  * 'F5': See 'r'
-  * 'F11': Expand Result List, maximizing view of the result list by hiding chart and route. Return to normal with Escape.
-  * 'a': Handle activity rest laps as activity pauses. (Compare to 'n'.)
-  * Shift-'a': Include rest laps in result (default).
-  * Ctrl-'a': Select all results
-  * 'c': [Mark Common Stretches with UniqueRoutes](#mark-uniqueroutes-common-stretches)
-  * Shift-'c': Diff charts based on UniqueRoutes - Common Stretches calculations. The diff is only for the common parts, syncing at start of common stretches.
-  * Ctrl-'c': Copy list to clipboard.
-  * Ctrl-'d': Use device distance calculations for distance and pace/speed if existing, see [Use Device Distance](#use-device-distance).
-  * 'e': Toggle setting to get [diff](#reference-diff) to itself instead of to the reference result.
-  * Shift-'e': Toggle setting to use normal elevation track (normally GPS elevation) or the device elevation track (normally barometric) for Grade Adjusted Pace and elevation change. If the device elevation track do not exist, normal (GPS) elevation is still used.
-  * Alt-'e': Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](#graph), the device shortcut is offset too.
-  * Ctrl-'e': Select all results with a separate elevation track.
-  * Shift-Ctrl-'e': Adjust the Device Elevation tracks to [Elevation Points](#elevation-points).
-  * Alt-'f': Apply the device elevation track (that may be from another device and possibly be adjusted) to the activity GPS track (this is the elevation used in ST).
-  * 'i':
+  * F5: See 'r'
+  * F11: Expand Result List, maximizing view of the result list by hiding chart and route. Return to normal with Escape.
+  * a: Handle activity rest laps as activity pauses. (Compare to 'n'.)
+  * Shift-a: Include rest laps in result (default).
+  * Ctrl-a: Select all results
+  * c: [Mark Common Stretches with UniqueRoutes](#mark-uniqueroutes-common-stretches)
+  * Shift-c: Diff charts based on UniqueRoutes - Common Stretches calculations. The diff is only for the common parts, syncing at start of common stretches.
+  * Ctrl-c: Copy list to clipboard.
+  * Ctrl-d: Use device distance calculations for distance and pace/speed if existing, see [Use Device Distance](#use-device-distance).
+  * e: Toggle setting to get [diff](#reference-diff) to itself instead of to the reference result.
+  * Shift-e: Toggle setting to use normal elevation track (normally GPS elevation) or the device elevation track (normally barometric) for Grade Adjusted Pace and elevation change. If the device elevation track do not exist, normal (GPS) elevation is still used.
+  * Alt-e: Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](#graph), the device shortcut is offset too.
+  * Ctrl-e: Select all results with a separate elevation track.
+  * Shift-Ctrl-e: Adjust the Device Elevation tracks to [Elevation Points](#elevation-points).
+  * Alt-f: Apply the device elevation track (that may be from another device and possibly be adjusted) to the activity GPS track (this is the elevation used in ST).
+  * i:
     * ST Default filter is My Activities and My Friend's Activities: Insert activities in the current category (Instead of selecting all activities in reports view, this can be done from Daily Activity).
     * ST Default filter is other than My Activities or My Friend's Activities: Insert activities in the selected category.
-  * Ctrl-'g': Select all results with the same "Import Source" field(s) as the current selection. This field is set in most device imports and can be used when comparing datasources. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
-  * Shift-Ctrl-'g': Update the import source for the selected activities from the current reference result. It is possible to set a single field by double clicking on the import source. 
-  * Shift-Alt-'g': Set a persistent selection from current selection. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
-  * Alt-'g': Reselect the persistent selection from the results.
-  * Shift-Alt-Ctrl-'g': Readd the persistent selection, also if no longer in the result list.
-  * Ctrl-'i': Insert activities in the category below current topmost level. For instance if you use "My Activities:Running:Trail", insert activities in "My Activities:Running".
-  * Shift-'i': Insert all activities, including both My Activities and My Friend's Activities.
-  * Ctrl-'l': Merge child results for selected results. Can be used to summarize results. For instance if you want to compare specific stretches that are included in several subresults, select the end result for each you want to merge. then use the shortcut.
-  * Shift-Ctrl-'l': Merge child results for all results.
-  * 'n': Non-required trail point starts a pause for the result. (Compare to 'a'.)
-  * Shift-'n': Non-required is not pause, included as result (default).
-  * 'o': Toggle contents of Start Distance. Start Distance list field normally shows the distance the activity starts. Using this will instead put the distance from the first matching trail point to the first point in the GPS track. Shift-'o' sets back to normal. The setting is not stored when restarting. The rationale of this setting is to find activities with pauses at a trail point, for instance if the start button was pressed late (or the first match occurred at a pause/rest lap, see keyboard shortcut 'a').
-  * Ctrl-'o': Toggle show Standard Deviation for Duration, Distance and Average Pace/Speed. (For Distance, the deviation is shown with Elevation units.) The standard deviation is a measure of how much the result varies. About 2/3 of the results is within +/- the standard deviation (the activity data is likely not distributed to conform with this, this is still a measure of the exactness).
-  * Alt-'k': If the result has no cadence, try inserting a graph from an activity that overlaps and have cadence information. Compare to Alt-'e'.
-  * 'q': Toggle algorithm for [Grade Adjusted Pace](#grade-adjusted-pace).
-  * Shift-'q': Reset [Grade Adjusted Pace](#grade-adjusted-pace).
-  * Alt-'q': Set [diff adjust split times](#reference-diff).
-  * Ctrl-Alt-q (or AltGr-'q'): Set [Pandolf Terrain factor](#grade-adjusted-pace).
-  * 'r': Refresh display calculations for current trail
-  * Shift-'r': Clear all data and calculate all trails
-  * 's': Increase result list size
-  * Shift-'s': Decrease result list size
-  * Ctrl-'s': Show device reading for time, dist etc instead of track/trail based (to compare device calculations)
-  * Shift-'t': Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. The shortcut also activates the following options:
-    * Ctrl-Alt-'t': Toggle setting to use the pauses for the reference result for results that overlaps the reference result. This settings is active until SportTracks is restarted, it is not stored in settings.
-    * Shift-Ctrl-Alt-'t': Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. This settings is active until SportTracks is restarted, it is not stored in settings.
-    * Shift-Alt-'t': For overlapping results, use the same split times as the reference result.
-  * 'u': [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes)
-  * Ctrl-'z': Toggle Zoom to selection, normal is to set location only. Also, when selecting in chart, mark all results in the chart.
-  * Shift-'z': Toggle show only marked results on the map (to avoid cluttering).
+  * Ctrl-g: Select all results with the same "Import Source" field(s) as the current selection. This field is set in most device imports and can be used when comparing datasources. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
+  * Shift-Ctrl-g: Update the import source for the selected activities from the current reference result. It is possible to set a single field by double clicking on the import source. 
+  * Shift-Alt-g: Set a persistent selection from current selection. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
+  * Alt-g: Reselect the persistent selection from the results.
+  * Shift-Alt-Ctrl-g: Readd the persistent selection, also if no longer in the result list.
+  * Ctrl-i: Insert activities in the category below current topmost level. For instance if you use "My Activities:Running:Trail", insert activities in "My Activities:Running".
+  * Shift-i: Insert all activities, including both My Activities and My Friend's Activities.
+  * Ctrl-l: Merge child results for selected results. Can be used to summarize results. For instance if you want to compare specific stretches that are included in several subresults, select the end result for each you want to merge. then use the shortcut.
+  * Shift-Ctrl-l: Merge child results for all results.
+  * n: Non-required trail point starts a pause for the result. (Compare to 'a'.)
+  * Shift-n: Non-required is not pause, included as result (default).
+  * o: Toggle contents of Start Distance. Start Distance list field normally shows the distance the activity starts. Using this will instead put the distance from the first matching trail point to the first point in the GPS track. Shift-o sets back to normal. The setting is not stored when restarting. The rationale of this setting is to find activities with pauses at a trail point, for instance if the start button was pressed late (or the first match occurred at a pause/rest lap, see keyboard shortcut 'a').
+  * Ctrl-o: Toggle show Standard Deviation for Duration, Distance and Average Pace/Speed. (For Distance, the deviation is shown with Elevation units.) The standard deviation is a measure of how much the result varies. About 2/3 of the results is within +/- the standard deviation (the activity data is likely not distributed to conform with this, this is still a measure of the exactness).
+  * Alt-k: If the result has no cadence, try inserting a graph from an activity that overlaps and have cadence information. Compare to Alt-e.
+  * q: Toggle algorithm for [Grade Adjusted Pace](#grade-adjusted-pace).
+  * Shift-q: Reset [Grade Adjusted Pace](#grade-adjusted-pace).
+  * Alt-q: Set [diff adjust split times](#reference-diff).
+  * Ctrl-Alt-q (or AltGr-q): Set [Pandolf Terrain factor](#grade-adjusted-pace).
+  * r: Refresh display calculations for current trail
+  * Shift-r: Clear all data and calculate all trails
+  * s: Increase result list size
+  * Shift-s: Decrease result list size
+  * Ctrl-s: Show device reading for time, dist etc instead of track/trail based (to compare device calculations)
+  * Alt-s: Show Summary For Children. Instead of showing the averages for selected parent results, show the averages for the children.
+  * Shift-t: Insert activities with same start time as reference activity if time overlaps. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this. The shortcut also activates the following options:
+    * Ctrl-Alt-t: Toggle setting to use the pauses for the reference result for results that overlaps the reference result. This settings is active until SportTracks is restarted, it is not stored in settings.
+    * Shift-Ctrl-Alt-t: Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. This settings is active until SportTracks is restarted, it is not stored in settings.
+    * Shift-Alt-t: Toggle for overlapping results, use the same split times as the reference result. This is activated by default for _Splits_ trail, but not position based trails.
+  * u: [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes)
+  * Ctrl-z: Toggle Zoom to selection, normal is to set location only. Also, when selecting in chart, mark all results in the chart.
+  * Shift-z: Toggle show only marked results on the map (to avoid cluttering).
 
 ### Graph ###
 For graphs, after selecting a chart axis by clicking it:
@@ -263,21 +264,21 @@ This also applies to [Offset](#offset) for the Diff graphs.
 
 General:
   * Smooth data with keyboard shortcuts in chart. Decrease by combining with Shift.
-    * 'c': cadence
-    * 'e': elevation and grade
-    * 'h': heart rate
-    * 's': pace and speed
-    * 'p': power
-    * 'o': offset (result offset, handled similarly to smoothing)
+    * c: cadence
+    * e: elevation and grade
+    * h: heart rate
+    * s: pace and speed
+    * p: power
+    * o: offset (result offset, handled similarly to smoothing)
   * Alt-o: Change the Offset for the result related to the selected graph, in the direction the selection was dragged.
-  * Shift-Ctrl-'o': Apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect time.
-  * 'l': hide Trail Points, Shift-'l' to show them again (not saved in settings)
-  * Ctrl-'r': toggle only reference result with right hand axis graphs (if there is more than one result). Use for instance Time difference to the left and use this to get less cluttered charts. The "ST standard" color is used for graphs, instead of the reference result color.
-  * Shift-'r': For time and distance differences, the normal is to use the reference for the difference. This will toggle use of self for difference instead.
-  * 't': activate [Trailpoint Synchronization](#trailpoint-synchronization).
-  * Shift-'t': deactivate Trailpoint Synchronization.
-  * 'a' to sync the graphs to the reference graphs, to for instance align elevation from one activity to another. The settings cycle through the sequence: None (Default), Start, End, Average, Min, Max. The setting (other than None) is displayed as a tooltip when refreshing.
-  * Graph Keyboard Shortcut: Ctrl-'a' to toggle smoothing over sub result borders. See [Smoothing](#smoothing).
+  * Shift-Ctrl-o: Apply the displayed offset for a result to the activity itself. This can be used to update activities that has incorrect time.
+  * l: hide Trail Points, Shift-l to show them again (not saved in settings)
+  * Ctrl-r: toggle only reference result with right hand axis graphs (if there is more than one result). Use for instance Time difference to the left and use this to get less cluttered charts. The "ST standard" color is used for graphs, instead of the reference result color.
+  * Shift-r: For time and distance differences, the normal is to use the reference for the difference. This will toggle use of self for difference instead.
+  * t: activate [Trailpoint Synchronization](#trailpoint-synchronization).
+  * Shift-t: deactivate Trailpoint Synchronization.
+  * a to sync the graphs to the reference graphs, to for instance align elevation from one activity to another. The settings cycle through the sequence: None (Default), Start, End, Average, Min, Max. The setting (other than None) is displayed as a tooltip when refreshing.
+  * Graph Keyboard Shortcut: Ctrl-a to toggle smoothing over sub result borders. See [Smoothing](#smoothing).
 
 # Comparing #
 
@@ -313,7 +314,7 @@ Other results can also be compared to itself instead of to the reference with th
 Instead of the average pace, the difference to itself can be compared to the [Grade Adjusted Pace](#grade-adjusted-pace), to get a diff compared to running "virtually flat".
 
 It is also possible to compare to "split" time, for instance if you want to run the first part of a race faster than the second part. The GUI is a little crude:
-  * Press Alt-'q' to get a popup with a textbox.
+  * Press Alt-q to get a popup with a textbox.
   * Enter distance (in current unit) and time offset (in seconds) in pairs separated by semicolon. So a setup for a 30 km terrain race where the start is crowded and and you want a negative split could use for instance "4;30;20;-120". This means the first 4 km should go 0.5 min slower than ideal pace, time at 20 km be 2 min faster than average (so km 4-20 actually gains 2.5 min), and km 20-30 may loose 2 min to the average.
   * The split is active until ST is restarted or until the "offset string" is cleared.
 
@@ -365,7 +366,7 @@ All trail points with elevation set can be viewed with the _Elevation_ trail.
 ### Chart Alignment ###
 Graphs can be aligned to the reference graphs, to for instance align elevation from one activity to another. The settings cycle through the sequence: None (Default), Start, End, Average, Min, Max. The setting (other than None) is displayed as a tooltip when refreshing.
 The alignment is done for the left chart axis.
-The setting is toggled by graph keyboard shortcut Ctrl-'a'. If the setting is other than 'None', the current setting and offset is shown as a tooltip when the graph is refreshed.
+The setting is toggled by graph keyboard shortcut Ctrl-a. If the setting is other than 'None', the current setting and offset is shown as a tooltip when the graph is refreshed.
 See also [Keyboard shortcuts](#keyboard-shortcuts) for more shortcuts.
 
 ## Grade Adjusted Pace ##
@@ -380,7 +381,7 @@ The plugin implements several algorithms:
   * [JackDaniels](http://www.letsrun.com/forum/flat_read.php?thread=197366&page=0#ixzz23qCNy3uo) (jtupper) 1 % up hill slows you about 15 sec per mile and 1% down gives you about 8 seconds per mile benefit. The up/down factors can be tuned on the Trails settings page.
   * [AlbertoMinetti](http://jap.physiology.org/content/93/3/1039.full) Energy based
   * [ACSM](http://www.edulife.com.br/dados%5CArtigos%5CEducacao%20Fisica%5CFisiologia%20do%20Exercicio%5CEnergy%20expenditure%20of%20walking%20and%20running%20comparison%20with%20prrediction%20equations.pdf) Energy based on VO2Max
-  * [Pandolf](http://ftp.rta.nato.int/public/PubFullText/RTO/TR/RTO-TR-HFM-080/TR-HFM-080-03.pdf) A study on soldiers marching and running. Includes the weight and the carried equipment in the calculations. The terrain is also included. It is possible to change the Pandolf terrain factor with [Result List keyboard shortcut Ctrl-Alt-'q'](#result-list). Set distance and factor pairs (separate both values and pairs with semicolon) to have a variable terrain factor. For instance"2;1.2;4;1" has factor 1 up to 2km, then factor 1.2 to 4km, then 1 for the remaining part of the result. The terrain factors are defined as follows: 1.0 = black topping road; 1.1 = dirt road; 1.2 = light brush; 1.5 = heavy brush; 1.8 = swampy bog; 2.1 = loose sand; 2.5 = soft snow 15 cm; 3.3 = soft snow 25 cm; 4.1 = soft snow 35 cm. The terrain factor is saved until ST restarts.
+  * [Pandolf](http://ftp.rta.nato.int/public/PubFullText/RTO/TR/RTO-TR-HFM-080/TR-HFM-080-03.pdf) A study on soldiers marching and running. Includes the weight and the carried equipment in the calculations. The terrain is also included. It is possible to change the Pandolf terrain factor with [Result List keyboard shortcut Ctrl-Alt-q](#result-list). Set distance and factor pairs (separate both values and pairs with semicolon) to have a variable terrain factor. For instance"2;1.2;4;1" has factor 1 up to 2km, then factor 1.2 to 4km, then 1 for the remaining part of the result. The terrain factors are defined as follows: 1.0 = black topping road; 1.1 = dirt road; 1.2 = light brush; 1.5 = heavy brush; 1.8 = swampy bog; 2.1 = loose sand; 2.5 = soft snow 15 cm; 3.3 = soft snow 25 cm; 4.1 = soft snow 35 cm. The terrain factor is saved until ST restarts.
 
 Some algorithms work better than other. The energy based algorithms often seem to underestimate the total time lost on a hilly course. Obviously, the algorithms work best for running. They are not expected to be usable for other activities.
 
