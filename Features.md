@@ -212,6 +212,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * Shift-c: Diff charts based on UniqueRoutes - Common Stretches calculations. The diff is only for the common parts, syncing at start of common stretches.
   * Ctrl-c: Copy list to clipboard.
   * Ctrl-d: Use device distance calculations for distance and pace/speed if existing, see [Use Device Distance](#use-device-distance).
+  * Alt-d: Simple GPS filter to filter points closer than 2s and 10m. This can improve the calculation for devices that believe more points improves accuracy.
   * e: Toggle setting to get [diff](#reference-diff) to itself instead of to the reference result.
   * Shift-e: Toggle setting to use normal elevation track (normally GPS elevation) or the device elevation track (normally barometric) for Grade Adjusted Pace and elevation change. If the device elevation track do not exist, normal (GPS) elevation is still used.
   * Alt-e: Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](#graph), the device shortcut is offset too.

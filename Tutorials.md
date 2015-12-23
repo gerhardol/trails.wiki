@@ -219,13 +219,13 @@ I got a Garmin ForeRunner 920XT and was not too impressed by the distance calcul
 ### Setup ###
 So I set out to test the accuracy with 4 devices:
   * Garmin 920XT. Firmware both 5.20 and 6.10, Glonass on, 4 activities with Smart recording and 3 with per second recording on (should only affect GPS distance, not Garmin calculations.)
-  * Garmin ForeRunner 305. Failing battery, could not record all laps, not at all for last two activities.
-  * GlobalSat 625XT. SirfStar iV based with high position accuracy, but less good filtering.
-  * Sony Xperia Z3 with IpBike. Per second recording without enough filtering ( a basic GPS filter improves the accuracy, not attempted here).
+  * Garmin ForeRunner 305. Failing battery, could not record all laps, not at all for last two activities. All results are not fair to the 305 due to limited soak time.
+  * GlobalSat 625XT. SirfStar IV based with high position accuracy, but less good filtering (and general software).
+  * Sony Xperia Z3 with IpBike. Per second recording without enough filtering (a basic GPS filter improves the accuracy). The device was worn in the windbreaker pocket, less ideal than the arm. Included as a reference, but not intended as a pure sports devive.
   
 I have done some tests on various trails, but there are too many factors to take in to account comparing. The reported tests was done on a trail "Femman" in Skatås, Göteborg, Sweden. The trail has been controlled measured by a federation official with a measurement wheel to 4763m. I have also seen 4820m. The exact length is not really the point here, it is the variation.
 
-Recording was done in 5 times 4763m sessions on 7 occasions. The GPS was locked for a couple of minutes on the 920XT so other devices was able to be stable too. The (running) transportation to/from the start were recorded as separate activities. The exception is the 305, that got a lock, then was turned off before starting recording atthe trail again (so less time to stabilze, this can be seen in the activities).
+Recording was done on 7 occasions with 5 times on a 4763m track. The GPS was locked for a couple of minutes on the 920XT so other devices was able to be stable too. The (running) transportation to/from the start were recorded as separate activities. The exception is the 305, that got a lock, then was turned off before starting recording atthe trail again (so less time to stabilze, this can be seen in the activities).
 
 In each recording the lap times were marked with a lap on the 920XT, pauses were set on the 920XT. The other devices mostly had a free running timer, some including the transportation and pauses. (I did an attempt to put laps on the kilometer postings a few times too, but the lap markingss were not exact enough.)
 The 920XT activities were imported as My Activities, the other as My Friend's Activities.
@@ -261,7 +261,7 @@ Position based analysis
   * Repeat previous for all devices
   * Set _Use device distances_ to false and get results again.
 
-Since the start/stop was marked with a manual lap, it is possible to make a time based analysis too
+Since the start/stop was marked with a manual lap, it is possible to make a time based analysis too. This improves the accuracy.
   * Select the activities to compare.
     * This can be done by selecting the limiting trail, inserting activities and limiting the selected activities to the results (context menu).
     * Another alternative is to select the activities in Reports view.
@@ -280,24 +280,34 @@ Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position
 920XT | 35 | 4,65 s53,3 | 4,66 s52,6 | 4,63 s55,2 | 4,66 s46,6
 920XT, smart | 20 | 4,66 s52,2 | 4,66 s52,9 | 4,65 s48,8 | 4,66 s43,2
 920XT, 1s | 15 | 4,65 s54,4 | 4,66 s51,9 | 4,60 s48,6 | 4,65 s50,5
+920XT, 1s with 2s/10m filter | 15 | - | 4,64 s50,2
 GlobalSat 625XT, 2s | 35 | - | 4,88 s30,9 | - | 4,88 s30,9
 Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
+Sony Z3 IpBike, 1s with 2s/10m filter | 35 | - | 4,74 s64,6
 GF 305, smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
 
-The difference between smart and per-second recording is as expected low. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
+The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
-Individual 920XT results, just _Splits_ with device calculations
+Individual 920XT results, just _Splits_
 
-Date | GPS Points | Results
+Date | GPS Points | Firmware | Device | GPS 
 ---|---|---
-2015-10-25 | 1680 | 4,63 s44,6
-2015-11-01 | 8099 | 4,60 s38,4
-2015-11-07 | 1647 | 4,67 s80,3
-2015-11-08 | 8298 | 4,70 s30,7
-2015-11-15 | 8084 | 4,64 s42,0
-2015-11-22 | 1642 | 4,68 s7,4
-2015-11-28 | 1597 | 4,65 s29,8
+2015-10-25 | 1680 | 5.20 | 4,63 s44,6 | 4,63 s42,4
+[2015-11-01](https://connect.garmin.com/modern/activity/944345235) | 8099 | 5.20 | 4,60 s38,4 | 4,61 s37,2
+[2015-11-07](https://connect.garmin.com/modern/activity/949803707) | 1647 | 6.10 | 4,67 s80,3 | 4,67 s80,5
+[2015-11-08](https://connect.garmin.com/modern/activity/951093589) | 8298 | 6.10 | 4,70 s30,7 | 4,70 s24,3
+[2015-11-15](https://connect.garmin.com/modern/activity/957753937) | 8084 | 6.10 | 4,64 s42,0 | 4,65 s43,2
+[2015-11-22](https://connect.garmin.com/modern/activity/963777604) | 1642 | 6.10 | 4,68 s7,4 | 4,69 s6,9
+[2015-11-28](https://connect.garmin.com/modern/activity/969153591) | 1597 | 6.10 | 4,65 s29,8 | 4,66 s29,1
+
+The 6.10 firmware is a little better than 5.20.
 
 On the route, the 920XT track has some other inaccuracy indications:
-  * The track points are in a quite wide "band", normally about 30 m. The 
-Some route 
+  * The track points are in a quite wide "band", normally about 30 m. The other devices has less wide band
+  * There are some parts of tracks that are really of the taken path
+  * The lap point was clocked with a meter or so difference. On the map, the diff is much bigger than that. The other devices have much smaller spread.
+  * When running steady in about 5:45, the 920XT could display the pace at 12 min/km, then 7 min /km, then 4 min/km. Much worse than I have seen on the 305.
+
+TBD screenshots
+
+920XT distance calculations is shorter than expected. The distance is at least 2% too short where the 305 is close to ideal. (The 625XT and Z3 calculates too long distances.) The actual difference is of minor interest to me, it is the variability that isthe issue.
