@@ -12,6 +12,7 @@
     - [Find activities close to location](#find-activities-close-to-location)
     - [Compare Data Sources](#compare-data-sources)
     - [Dot-Racing](#dotracing)
+    - [920XT Example](#920xt-example)
 
 <!-- end toc -->
 
@@ -93,7 +94,7 @@ As the name of the activity is set at [import](Features#activity-import), the tr
 The results are shown on the map. To see the results in the chart, select with Ctrl-Click or Shift-Click in the list.
 
 As only active laps are interesting to me, I use 'a' to handle rest laps as pauses. The graph I am interested in is Delta Time over Distance, so that is used as the left side chart. Often Elevation and PaceSpeed is interesting, but many charts are confusing. Therefore 'r' [graph keyboard shortcut](Features#graph) is used to show these for the reference result only.
-As the difference graphs should compare the same parts, options [trailpoint-synchronization) and [Resync Diff at Trail Points](Features#resync-diff-at-trail-points) are used.
+As the difference graphs should compare the same parts, options [trailpoint-synchronization](Features#trailpoint-synchronization) and [Resync Diff at Trail Points](Features#resync-diff-at-trail-points) are used.
 
 To distinguish charts for an activity, deselect/select it in the list to mark charts. Similar, to see all charts for an axis, click the axis to mark charts.
 
@@ -120,7 +121,7 @@ Some general hints:
   * For tracks not recorded at the same time, Distance X-axis is normally more interesting.
   
   * Using trail [Splits](Features#split-analysis) is better for complete activities, to avoid subtle trail detection differences.
-  * In general, it is interesting to "Zoom map to selection" when comparing data sources. [Ctrl-'a' shortcut](Features#result-list)
+  * In general, it is interesting to "Zoom map to selection" when comparing data sources. [Ctrl-a shortcut](Features#result-list)
 
 ### GPS point to device distance difference ###
 Some background: [Device](Features#device).
@@ -131,42 +132,42 @@ Some background: [Device](Features#device).
 
   * An [example](images/images/device_slow_diff.png) from a Garmin ForeRunner 305 for a slow section where the device seem to make a better job than post-processing the points, like ST does.
 
-In addition, see [Ctrl-'s' shortcut](Features#result-list) to see the device readings (like Manual Calculations) for the result.
+In addition, see [Ctrl-s shortcut](Features#result-list) to see the device readings (like Manual Calculations) for the result.
 
 ### Multiple Data Sources ###
 Virtually every GPS will report a different distance for an activity. You can compare activities to find where on the track activities differs. In addition to distance, you can compare for instance heart rate, cadence and power.
 The plugin has some specific features to support these comparisons.
 
-Note: When comparing activities based on time, it is often better to base offset on DateTime than elapsed time. See [Ctrl-'t' shortcut](Features#result-list).
+Note: When comparing activities based on time, it is often better to base offset on DateTime than elapsed time. See [Ctrl-t shortcut](Features#result-list).
 
   * Select one of the activities.
-  * Insert other activities [Shift-'t' shortcut](Features#result-list)
+  * Insert other activities [Shift-t shortcut](Features#result-list)
     * Set X-axis in chart to Time, as same datasources are best compared per time.
-    * Set the results that overlaps the reference results to use the reference result pauses [result-list). This makes it possible to compare results also when pauses differ. One example is to compare interval trainings, where one of the activities are using _Rest is Pause_ ['a' shortcut](Features#result-list) or list menu.
-    * Set the results that overlaps the reference results to distance diff based on time-of-day [Shift-Ctrl-Alt-'t' shortcut](Features#result-list). Together with using the same pauses, the distance-diff-over-time is more accurate.
+    * Set the results that overlaps the reference results to use the reference result pauses [Ctrl-Alt-t shortcut](Features#result-list). This makes it possible to compare results also when pauses differ. One example is to compare interval trainings, where one of the activities are using _Rest is Pause_ ['a' shortcut](Features#result-list) or list menu.
+    * Set the results that overlaps the reference results to distance diff based on time-of-day [Shift-Ctrl-Alt-t shortcut](Features#result-list). Together with using the same pauses, the distance-diff-over-time is more accurate.
 
   * Add Diff-Distance graph [Differences](Features#differences) to show differences between the source.
   * Add other sources to see the tracks (but no difference implemented), for instance heart rate.
-    Note: If you have hidden other than reference results, [Ctrl-'r' shortcut](Features#graph), activate them again.
-  * If the tracks are out of sync, you can align them by dragging in the graph and using keyboard shortcut (Alt-'o' and Shift-Ctrl-'o'](Features#graph).
+    Note: If you have hidden other than reference results, [Ctrl-r shortcut](Features#graph), activate them again.
+  * If the tracks are out of sync, you can align them by dragging in the graph and using keyboard shortcut (Alt-o and Shift-Ctrl-o](Features#graph).
 
 
   * An [example](images/images/hr_diff.png) for HR diff where one of the devices seem to have too high readings in the end of the activity. Note that neither of the HR tracks can be trusted before 6 minutes (the warmup is not included in the displayed trail, so it is first about after 12 minutes that the devices start recording relative reliable data).
 
   * An [example](images/images/devices_diff.png) for the distance differences for two devices. The yellow device seem to have a overshot at the zoomed part. Note also that the yellow device distance increases slightly more than the green device in the end (but 30m is not a lot accumulated distance diff).
 
-  * An [example](images/images/activity_summary.png) for 51 activities, differing from 4176m to 4276m (average 4208m). The activities with slightly different path has been removed from the results. The longest result were a combination of small detours aroung ice patches and bad GPS reception, giving a total of 1.5% over the average result. Most "long" results are slow, the distance is shorter for faster results (the wiggling GPS track has less effect). See also standard deviation [Ctrl-'o' shortcut](Features#result-list), to see the quality of the data.
+  * An [example](images/images/activity_summary.png) for 51 activities, differing from 4176m to 4276m (average 4208m). The activities with slightly different path has been removed from the results. The longest result were a combination of small detours aroung ice patches and bad GPS reception, giving a total of 1.5% over the average result. Most "long" results are slow, the distance is shorter for faster results (the wiggling GPS track has less effect). See also standard deviation [Ctrl-o shortcut](Features#result-list), to see the quality of the data.
 
 ### Separate Elevation Tracks ###
 GPS elevation is normally inferior to barometric elevation. However, a barometric device like a bicycle computer may not have a GPS or a GPS that is not suitable for activities like running. The plugin can combine the information and present the results without changing the activities.
 
   * Import the two activities as separate activities. For example the primary "GPS activity" in My Activities and the "barometric activity" in My Friend's Activities.
-  * Enable "Use Device Elevation for Calculations" [Shift-'e' shortcut](Features#result-list).
-  * Enable "Insert Device Elevation from other activities" [result-list). This will not work well if there are activities (from friends) not from the interesting activity. The workaround is to add the interesting as results if possible, for instance see [Shift-'i' shortcut](Features#result-list).
+  * Enable "Use Device Elevation for Calculations" [Shift-e shortcut](Features#result-list).
+  * Enable "Insert Device Elevation from other activities" [Alt-e shortcut](Features#result-list). This will not work well if there are activities (from friends) not from the interesting activity. The workaround is to add the interesting as results if possible, for instance see [Shift-i shortcut](Features#result-list).
   * Possibly adjust the device elevation to elevation points. See [Barometric Elevation Adjustment](Tutorials#barometric-elevation-adjustment).
   * Possibly set offset mode ['a' shortcut](Features#graph), if the device elevation is off (barometric elevation often is).
   * Select the trail and activities.
-  * Possibly select the results with device elevation tracks, to analyze them further with [result-list), maybe delete other results with [Shift-DEL](Features#result-list).
+  * Possibly select the results with device elevation tracks, to analyze them further with [Ctrl-e shortcut](Features#result-list), maybe delete other results with [Shift-DEL](Features#result-list).
 
 ### Barometric Elevation Adjustment ###
 The plugin can adjust barometric elevation tracks to compensate for elevation offset and drift. See also [Elevation Points](Features#elevation-points). The changes is for display only.
@@ -176,14 +177,14 @@ The plugin can adjust barometric elevation tracks to compensate for elevation of
     * The trail point elevation can be set for any trail point that matches the activity, not necessarily for a trail matching the activity. However, if a trail matches the activity, these points only are used. So if you have several activities starting at for instance "Home", it is enough to set elevation for one point in one trail.
   * Set elevation for a trail point by editing a trail, click the elevation field for the trail point to set, set the elevation (possibly specify unit), press TAB, save trail.
   * If the activity do not have a separate elevation track (not added by all ST importers), you must configure the device name in the plugin settings.
-  * Configure the elevation adjustment with the [Shift-Ctrl-'e' shortcut](Features#).
+  * Configure the elevation adjustment with the [Shift-Ctrl-e shortcut](Features#).
   * Select the device elevation chart. If the device does not have an elevation track, the plugin will use the GPS track.
 
 ### Apply Device Elevation to Activity ###
 The device elevation track as displayed can be applied to the Activity related to the result. The "complete" elevation track is used, not just the result, but there is no guarantee that the track covers the complete activity.
 The plugin adjusts the elevation in the GPS track so the information is used by default in all of SportTracks.
 
-  * To apply the device elevation track as displayed but ealso using parts of the elevation track that are not displayed, use [Alt-'f' shortcut](Features#result-list).
+  * To apply the device elevation track as displayed but ealso using parts of the elevation track that are not displayed, use [Alt-f shortcut](Features#result-list).
   * The feature can automatically adjust the elevation at import for barometric devices. Activate the feature in the plugin settings.
 
 ### Trail to filter, see Splits ###
@@ -208,10 +209,10 @@ Trails has no real dot-racing feature, but can show the position when comparing 
   * Select activities and Trail.
   * Select the interesting results _and_ the Summary result.
   * View activities over time.
-  * Set options, for instance [trailpoint-synchronization) and [Zoom to Selection with Ctrl-'z'](Features#result-list)
+  * Set options, for instance [Trailpoint Synchronization](Features#trailpoint-synchronization) and [Zoom to Selection with Ctrl-z](Features#result-list)
   * select on the Summary line to see the position on the map.
   
-## Detailed example ##
+## 920XT example ##
 
 ### Background ###
 I got a Garmin ForeRunner 920XT and was not too impressed by the distance calculations. The device functionality is good, but the position seem hard filtered to give distance calculations close to ideal in good conditions. On trails and in worse weather conditions. The distance calculation always seem to be short compared to the Garmin 305, but that is not necessarily an error. What seem worse is that variation was relative big.
@@ -236,8 +237,7 @@ The trail is mostly sidelined with a mix of spruce and birches. No leaves, no de
 Some hints when working with the list:
   * A trail was created to identify the trail in question. The detection must not be perfect.
   * Possibly delete unwanted results by selecting and pressing Delete (or from context menu)
-  * After setting up the trail, set map to None or some other service that is not caching using a browser (so no Google sevice). Google maps slows down performance considerably.
-  * ST requires considerable time to process chart results. To avoid the chart completely use expanded mode by pressing F11 (for only the list) or Shift-F11 (for list and route). Use Escape to return to normal mode.
+  * If analysing many or big results, see After setting up the trail, set map to None or some other service that is not caching using a browser (so no Google sevice). Google maps slows down performance considerably.
   * Select the remaining activities as results in trails, for instance by using the _Splits_ trail and Shift select them. Shift-Ctrl-g to get a popup to set the import source for the selected results.
   * Select all actities with the mouse or Ctrl-a.
   * You can save selected results with Shift-Alt-g, select the results again with Alt-g or if selection has changed, use Shift-Ctrl-Alt-g to reinsert the activities and results again.
@@ -255,7 +255,7 @@ Position based analysis
   * Select one of the activities to compare
   * Select the trail (may be automatically selected)
   * Insert similar activities with keyboard shortcut Ctrl-i or Context menu (right-click list) _Insert Activities - Category: My Activities: Running_.
-  * Select activities with same time as the selected activities with Alt-t. This will also set the inserted results to use same pauses as the refererence results, see 't' related shortcuts. (As the 920XT GPS has its limits, let the inserted results use the time of position rather than the 920XT time that Shift-Alt-t would set).
+  * Select activities with same time as the selected activities with Alt-t. This will also set the inserted results to use same pauses as the refererence results, see t related shortcuts. (As the 920XT GPS has its limits, let the inserted results use the time of position rather than the 920XT time that Shift-Alt-t would set).
   * Set _Use device distances_ in the Trail menu (the triangle right of the trail selector).
   * Select one of the 920XT results (see Import Source column to see which), press Ctrl-g to select all similar results. Ctrl-c (or context menu) to copy results). In this case, it is Distance and standard deviation that is interesting.
   * Repeat previous for all devices
@@ -281,6 +281,7 @@ Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position
 920XT, smart | 20 | 4,66 s52,2 | 4,66 s52,9 | 4,65 s48,8 | 4,66 s43,2
 920XT, 1s | 15 | 4,65 s54,4 | 4,66 s51,9 | 4,60 s48,6 | 4,65 s50,5
 920XT, 1s with 2s/10m filter | 15 | - | 4,64 s50,2
+920XT, fw6.10 | 25 | 4,67 s49,7 | 4,67 s48,6
 GlobalSat 625XT, 2s | 35 | - | 4,88 s30,9 | - | 4,88 s31,9
 Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
 Sony Z3 IpBike, 1s with 2s/10m filter | 35 | - | 4,74 s64,6
@@ -308,6 +309,10 @@ On the route, the 920XT track has some other inaccuracy indications:
   * The lap point was clocked with a meter or so difference. On the map, the diff is much bigger than that. The other devices have much smaller spread.
   * When running steady in about 5:45, the 920XT could display the pace at 12 min/km, then 7 min /km, then 4 min/km. Much worse than I have seen on the 305.
 
-TBD screenshots
+TBD screenshots 920xt vs 625xt
+ * Spread of lap points
+ * Spread of auto-lap at 4km
+ * Examples where 920xt definetely cuts corners
+ * Overlay of all tracks, to show width
 
 920XT distance calculations is shorter than expected. The distance is at least 2% too short where the 305 is close to ideal. (The 625XT and Z3 calculates too long distances.) The actual difference is of minor interest to me, it is the variability that isthe issue.

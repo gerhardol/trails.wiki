@@ -212,7 +212,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * Shift-c: Diff charts based on UniqueRoutes - Common Stretches calculations. The diff is only for the common parts, syncing at start of common stretches.
   * Ctrl-c: Copy list to clipboard.
   * Ctrl-d: Use device distance calculations for distance and pace/speed if existing, see [Use Device Distance](#use-device-distance).
-  * Alt-d: Simple GPS filter to filter points closer than 2s and 10m. This can improve the calculation for devices that believe more points improves accuracy.
+  * Alt-d: Simple GPS filter to filter points closer than 2s and 10m. This can improve the calculation for devices that believe more points improves accuracy. Also on map. Only effect if _Use device distance_ is not set.
   * e: Toggle setting to get [diff](#reference-diff) to itself instead of to the reference result.
   * Shift-e: Toggle setting to use normal elevation track (normally GPS elevation) or the device elevation track (normally barometric) for Grade Adjusted Pace and elevation change. If the device elevation track do not exist, normal (GPS) elevation is still used.
   * Alt-e: Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](#graph), the device shortcut is offset too.
@@ -360,7 +360,7 @@ Trail Points do not have elevation by default, matching is only done using latit
 
 Barometric devices give a much better representation of the elevation than GPS elevation. However, the barometric elevation must be calibrated when starting and the elevation may drift if the pressure changes over time.
 
-The plugin can adjust the elevation on elevation tracks using trail points that has elevation set. This is meaningful for barometric elevation. The function is enabled for activities with a separate elevation track ([device)) and for devices where the device name matches the a configured name in the plugin settings. See [Barometric Elevation Adjustment](Tutorials#barometric-elevation-adjustment) for more information.
+The plugin can adjust the elevation on elevation tracks using trail points that has elevation set. This is meaningful for barometric elevation. The function is enabled for activities with a separate elevation track ([Device](#device)) and for devices where the device name matches the a configured name in the plugin settings. See [Barometric Elevation Adjustment](Tutorials#barometric-elevation-adjustment) for more information.
 
 All trail points with elevation set can be viewed with the _Elevation_ trail.
 
@@ -395,7 +395,7 @@ If the feature is active, it shows the following:
   * The pace graph shows the "grade adjusted pace". Tips: you can often see the original pace for many devices by selecting the device pace. See [Device](#device).
   * [Difference](#difference) for the reference result is to the average "flat" pace. So if you run with the same effort, elevation data is good and the algorithm works perfectly you would see a flat line.
 
-If you [trail-import-export) with the functionality activated, the time on the GPS points is from the grade adjusted pace. See also [Grade Adjusted Pace Course](Tutorials#grade-adjusted-pace-course).
+If you [Trail Import/Export](#trail-importexport) with the functionality activated, the time on the GPS points is from the grade adjusted pace. See also [Grade Adjusted Pace Course](Tutorials#grade-adjusted-pace-course).
 
 # Other #
 
@@ -407,7 +407,7 @@ There is no direct way to import/export trails. If you want to use the same trai
 
 There are some way to share Trails though. Trails can be exported to activities from the Edit Trail dialog. See the Export button in the lower left corner. The export creates an activity in My Activities that can be exported with normal ST export actions.
 
-Normally, the activity information uses GPS points with time from the current reference activity. However, the time is adjusted if [grade-adjusted-pace) or [Reference Diff](#reference-diff) is activated.
+Normally, the activity information uses GPS points with time from the current reference activity. However, the time is adjusted if [Grade Adjusted Pace](#grade-adjusted-pace) or [Reference Diff](#reference-diff) is activated.
 
 Similarly, any activity with GPS can be used to create a trail. See [Create from Splits](Tutorials#create-from-splits).
 
@@ -415,10 +415,13 @@ Similarly, any activity with GPS can be used to create a trail. See [Create from
 
 ## Performance ##
 Handling many activities and many trail points can slow down ST. Some tips:
-  * Avoid using Google maps, that are rendered using Internet Explorer embedded in ST. You may see one or more of the following symptoms:
+  * Avoid using Google maps (and similar), that are rendered using Internet Explorer embedded in ST. You may see one or more of the following symptoms:
     * It takes several seconds to draw tracks, the tracks "flashes" while drawing.
     * There may be popups "Script on this page is not responding".
     * Google Terrain maps background gets black.
+  * Use map None if handling many activities
+  * ST requires considerable time to process chart results. It is possible to limit the number of displayed results in charts in Settings. To avoid the chart completely use expanded mode by pressing F11 (for only the list) or Shift-F11 (for list and route). Use Escape to return to normal mode.
+  * Ascent and Descent fields requires a lot of resources. These fields are therefore only calculated if results are explicitly selected by clicking (also in combination with Shift and Control).
 
 The alternatives depends on your options of course, but consider using map None for many activities (this often makes it easier to distinguish between activity tracks too). For me it takes a couple of seconds to draw about 1000 activities with None and similar map-providers, but tens of minutes using Google Maps.
 
@@ -470,7 +473,7 @@ If [Unique Routes plugin](http://code.google.com/p/gps-running/) is installed, T
 
 The _Edit_ button opens the UniqueRoutes settings, to modify the selection criteria.
 
-Compare to feature [add-similar-with-uniqueroutes) that adds activities to use with the current trail. The UniqueRoutes trail is the same as selecting a single activity, select the Splits trail, [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes).
+Compare to feature [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes) that adds activities to  the current trail. The UniqueRoutes trail is the same as selecting a single activity, select the Splits trail, [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes).
 
 It is also possible to [Filter Results with UniqueRoutes](#filter-with-uniqueroutes), using [UR Route Snippets](/gerhardol/gps-running/wiki/UniqueRoutes#selected-route-snippet).
 
