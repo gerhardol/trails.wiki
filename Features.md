@@ -9,17 +9,31 @@
     - [Summary List Result](#summary-list-result)
     - [Reference Result and Reference Activity](#reference-result-and-reference-activity)
     - [Special Trail Properties](#special-trail-properties)
+        - [Default Reference Activity](#default-reference-activity)
+        - [Partial Trails](#partial-trails)
+        - [Two-Way Trail](#twoway-trail)
+        - [Match by Name](#match-by-name)
+        - [Match Complete Activity](#match-complete-activity)
+        - [Filter with UniqueRoutes](#filter-with-uniqueroutes)
+        - [Trail Sort Priority](#trail-sort-priority)
     - [List-Route-Chart interaction](#listroutechart-interaction)
     - [Smoothing](#smoothing)
     - [Offset](#offset)
     - [Trailpoint Synchronization](#trailpoint-synchronization)
     - [Chart Expansion](#chart-expansion)
     - [Keyboard Shortcuts](#keyboard-shortcuts)
+        - [Result List](#result-list)
+        - [Graph](#graph)
 - [Comparing](#comparing)
     - [Multiple Activities](#multiple-activities)
     - [Subtrails and Splits](#subtrails-and-splits)
     - [Split Analysis](#split-analysis)
     - [Differences](#differences)
+        - [Reference Diff](#reference-diff)
+        - [Resync Diff at Trail Points](#resync-diff-at-trail-points)
+        - [Device](#device)
+        - [Elevation Points](#elevation-points)
+        - [Chart Alignment](#chart-alignment)
     - [Grade Adjusted Pace](#grade-adjusted-pace)
 - [Other](#other)
     - [Activity Import](#activity-import)
@@ -45,7 +59,8 @@
     - [Filtered Statistics](#filtered-statistics)
     - [Matrix](#matrix)
 
-<!-- end toc -->
+<!-- end toc 3 -->
+<!-- toc generated with ./github_toc.rb 3 Features.md Features.md -->
 
 # Getting Started #
 See separate page: [Getting Started](Tutorials)

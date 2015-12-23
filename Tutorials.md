@@ -8,13 +8,31 @@
     - [Edit position](#edit-position)
 - [Examples](#examples)
     - [Compare to similar activities](#compare-to-similar-activities)
+        - [Background](#background)
+        - [Create Trail](#create-trail)
+        - [Compare Activities](#compare-activities)
     - [Hills](#hills)
+        - [Create Hill Trail](#create-hill-trail)
+        - [Compare Hills](#compare-hills)
     - [Find activities close to location](#find-activities-close-to-location)
     - [Compare Data Sources](#compare-data-sources)
+        - [GPS point to device distance difference](#gps-point-to-device-distance-difference)
+        - [Multiple Data Sources](#multiple-data-sources)
+        - [Separate Elevation Tracks](#separate-elevation-tracks)
+        - [Barometric Elevation Adjustment](#barometric-elevation-adjustment)
+        - [Apply Device Elevation to Activity](#apply-device-elevation-to-activity)
+        - [Trail to filter, see Splits](#trail-to-filter-see-splits)
+        - [Grade Adjusted Pace Course](#grade-adjusted-pace-course)
     - [Dot-Racing](#dotracing)
     - [920XT Example](#920xt-example)
+        - [Background](#background)
+        - [Setup](#setup)
+        - [Hints](#hints)
+        - [Analysis](#analysis)
+        - [Results](#results)
 
-<!-- end toc -->
+<!-- end toc 3 -->
+<!-- toc generated with ./github_toc.rb 3 Tutorials.md Tutorials.md -->
 
 You can create a trail from the splits in the current activity (edit the Reference Activity) or by selecting points on the route view.
 
@@ -212,7 +230,7 @@ Trails has no real dot-racing feature, but can show the position when comparing 
   * Set options, for instance [Trailpoint Synchronization](Features#trailpoint-synchronization) and [Zoom to Selection with Ctrl-z](Features#result-list)
   * select on the Summary line to see the position on the map.
   
-## 920XT example ##
+## 920XT Example ##
 
 ### Background ###
 I got a Garmin ForeRunner 920XT and was not too impressed by the distance calculations. The device functionality is good, but the position seem hard filtered to give distance calculations close to ideal in good conditions. On trails and in worse weather conditions. The distance calculation always seem to be short compared to the Garmin 305, but that is not necessarily an error. What seem worse is that variation was relative big.
