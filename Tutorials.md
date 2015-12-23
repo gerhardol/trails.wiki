@@ -277,15 +277,15 @@ Distances in km, deviation in meters. Distances are calculated from device or fr
 
 Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position, GPS
 ---|---|---|---|---|---|
-920XT | 35 | 4,65 s53,3 | 4,66 s52,6 | 4,63 s55,2 | 4,66 s46,6
+[920XT](images/920xt_route.png) | 35 | 4,65 s53,3 | 4,66 s52,6 | 4,63 s55,2 | 4,66 s46,6
 920XT, smart | 20 | 4,66 s52,2 | 4,66 s52,9 | 4,65 s48,8 | 4,66 s43,2
 920XT, 1s | 15 | 4,65 s54,4 | 4,66 s51,9 | 4,60 s48,6 | 4,65 s50,5
 920XT, 1s with 2s/10m filter | 15 | - | 4,64 s50,2
 920XT, fw6.10 | 25 | 4,67 s49,7 | 4,67 s48,6
-GlobalSat 625XT, 2s | 35 | - | 4,88 s30,9 | - | 4,88 s31,9
+[GlobalSat 625XT](images/625xt_route.png), 3s | 35 | - | 4,88 s30,9 | - | 4,88 s31,9
 Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
-Sony Z3 IpBike, 1s with 2s/10m filter | 35 | - | 4,74 s64,6
-GF 305, smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
+[Sony Z3 IpBike](images/z3_route.jpg), 1s with 2s/10m filter | 35 | - | 4,74 s64,6
+[GF 305](images/305_route.jpg), smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
 
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
@@ -304,15 +304,13 @@ Date | GPS Points | Firmware | Device | GPS
 The 6.10 firmware is a little better than 5.20.
 
 On the route, the 920XT track has some other inaccuracy indications:
-  * The track points are in a quite wide "band", normally about 30 m. The other devices has less wide band
-  * There are some parts of tracks that are really of the taken path
-  * The lap point was clocked with a meter or so difference. On the map, the diff is much bigger than that. The other devices have much smaller spread.
-  * When running steady in about 5:45, the 920XT could display the pace at 12 min/km, then 7 min /km, then 4 min/km. Much worse than I have seen on the 305.
+  * The track points are in a quite wide "band", normally about 30 m, see linls above for more information. The 625XT has less wide band, but no dramatical differences.
+  * There are some parts of tracks that are really of the taken path for the 920XT (that does not make much error actually).
+  * The [920XT](images/920xt_corner1.png) cuts corners. The center of registered trails are 15m from the taken path. This is more visible on the [outdoor](images/920xt_corner1.png) map. Another way is to see where the [920xt differs to the 625](images/920xt_to_625_151128.jpg). The loss of distance is quite consistent lap to lap, mostly where the trail has corners.
+  * The lap point was clocked with a meter or so difference. On the map, the [920XT lap point](images/920xt_mainlap.jpg) diff is about 50m. The [625XT](images/625xt_mainlap.jpg) (and other) have much smaller band.
+  * The difference for the [4th autolap](images/920xt_autolap4.jpg) is another way to view the inaccuracy. There are over 200m from first to last autolap (for the 4*5 laps whare I used autolaps). As the laps differs from 4.54 km to 4.76 km, the difference is not strange. That corresponds to 0:15 /km. Only used "pure" autolap for 2 [625XT](images/625xt_autolap4-2.jpg), similar for [920XT](images/920xt_autolap4-2.jpg).
+  * When running steady in about 5:45 min/km, the 920XT could display the pace at 12 min/km, then 7 min/km, then 4 min/km. Much worse than I have seen on the 305.
 
-TBD screenshots 920xt vs 625xt
- * Spread of lap points
- * Spread of auto-lap at 4km
- * Examples where 920xt definetely cuts corners
- * Overlay of all tracks, to show width
+920XT distance calculations is shorter than expected. The distance is at least 2% too short, where the 305 is close to ideal. (The 625XT and Z3 calculates too long distances.) The actual difference is of minor interest to me, it is the variability that is the issue.
 
-920XT distance calculations is shorter than expected. The distance is at least 2% too short where the 305 is close to ideal. (The 625XT and Z3 calculates too long distances.) The actual difference is of minor interest to me, it is the variability that isthe issue.
+The 920XT has its merits but it comes with a premimum price with a relative poor GPS. It is made worse by the SW that desparately tries to compensate to the shortcomings. The SW makes a relative good work when weather is good, the taken path is straight and not covered.

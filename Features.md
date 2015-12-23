@@ -421,7 +421,7 @@ Handling many activities and many trail points can slow down ST. Some tips:
     * Google Terrain maps background gets black.
   * Use map None if handling many activities
   * ST requires considerable time to process chart results. It is possible to limit the number of displayed results in charts in Settings. To avoid the chart completely use expanded mode by pressing F11 (for only the list) or Shift-F11 (for list and route). Use Escape to return to normal mode.
-  * Ascent and Descent fields requires a lot of resources. These fields are therefore only calculated if results are explicitly selected by clicking (also in combination with Shift and Control).
+  * Ascent and Descent fields requires a lot of resources. These fields are therefore only calculated if results are explicitly selected by clicking (also in combination with Shift and Control) or viewed (all results displayed). Sorting on Ascent/Descent also requires that the result is displayed first.
 
 The alternatives depends on your options of course, but consider using map None for many activities (this often makes it easier to distinguish between activity tracks too). For me it takes a couple of seconds to draw about 1000 activities with None and similar map-providers, but tens of minutes using Google Maps.
 
