@@ -289,7 +289,7 @@ Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
 
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
-Individual 920XT results, just _Splits_
+Individual 920XT results, just _Splits_.
 
 Date | GPS Points | Firmware | Device | GPS 
 ---|---|---|---|---
@@ -306,11 +306,11 @@ The 6.10 firmware is a little better than 5.20.
 On the route, the 920XT track has some other inaccuracy indications:
   * The track points are in a quite wide "band", normally about 30 m, see linls above for more information. The 625XT has less wide band, but no dramatical differences.
   * There are some parts of tracks that are really of the taken path for the 920XT (that does not make much error actually).
-  * The [920XT](images/920xt_corner1.png) cuts corners. The center of registered trails are 15m from the taken path. This is more visible on the [outdoor](images/920xt_corner1.png) map. Another way is to see where the [920xt differs to the 625](images/920xt_to_625_151128.jpg). The loss of distance is quite consistent lap to lap, mostly where the trail has corners.
-  * The lap point was clocked with a meter or so difference. On the map, the [920XT lap point](images/920xt_mainlap.jpg) diff is about 50m. The [625XT](images/625xt_mainlap.jpg) (and other) have much smaller band.
-  * The difference for the [4th autolap](images/920xt_autolap4.jpg) is another way to view the inaccuracy. There are over 200m from first to last autolap (for the 4*5 laps whare I used autolaps). As the laps differs from 4.54 km to 4.76 km, the difference is not strange. That corresponds to 0:15 /km. Only used "pure" autolap for 2 [625XT](images/625xt_autolap4-2.jpg), similar for [920XT](images/920xt_autolap4-2.jpg).
+  * The [920XT](images/920xt_corner1.png) cuts corners. The center of registered trails are 15m from the taken path. This is more visible on the [outdoor](images/920xt_corner2.png) map. Another way is to see where the [920xt differs to the 625](images/920xt_to_625_151128.jpg). The loss of distance is quite consistent lap to lap, mostly where the trail has corners.
+  * The lap point was clocked with a meter or so difference. On the map, the [920XT lap point](images/920xt_mainlap.jpg) diff is about 50m. The [625XT](images/625xt_mainlap.jpg) (and other) has a difference of about 15m.
+  * The difference for the [4th autolap](images/920xt_autolap4.jpg) is another way to view the inaccuracy. There are over 200m from first to last autolap (for the 4*5 laps whare I used autolaps). As the laps differs from 4.54 km to 4.76 km, the difference is not strange. That corresponds to 0:15 /km. Only used "pure" autolap for 2 [625XT](images/625xt_autolap4-2.jpg) activities (25m difference), the same activities for [920XT](images/920xt_autolap4-2.jpg) ("only" 60m there).
   * When running steady in about 5:45 min/km, the 920XT could display the pace at 12 min/km, then 7 min/km, then 4 min/km. Much worse than I have seen on the 305.
 
-920XT distance calculations is shorter than expected. The distance is at least 2% too short, where the 305 is close to ideal. (The 625XT and Z3 calculates too long distances.) The actual difference is of minor interest to me, it is the variability that is the issue.
+920XT distance calculations is shorter than expected. The distance is at least 2% (average 100m in less than 5 km) too short, where the 305 is close to ideal. (The 625XT and Z3 calculates too long distances.) The actual difference is of minor interest to me, it is the variability that is the issue.
 
 The 920XT has its merits but it comes with a premimum price with a relative poor GPS. It is made worse by the SW that desparately tries to compensate to the shortcomings. The SW makes a relative good work when weather is good, the taken path is straight and not covered.
