@@ -281,7 +281,7 @@ Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position
 920XT, smart | 20 | 4,66 s52,2 | 4,66 s52,9 | 4,65 s48,8 | 4,66 s43,2
 920XT, 1s | 15 | 4,65 s54,4 | 4,66 s51,9 | 4,60 s48,6 | 4,65 s50,5
 920XT, 1s with 2s/10m filter | 15 | - | 4,64 s50,2
-GlobalSat 625XT, 2s | 35 | - | 4,88 s30,9 | - | 4,88 s30,9
+GlobalSat 625XT, 2s | 35 | - | 4,88 s30,9 | - | 4,88 s31,9
 Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
 Sony Z3 IpBike, 1s with 2s/10m filter | 35 | - | 4,74 s64,6
 GF 305, smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
@@ -291,7 +291,7 @@ The difference between smart and per-second recording is as expected low, no sig
 Individual 920XT results, just _Splits_
 
 Date | GPS Points | Firmware | Device | GPS 
----|---|---
+---|---|---|---|---
 2015-10-25 | 1680 | 5.20 | 4,63 s44,6 | 4,63 s42,4
 [2015-11-01](https://connect.garmin.com/modern/activity/944345235) | 8099 | 5.20 | 4,60 s38,4 | 4,61 s37,2
 [2015-11-07](https://connect.garmin.com/modern/activity/949803707) | 1647 | 6.10 | 4,67 s80,3 | 4,67 s80,5
