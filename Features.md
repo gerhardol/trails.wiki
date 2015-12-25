@@ -20,7 +20,8 @@
     - [Smoothing](#smoothing)
     - [Offset](#offset)
     - [Trailpoint Synchronization](#trailpoint-synchronization)
-    - [Chart Expansion](#chart-expansion)
+    - [Expanded View](#expanded-view)
+        - [Multiple Charts](#multiple-charts)
     - [Keyboard Shortcuts](#keyboard-shortcuts)
         - [Result List](#result-list)
         - [Graph](#graph)
@@ -60,7 +61,7 @@
     - [Matrix](#matrix)
 
 <!-- end toc 3 -->
-<!-- toc generated with ./github_toc.rb 3 Features.md Features.md -->
+<!-- toc generated with ./util/github_toc.rb 3 Features.md Features.md -->
 
 # Getting Started #
 See separate page: [Getting Started](Tutorials)
@@ -207,7 +208,12 @@ An example of the effects of the feature. Note that this example uses "Passive L
 ![](images/elevation-trailsync.png)
 ![](images/elevation-nosync.png)
 
-## Chart Expansion ##
+## Expanded View ##
+There are two ways to expand the view:
+  * Expanded List, maximizing view of the result list by hiding chart and route. Activate with [shortcut F11](#result-list), return to normal view with Escape.
+  * Multiple Charts, show each chart in separate graphs.
+
+### Multiple Charts ###
 The graph in normal mode can show more than one chart type.
 You can view more than graph with the expansion button on the chart banner. The multiple charts are shown instead of the route.
 ![](images/trails_multicharts.jpg)
@@ -219,7 +225,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * Shift-DEL: Delete all but selected results from list. Only parent results are affected, subtrails/splits are ignored.
   * ESCAPE: Collapse expanded result list view, see F11.
   * F5: See 'r'
-  * F11: Expand Result List, maximizing view of the result list by hiding chart and route. Return to normal with Escape.
+  * F11: [Expand Result List](#expanded-view), maximizing view of the result list by hiding chart and route. Return to normal with Escape.
   * a: Handle activity rest laps as activity pauses. (Compare to 'n'.)
   * Shift-a: Include rest laps in result (default).
   * Ctrl-a: Select all results
@@ -302,11 +308,13 @@ General:
 To compare multiple activities, select week or month in Daily Activity view or a group in Reports view or just Ctrl-click the activities.
 
 It is also possible to "insert" activities used for selection. These activities are evaluated for results just if they had been ctrl-click selected.
-Add activities from the list context menu from category or UniqueRoutes(#add-similar-with-uniqueroutes). It is also possible to insert with keybord shortcuts, adding some alternatives. See ['i' and 't' shortcuts](#result-list).
+Add activities from the list context menu from category or [UniqueRoutes](#add-similar-with-uniqueroutes). It is also possible to insert with keybord shortcuts, adding some alternatives. See ['i' and 't' shortcuts](#result-list).
 
 Each trail result can be displayed as described in [Multiple Results](#multiple-results)
 
 Note: If there are many activities, the plugin will only calculate "inbound" activities (that the activity covers the trail area), no trail result calculation to reduce wait times. When selecting the trail, the actual calculation is done, and the result may go from inbound to no results.
+
+The trail results are shown on the map with some transparency, that can be controlled from the settings.
 
 ## Subtrails and Splits ##
 The subtrails or splits can be expanded by clicking the + sign in the result list.

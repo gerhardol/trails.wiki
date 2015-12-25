@@ -32,7 +32,7 @@
         - [Results](#results)
 
 <!-- end toc 3 -->
-<!-- toc generated with ./github_toc.rb 3 Tutorials.md Tutorials.md -->
+<!-- toc generated with ./util/github_toc.rb 3 Tutorials.md Tutorials.md -->
 
 You can create a trail from the splits in the current activity (edit the Reference Activity) or by selecting points on the route view.
 
