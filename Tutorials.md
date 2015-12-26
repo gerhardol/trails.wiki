@@ -238,9 +238,9 @@ I got a Garmin ForeRunner 920XT and was not too impressed by the distance calcul
 ### Setup ###
 So I set out to test the accuracy with 4 devices:
   * Garmin 920XT. Firmware both 5.20 and 6.10, Glonass on, 4 activities with Smart recording and 3 with per second recording on (should only affect GPS distance, not Garmin calculations.)
-  * Garmin ForeRunner 305. Failing battery, could not record all laps, not at all for last two activities. All results are not fair to the 305 due to limited soak time.
+  * Garmin ForeRunner 305. Failing battery, could not record all laps, not record at all for last two activities. All results are not fair to the 305 due to limited soak time.
   * GlobalSat 625XT. SirfStar IV based with high position accuracy, but less good filtering (and general software).
-  * Sony Xperia Z3 with IpBike. Per second recording without enough filtering (a basic GPS filter improves the accuracy). The device was worn in the windbreaker pocket, less ideal than the arm. Included as a reference, but not intended as a pure sports devive.
+  * Sony Xperia Z3 with IpBike. Per second recording without enough filtering (a basic GPS filter improves the accuracy). The device was worn in the windbreaker pocket, less ideal than the arm. Included as a reference, but not intended as a pure sports device.
   
 I have done some tests on various trails, but there are too many factors to take in to account comparing. The reported tests was done on a trail "Femman" in Skatås, Göteborg, Sweden. The trail has been controlled measured by a federation official with a measurement wheel to 4763m. I have also seen 4820m. The exact length is not really the point here, it is the variation.
 
@@ -250,6 +250,8 @@ In each recording the lap times were marked with a lap on the 920XT, pauses were
 The 920XT activities were imported as My Activities, the other as My Friend's Activities.
 
 The trail is mostly sidelined with a mix of spruce and birches. No leaves, no dense cover. Weather mostly cloudy but no rain, relative similar.
+
+There is a Garmin Connect Segment [5:an Från Klockan medsols](https://connect.garmin.com/modern/segment/69CCE4DE36004B21A9B2EB97F9CC6C7B) for the trail. Note that only 16 of 35 laps (in 4 out of 7 activities) matches the trail at all. The segment length is listed as 4.74 km. The segment seem to 
 
 ### Hints ###
 Some hints when working with the list:
@@ -308,6 +310,7 @@ Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
 Individual 920XT results, just _Splits_.
+The 6.10 firmware is a little better than 5.20, both decreased variance and distance calculation closer to expected.
 
 Date | GPS Points | Firmware | Device | GPS 
 ---|---|---|---|---
@@ -318,8 +321,6 @@ Date | GPS Points | Firmware | Device | GPS
 [2015-11-15](https://connect.garmin.com/modern/activity/957753937) | 8084 | 6.10 | 4,64 s42,0 | 4,65 s43,2
 [2015-11-22](https://connect.garmin.com/modern/activity/963777604) | 1642 | 6.10 | 4,68 s7,4 | 4,69 s6,9
 [2015-11-28](https://connect.garmin.com/modern/activity/969153591) | 1597 | 6.10 | 4,65 s29,8 | 4,66 s29,1
-
-The 6.10 firmware is a little better than 5.20.
 
 On the route, the 920XT track has some other inaccuracy indications:
   * The track points are in a quite wide "band", normally about 30 m, see linls above for more information. The 625XT has less wide band, but no dramatical differences.
