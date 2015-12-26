@@ -272,6 +272,8 @@ You can view more than graph with the expansion button on the chart banner. The 
     * Shift-Ctrl-Alt-t: Toggle setting to diff over time-of-day. For the results that overlaps the reference result, the distance-diff over time is based on date-time instead of elapsed time. This settings is active until SportTracks is restarted, it is not stored in settings.
     * Shift-Alt-t: Toggle for overlapping results, use the same split times as the reference result. This is activated by default for _Splits_ trail, but not position based trails.
   * u: [Add similar with UniqueRoutes](#add-similar-with-uniqueroutes)
+  * Alt-x: Save a backup of settings and trails to a separate file. (Stored in the logbook.)
+  * Shift-Alt-x: Restore settings and trails to the logbook from a separate file.
   * Ctrl-z: Toggle Zoom to selection, normal is to set location only. Also, when selecting in chart, mark all results in the chart.
   * Shift-z: Toggle show only marked results on the map (to avoid cluttering).
 
