@@ -203,7 +203,7 @@ Note: When activating this feature, the X-axis (distance or time) for all result
 
 This feature is related to [Resync Diff at Trail Points](#resync-diff-at-trail-points), that resyncs the sections used in differences, if you want the diff calculation to be synced in trailpoints.
 
-An example of the effects of the feature. Note that this example uses "Passive Laps are Rest". For instance one of the red track starts with a rest lap and is therefore offset from the others. The sync handles this too, adding the offset in the beginning at the trail point. Similarly, the activity has a rest lap at the top, where the distance differs a lot among activities. The sync aligns the tracks after the rest lap, as can be seen by the elevation jump.
+An example of the effects of the feature. Note that this example uses "Rest Laps are Pauses". For instance one of the red track starts with a rest lap and is therefore offset from the others. The sync handles this too, adding the offset in the beginning at the trail point. Similarly, the activity has a rest lap at the top, where the distance differs a lot among activities. The sync aligns the tracks after the rest lap, as can be seen by the elevation jump.
 
 ![](images/elevation-trailsync.png)
 ![](images/elevation-nosync.png)
@@ -226,7 +226,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * ESCAPE: Collapse expanded result list view, see F11.
   * F5: See 'r'
   * F11: [Expand Result List](#expanded-view), maximizing view of the result list by hiding chart and route. Return to normal with Escape.
-  * a: Handle activity rest laps as activity pauses. (Compare to 'n'.)
+  * a: Handle activity rest laps as pauses. (Compare to 'n'.)
   * Shift-a: Include rest laps in result (default).
   * Ctrl-a: Select all results
   * c: [Mark Common Stretches with UniqueRoutes](#mark-uniqueroutes-common-stretches)
