@@ -272,6 +272,16 @@ After import, the import sources were corrected, to simplify selecting later. (S
 Some manipulation after import to simplify comparing Splits. This is not necessary for comparing normal position based trails, just to use Splits to get a little more precise results.
 A few split times that were incorrectly set were adjusted, some pauses and presentation were set as rest laps in the SportTracks Splits activity page and Trails Split Trail to find outliers. The number of laps were set to exactly 5 for each lap, also to simplify split-time based analysis.
 
+The following measurement errors are expected:
+  * Incorrect lap timing. Maximum a few meters. In one situation stop was pressed instead of lap, adjusted after, in another the 920XT was not lapped (but another device).
+  * Two dimensional distance vs elevation. If the climb is 80m and all climb in one km and all downhill in another, the reported distance is 7m too short. Do not affect the variance though.
+  * Different path taken when meeting/passing other runners. Cannot be many meters, the track was not crowded.
+  * Soak time. A problem for the 305 due to the failing battery (including some 2011 runs to compare with). As the 920XT has no detailed GPS accuracy reporting, I cannot say how the 920XT was affected.
+  
+Other effects:
+  * Weather - no rain but one activity had rain.
+  * Device position: Left arm vs right arm vs pocket. (The 920XT and 625XT on the same arm though.)
+  
 ### Analysis ###
 Position based analysis
   * Select one of the activities to compare
@@ -292,7 +302,7 @@ Since the start/stop was marked with a manual lap, it is possible to make a time
   * Since I am only interested in the complete lap, merge subresults by select last lap (5) for one of the results, then Shift-Ctrl-l.
   * To get the summary for all laps instead of activities, use Alt-s.
   * Get the summaries similar to above.
-  
+
 ### Results ###
 
 Distances in km, deviation in meters. Distances are calculated from device or from GPS track.
