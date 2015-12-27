@@ -242,7 +242,7 @@ So I set out to test the accuracy with 4 devices:
   * GlobalSat 625XT. SirfStar IV based with high position accuracy, but less good filtering (and general software).
   * Sony Xperia Z3 with IpBike. Per second recording without enough filtering (a basic GPS filter improves the accuracy). The device was worn in the windbreaker pocket, less ideal than the arm. Included as a reference, but not intended as a pure sports device.
   
-I have done some tests on various trails, but there are too many factors to take in to account comparing. The reported tests was done on a trail "Femman" in Skatås, Göteborg, Sweden. The trail has been controlled measured by a federation official with a measurement wheel to 4763m. I have also seen 4820m. The exact length is not really the point here, it is the variation.
+I have done some tests on various trails, but there are too many factors to take in to account comparing. The reported tests was done on a trail "Femman" in Skatås, Göteborg, Sweden. The trail has been controlled measured by a federation official with a measurement wheel to [4763m](http://www.jogg.se/Forum/Trad.aspx?subid=10334). I have also seen 4820m and 4845m reported as an official result (the 4845m is posted in the trail centre). The exact length is not really the point here, it is the variation.
 
 Recording was done on 7 occasions with 5 times on a 4763m track. The GPS was locked for a couple of minutes on the 920XT so other devices was able to be stable too. The (running) transportation to/from the start were recorded as separate activities. The exception is the 305, that got a lock, then was turned off before starting recording atthe trail again (so less time to stabilze, this can be seen in the activities).
 
@@ -252,6 +252,8 @@ The 920XT activities were imported as My Activities, the other as My Friend's Ac
 The trail is mostly sidelined with a mix of spruce and birches. No leaves, no dense cover. Weather mostly cloudy but no rain, relative similar.
 
 There is a Garmin Connect Segment [5:an Från Klockan medsols](https://connect.garmin.com/modern/segment/69CCE4DE36004B21A9B2EB97F9CC6C7B) for the trail. Note that only 16 of 35 laps (in 4 out of 7 activities) matches the trail at all. The segment length is listed as 4.74 km. The segment seem to 
+
+The Strava Segment [Skatås - 5:an](http://www.strava.com/segments/5098841) is measured as 4.8 km (there is a similar [Skatås - 5:an](http://www.strava.com/segments/8553030) where the start/end differ 200m).
 
 ### Hints ###
 Some hints when working with the list:
@@ -294,6 +296,7 @@ Since the start/stop was marked with a manual lap, it is possible to make a time
 ### Results ###
 
 Distances in km, deviation in meters. Distances are calculated from device or from GPS track.
+(a few older activities too, gives a fairer results for the 305).
 
 Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position, GPS
 ---|---|---|---|---|---|
@@ -306,6 +309,8 @@ Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position
 Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
 [Sony Z3 IpBike](images/z3_route.jpg), 1s with 2s/10m filter | 35 | - | 4,74 s64,6
 [GF 305](images/305_route.jpg), smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
+GF 305, smart (older) | 12 | - | - | - | 4,75 s18,6
+GlobalSat 625XT (older) | 12 | - | - | - | 4,85 s19,0
 
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
