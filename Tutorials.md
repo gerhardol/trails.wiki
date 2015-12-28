@@ -237,9 +237,9 @@ I got a Garmin ForeRunner 920XT and was not too impressed by the distance calcul
 
 ### Setup ###
 So I set out to test the accuracy with 4 devices:
-  * Garmin 920XT. Firmware both 5.20 and 6.10, Glonass on, 4 activities with Smart recording and 3 with per second recording on (should only affect GPS distance, not Garmin calculations.)
-  * Garmin ForeRunner 305. Failing battery, could not record all laps, not record at all for last two activities. All results are not fair to the 305 due to limited soak time.
-  * GlobalSat 625XT. SirfStar IV based with high position accuracy, but less good filtering (and general software).
+  * Garmin 920XT. Firmware both 5.20 and 6.10, Glonass on, 4 activities with Smart recording and 3 with per second recording on (should only affect GPS distance, not Garmin calculations.) Worn on left arm.
+  * GlobalSat 625XT. SirfStar IV based with high position accuracy, but less good filtering (and general software). Worn on left arm.
+  * Garmin ForeRunner 305. Failing battery, could not record all laps, not record at all for last two activities. All results are not fair to the 305 due to limited soak time. Worn on right arm.
   * Sony Xperia Z3 with IpBike. Per second recording without enough filtering (a basic GPS filter improves the accuracy). The device was worn in the windbreaker pocket, less ideal than the arm. Included as a reference, but not intended as a pure sports device.
   
 I have done some tests on various trails, but there are too many factors to take in to account comparing. The reported tests was done on a trail "Femman" in Skatås, Göteborg, Sweden. The trail has been controlled measured by a federation official with a measurement wheel to [4763m](http://www.jogg.se/Forum/Trad.aspx?subid=10334). I have also seen 4820m and 4845m reported as an official result (the 4845m is posted in the trail centre). The exact length is not really the point here, it is the variation.
@@ -249,11 +249,12 @@ Recording was done on 7 occasions with 5 times on a 4763m track. The GPS was loc
 In each recording the lap times were marked with a lap on the 920XT, pauses were set on the 920XT. The other devices mostly had a free running timer, some including the transportation and pauses. (I did an attempt to put laps on the kilometer postings a few times too, but the lap markingss were not exact enough.)
 The 920XT activities were imported as My Activities, the other as My Friend's Activities.
 
-The trail is mostly sidelined with a mix of spruce and birches. No leaves, no dense cover. Weather mostly cloudy but no rain, relative similar.
+The trail is mostly sidelined with a mix of spruce and birches. No leaves, no dense cover. Weather mostly cloudy but no rain, relative similar. A hand edited trail available (after separating start/stop 10m, the distance in ST is 4,76 km, Garmin Connect 4.74 km):  
+ https://connect.garmin.com/modern/activity/994905511
 
-There is a Garmin Connect Segment [5:an Från Klockan medsols](https://connect.garmin.com/modern/segment/69CCE4DE36004B21A9B2EB97F9CC6C7B) for the trail. Note that only 16 of 35 laps (in 4 out of 7 activities) matches the trail at all. The segment length is listed as 4.74 km. The segment seem to 
+There is a Garmin Connect Segment [5:an Från Klockan medsols](https://connect.garmin.com/modern/segment/69CCE4DE36004B21A9B2EB97F9CC6C7B) for the trail. Note that only 16 of 35 laps (in 4 out of 7 activities) matches the trail at all. The segment length is listed as 4.74 km.
 
-The Strava Segment [Skatås - 5:an](http://www.strava.com/segments/5098841) is measured as 4.8 km (there is a similar [Skatås - 5:an](http://www.strava.com/segments/8553030) where the start/end differ 200m).
+The Strava Segment [Skatås - 5:an](http://www.strava.com/segments/5098841) is measured as 4.8 km, about 25 m too short (there is a similar [Skatås - 5:an](http://www.strava.com/segments/8553030) where the start/end differ another 200m). Strava matches 30 of 35 laps for the 4.8 km as the start position for the segment is 15 m after the "watch". The 920XT has occasionally some additional positioning error and Strava do not pick up all activities (this is why the Split based analysis is more accurate). The 4.6 km segment matches all 35 laps.
 
 ### Hints ###
 Some hints when working with the list:
@@ -304,7 +305,6 @@ Since the start/stop was marked with a manual lap, it is possible to make a time
   * Get the summaries similar to above.
 
 ### Results ###
-
 Distances in km, deviation in meters. Distances are calculated from device or from GPS track.
 (a few older activities too, gives a fairer results for the 305).
 
