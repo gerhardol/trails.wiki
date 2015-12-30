@@ -324,6 +324,27 @@ GlobalSat 625XT (older) | 12 | - | - | - | 4,85 s19,0
 
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
+For the activities at 2015-11-07, 2015-11-08 and 2015-11-15 laps were taken at km posts. The km passings are not exactly matching this trail (the second has no specific post, just estimated).  
+The second leg has most turns and the 920 has most problems here, but the 920 has problems on other legs too.
+
+Split | Count | Device | Splits, Device | Splits, GPS | Note
+---|---|---|---|---|---
+1 | 14 | [920XT](images/920xt/splits0.png) | 0,99 s15,9  | 0,99 s16,4 |
+ | | [625XT](images/625xt/splits0.png) | - | 1,03 s4,9 |
+ | | [Z3](images/z3/splits0.png) | 1,00 s18,2
+2 | 14 | [920XT](images/920xt/splits1.png) | 0,96 s23,7  | 0,96 s24,1 | 
+ | | [625XT](images/625xt/splits1.png) | - | 1,07 s7,8 |
+ | | [Z3](images/z3/splits1.png) | 1,00 s44,0
+3 | 14 | [920XT](images/920xt/splits2.png) | 0,93 s11,8  | 0,94 s21,9 |
+ | | [625XT](images/625xt/splits2.png) | - | 1,03 s4,9 |
+ | | [Z3](images/z3/splits2.png) | 0,93 s25,9
+4 | 13 | [920XT](images/920xt/splits3.png) | 0,88 s20,4  | 0,89 s21,2 | 
+ | | [625XT](images/625xt/splits3.png) | - | 0,93 s6,0 |
+ | | [Z3](images/z3/splits3.png) | 0,91 s26,2
+5 | 14 | [920XT](images/920xt/splits4.png) | 0,90 s10,5 | 0,90 s8,8 | Centre of position is off
+ | | [625XT](images/625xt/splits4.png) | - | 0,92 s6,5 |
+ | | [Z3](images/z3/splits4.png) | 0,90 s18,9
+ 
 Individual 920XT results, just _Splits_.
 The 6.10 firmware is a little better than 5.20, both decreased variance and distance calculation closer to expected.
 
