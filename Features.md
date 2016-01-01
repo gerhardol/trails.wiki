@@ -220,7 +220,7 @@ You can view more than graph with the expansion button on the chart banner. The 
 
 ## Keyboard Shortcuts ##
 ### Result List ###
-  * SPACE: Toggle SelectSimilarSplits, see [Subtrails and Splits](#subtrails-and-splits)
+  * SPACE: _Select Similar Splits_, see [Subtrails and Splits](#subtrails-and-splits)
   * DEL: Delete selected results from list [Exclude result from list](#exclude-result-from-list)
   * Shift-DEL: Delete all but selected results from list. Only parent results are affected, subtrails/splits are ignored.
   * ESCAPE: Collapse expanded result list view, see F11.
@@ -320,7 +320,10 @@ The trail results are shown on the map with some transparency, that can be contr
 
 ## Subtrails and Splits ##
 The subtrails or splits can be expanded by clicking the + sign in the result list.
-You can compare similar subtrails or splits with the same index number by right clicking and select _Mark other sub Trails or splits in list_. When you change selected results, similar are selected automatically.
+
+You can select similar subtrails or splits with the same index number with Space. The splits for other activities that matches the selected split are selected automatically. If you select top level results, the subsplits are only selected from the selected top level results (instead of all).
+
+This can be activated automatically with _Select Similar Splits_, updating selection for every selection change.
 
 ![](images/trails_subtrails.jpg)
 
