@@ -1,8 +1,11 @@
 ## Contents
 
 - [Background](#background)
-- [Setup](#setup)
-    - [Hints](#hints)
+- [Devices](#devices)
+- [Recording](#recording)
+    - [Errors](#errors)
+- [The Trail](#the-trail)
+- [Hints](#hints)
 - [Analysis](#analysis)
         - [Position Based](#position-based)
         - [Time Based Complete Lap](#time-based-complete-lap)
@@ -10,9 +13,11 @@
         - [Detailed Track Differences](#detailed-track-differences)
 - [Results](#results)
         - [Complete Laps](#complete-laps)
-        - [KM Posts](#km-posts)
+        - [Manual km Splits](#manual-km-splits)
         - [Activities](#activities)
+        - [Detailed Track Differences](#detailed-track-differences)
     - [Comments](#comments)
+    - [Another Example](#another-example)
 
 <!-- end toc 3 -->
 <!-- toc generated with ./util/github_toc.rb 3 Analysis920XT.md Analysis920XT.md -->
@@ -21,7 +26,7 @@
 I got a Garmin ForeRunner 920XT and was not too impressed by the distance calculations. The device functionality is good, but the position seem hard filtered to give distance calculations close to ideal in good conditions. On trails and in worse weather conditions. The distance calculation always seem to be short compared to the Garmin 305, but that is not necessarily an error. What seem worse is that variation was relative big.
 
 # Devices #
-So I set out to test the accuracy with 4 devices:
+I set out to test the accuracy with 4 devices:
   * Garmin 920XT. Firmware both 5.20 and 6.10, Glonass on, 4 activities with Smart recording and 3 with per second recording on (should only affect GPS distance, not Garmin calculations.) Worn on left arm.
   * GlobalSat 625XT. SirfStar IV based with high position accuracy, but less good filtering (and general software). Worn on left arm.
   * Garmin ForeRunner 305. Failing battery, could not record all laps, not record at all for last two activities. All results are not fair to the 305 due to limited soak time. Worn on right arm.
@@ -152,13 +157,13 @@ Device | Total Laps | Splits, Device | Splits, GPS | Position, Device | Position
 Sony Z3 IpBike, 1s | 35 | 4,74 s65,0 | 4,84 s75,1 | 4,73 s63,4 | 4,84 s72,9
 [Sony Z3 IpBike](images/z3_route.jpg), 1s with 2s/10m filter | 35 | - | 4,74 s64,6
 [GF 305](images/305_route.jpg), smart | 16 | 4,79 s41,0 | 4,80 s40,2 | 4,79 s39,1 | 4,80 s39,9
-GF 305, smart (older) | 12 | - | - | - | 4,75 s18,6
-GlobalSat 625XT (older) | 12 | - | - | - | 4,85 s19,0
+GF 305, smart (2011) | 12 | - | - | - | 4,75 s18,6
+GlobalSat 625XT (2011) | 12 | - | - | - | 4,85 s19,0
 
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
-### KM Posts ###
-For the activities at 2015-11-07, 2015-11-08 and 2015-11-15 laps were taken at km posts. The km passings are not exactly matching this trail (the second has no specific post, just estimated).  
+### Manual km Splits ###
+For the activities at 2015-11-07, 2015-11-08 and 2015-11-15 laps were taken at km posts. The km passings are not exactly matching this trail (the second km has no specific post, just estimated).  
 The second leg has most turns and the 920 has most problems here, but the 920 has problems on other legs too.
 
 Split | Count | Device | Splits, Device | Splits, GPS 
