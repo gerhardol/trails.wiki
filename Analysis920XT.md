@@ -162,6 +162,8 @@ GlobalSat 625XT (2011) | 12 | - | - | - | 4,85 s19,0
 
 The difference between smart and per-second recording is as expected low, no significant difference. No difference was expected for Garmin calculations, smart should just be a filter to give GPS points similar to the internal calculations. (I therefore would have expected per-second GPS to be slightly higher than is like for the Sony Z3.) Both the 625XT and especially the Z3 would improve by a GPS filter.
 
+The shortest 920XT device distance is 4.52 km, the longest 4.76 km
+
 ### Manual km Splits ###
 For the activities at 2015-11-07, 2015-11-08 and 2015-11-15 laps were taken at km posts. The km passings are not exactly matching this trail (the second km has no specific post, just estimated).  
 The second leg has most turns and the 920 has most problems here, but the 920 has problems on other legs too.
@@ -227,13 +229,14 @@ A diff graph to the GF 305:
 
 The differences at 6:00, 25:00, 29:00. The 920XT is purple/green with points, the 305 yellow and the Z3 is red.
 
-At the turnaround, the 920XT cuts the track about 35m too early. The GF itself is about 10m early too. In addition, the 920 position off by 5 m in general, the 305 is very close to the taken path.
+At the turnaround, the 920XT cuts the track about 35m too early. The 305 itself is about 10m early too. In addition, the 920 position off by 5 m in general, the 305 is very close to the taken path.
 ![](images/920xt/920xt-1216-06.jpg)
 
 The 920 cuts a turn with about 30m. The 305 cuts with a couple of meters.
 ![](images/920xt/920xt-1216-25.jpg)
 
-The 920 belieaves I was swimming, 40m from the taken path. The 305 is within meters.
+The 920 believes I was swimming, 40m from the taken path. The 305 is within meters.
 ![](images/920xt/920xt-1216-29.jpg)
 
-
+# Other #
+A great source for GPS accuracy tests can be found on [fellrnr site](http://fellrnr.com/wiki/GPS_Testing_Methodology).
