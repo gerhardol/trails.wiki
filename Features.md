@@ -64,12 +64,15 @@
 <!-- toc generated with ./util/github_toc.rb 3 Features.md Features.md -->
 
 # Getting Started #
-See separate page: [Getting Started](Tutorials)
+See [Getting Started](Tutorials).
 
 # User Interface #
 
 ## Daily Activity View ##
 ![](images/overview.png)
+
+Trails can also be started from Analyze Menu for Activity Reports (not available for Reports View).
+The popup has similar functionality to the Activity page, except that the activities are not updated when selection in ST is changed.
 
 ## List of Trails ##
   * ![](/gerhardol/trails/raw/master/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](#filter-with-uniqueroutes), the number of filtered results will be listed too.)
