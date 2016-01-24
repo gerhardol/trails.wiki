@@ -3,6 +3,7 @@
 - [Getting Started](#getting-started)
 - [User Interface](#user-interface)
     - [Daily Activity View](#daily-activity-view)
+    - [Analyze Menu](#analyze-menu)
     - [List of Trails](#list-of-trails)
     - [Multiple Results](#multiple-results)
     - [Multiple Trails](#multiple-trails)
@@ -71,8 +72,12 @@ See [Getting Started](Tutorials).
 ## Daily Activity View ##
 ![](images/overview.png)
 
+## Analyze Menu ##
+
 Trails can also be started from Analyze Menu for Activity Reports (not available for Reports View).
-The popup has similar functionality to the Activity page, except that the activities are not updated when selection in ST is changed.
+The popup has similar functionality to the Activity page, except that the activities are not updated when selection in ST is changed.  
+
+Note that while it is possible to open several Trail popups as well as the popup together with the normal activity page, several resources are shared, for instance reference result and activities (activities are used if results are recalculated).
 
 ## List of Trails ##
   * ![](/gerhardol/trails/raw/master/Resources/square-green-16-ns.png) Green square means that you went on that trail - there are results (number of results listed). (If there are results [filtered](#filter-with-uniqueroutes), the number of filtered results will be listed too.)
@@ -243,14 +248,14 @@ You can view more than graph with the expansion button on the chart banner. The 
   * Ctrl-e: Select all results with a separate elevation track.
   * Shift-Ctrl-e: Adjust the Device Elevation tracks to [Elevation Points](#elevation-points).
   * Alt-f: Apply the device elevation track (that may be from another device and possibly be adjusted) to the activity GPS track (this is the elevation used in ST).
-  * i:
-    * ST Default filter is My Activities and My Friend's Activities: Insert activities in the current category (Instead of selecting all activities in reports view, this can be done from Daily Activity).
-    * ST Default filter is other than My Activities or My Friend's Activities: Insert activities in the selected category.
   * Ctrl-g: Select all results with the same "Import Source" field(s) as the current selection. This field is set in most device imports and can be used when comparing datasources. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
   * Shift-Ctrl-g: Update the import source for the selected activities from the current reference result. It is possible to set a single field by double clicking on the import source. 
   * Shift-Alt-g: Set a persistent selection from current selection. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
   * Alt-g: Reselect the persistent selection from the results.
   * Shift-Alt-Ctrl-g: Readd the persistent selection, also if no longer in the result list.
+  * i:
+    * ST Default filter is My Activities and My Friend's Activities: Insert activities in the current category (Instead of selecting all activities in reports view, this can be done from Daily Activity).
+    * ST Default filter is other than My Activities or My Friend's Activities: Insert activities in the selected category.
   * Ctrl-i: Insert activities in the category below current topmost level. For instance if you use "My Activities:Running:Trail", insert activities in "My Activities:Running".
   * Shift-i: Insert all activities, including both My Activities and My Friend's Activities.
   * Ctrl-l: Merge child results for selected results. Can be used to summarize results. For instance if you want to compare specific stretches that are included in several subresults, select the end result for each you want to merge. then use the shortcut.
