@@ -247,7 +247,7 @@ You can view more than graph with the expansion button on the chart banner. The 
   * Alt-e: Toggle setting to insert a device elevation track, from other devices with the same time. For each result that do not have a device elevation track (normally barometric), check if any of the result activities have a device elevation track for the result time. Secondary check if any of the activities in the logbook has a device elevation track for the result time. If the chart has set an offset using ['a' shortcut](#graph), the device shortcut is offset too.
   * Ctrl-e: Select all results with a separate elevation track.
   * Shift-Ctrl-e: Adjust the Device Elevation tracks to [Elevation Points](#elevation-points).
-  * Alt-f: Apply the device elevation track (that may be from another device and possibly be adjusted) to the activity GPS track (this is the elevation used in ST).
+  * Ctrl-f: Apply the device elevation track (that may be from another device and possibly be adjusted) to the activity GPS track (this is the elevation used in ST).
   * Ctrl-g: Select all results with the same "Import Source" field(s) as the current selection. This field is set in most device imports and can be used when comparing datasources. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
   * Shift-Ctrl-g: Update the import source for the selected activities from the current reference result. It is possible to set a single field by double clicking on the import source. 
   * Shift-Alt-g: Set a persistent selection from current selection. See [Multiple Data Sources](Tutorials#multiple-data-sources) for an example to use this.
