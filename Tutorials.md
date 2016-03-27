@@ -199,7 +199,7 @@ The plugin can adjust barometric elevation tracks to compensate for elevation of
 The device elevation track as displayed can be applied to the Activity related to the result. The "complete" elevation track is used, not just the result, but there is no guarantee that the track covers the complete activity.
 The plugin adjusts the elevation in the GPS track so the information is used by default in all of SportTracks.
 
-  * To apply the device elevation track as displayed but ealso using parts of the elevation track that are not displayed, use [Alt-f shortcut](Features#result-list).
+  * To apply the device elevation track as displayed but also using parts of the elevation track that are not displayed, use [Ctrl-f shortcut](Features#result-list).
   * The feature can automatically adjust the elevation at import for barometric devices. Activate the feature in the plugin settings.
 
 ### Trail to filter, see Splits ###
