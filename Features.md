@@ -8,6 +8,7 @@
     - [Multiple Results](#multiple-results)
     - [Multiple Trails](#multiple-trails)
     - [Summary List Result](#summary-list-result)
+    - [Pauses as Results](#pauses-as-results)
     - [Reference Result and Reference Activity](#reference-result-and-reference-activity)
     - [Special Trail Properties](#special-trail-properties)
         - [Default Reference Activity](#default-reference-activity)
@@ -117,6 +118,16 @@ This feature is similar to category average in [Overlay plugin](/gerhardol/gps-r
 There is no display on the route for the summary line.
 
 The average summary row can also show the standard deviation for the results.
+
+## Pauses as Results ##
+It is possible to view results also for pauses, stopped time and rest laps and non-required trail points (can be handled as pauses).
+ * Timer Pauses, Rest Laps, Non Required Trail Points and Stopped Time are listed separately in the list. The results are over stricken, with bold font for timer pauses and italics for stopped time.
+ * The averages and summaries are listed for the pauses in the list, but not included in the summaries.
+ * If pauses are selected, they are displayed in the Chart and Route
+
+It is also possible to change pauses and add new pauses:
+ * Double clicking the Order column for a result will open a popup to modify both paused an normal results to timer pauses, splits or remove pauses (depending on the result type).
+ * Selecting a section in the chart or route and double clicking will open a popup to add a pause or split.
 
 ## Reference Result and Reference Activity ##
 The plugin selects one of the results as the _reference result_, the activity for the result is the _reference activity_. The reference result is used when [Reference Diff](#reference-diff) or [Filter with UniqueRoutes](#filter-with-uniqueroutes).
